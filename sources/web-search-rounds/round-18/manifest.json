@@ -1,0 +1,1008 @@
+{
+  "round": 18,
+  "limit": 100,
+  "downloaded": 100,
+  "skipped_duplicate_or_short": 91,
+  "articles": [
+    {
+      "title": "worker.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cli/command-reference/worker.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cli/command-reference/worker.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cli/command-reference/worker.mdx",
+      "sha256": "8a9a05d82218eeaeadadc6503e48dc309fac46b373ac06a20ec8627a795bbf9a"
+    },
+    {
+      "title": "ADR-55.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-55.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-55.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-55.md",
+      "sha256": "252fae79bcc5912dd94ea15cfe809b4e0d47980f263943a5b32dd8443acfe618"
+    },
+    {
+      "title": "gateway-detection.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "src/http-gateways/gateway-detection.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/src/http-gateways/gateway-detection.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/src/http-gateways/gateway-detection.md",
+      "sha256": "e95f3fe58ada920cb89adf152077d85e5cd12a6a921fd4eb16d6975e32db3676"
+    },
+    {
+      "title": "index.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/process-automation/index.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/process-automation/index.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/process-automation/index.mdx",
+      "sha256": "8431772f0c810452a8a88caaa0b272a802b16dc5b8dda910adaaff492eabf4e6"
+    },
+    {
+      "title": "aws-dms.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/aws-dms.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/aws-dms.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/aws-dms.md",
+      "sha256": "0a98ee787a3f6f929382d9459a220544b44259a0ac85b9e231429a5d681294b7"
+    },
+    {
+      "title": "router.md",
+      "repository": "apache/druid",
+      "commit": "4315d9cf58c61fb16d6b44dc6df9e159ef6122a0",
+      "relative_path": "docs/design/router.md",
+      "domain": "real-time-analytics-and-olap",
+      "source_url": "https://github.com/apache/druid/blob/4315d9cf58c61fb16d6b44dc6df9e159ef6122a0/docs/design/router.md",
+      "local_path": "sources/web-search-rounds/apache__druid/docs/design/router.md",
+      "sha256": "91370df92720dceb4aa440345b69d638624a26be17dde0540996749b3e758487"
+    },
+    {
+      "title": "data-model.md",
+      "repository": "open-telemetry/opentelemetry-specification",
+      "commit": "041241bf911cf0d74fa8e7249f57f27323760a62",
+      "relative_path": "specification/metrics/data-model.md",
+      "domain": "telemetry-protocols-and-semantic-conventions",
+      "source_url": "https://github.com/open-telemetry/opentelemetry-specification/blob/041241bf911cf0d74fa8e7249f57f27323760a62/specification/metrics/data-model.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry-specification/specification/metrics/data-model.md",
+      "sha256": "3ecf915a76fa9e6b6935528ad3c22ce33ce76673ae80f9a0fa3e8195bcc1cf0c"
+    },
+    {
+      "title": "deployment-modes.md",
+      "repository": "grafana/loki",
+      "commit": "e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3",
+      "relative_path": "docs/sources/get-started/deployment-modes.md",
+      "domain": "log-aggregation-and-observability",
+      "source_url": "https://github.com/grafana/loki/blob/e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3/docs/sources/get-started/deployment-modes.md",
+      "local_path": "sources/web-search-rounds/grafana__loki/docs/sources/get-started/deployment-modes.md",
+      "sha256": "791aceef41146583f0d231181e0ce34022e433506ac1b93f64098af0b3ee1e62"
+    },
+    {
+      "title": "subscribe_star.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/subscribe_star.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/subscribe_star.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/subscribe_star.html",
+      "sha256": "12a2e4f0dbb03d17457070bcbdeb7edef529d09e1d0aa0712a03c6db7da2a64a"
+    },
+    {
+      "title": "include-dashboard-examples.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/operations/include-dashboard-examples.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/operations/include-dashboard-examples.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/operations/include-dashboard-examples.md",
+      "sha256": "b4e66cec1b4ef2bfa61fe1fccfab33cad7dab2478ae39e7c1c37c0b7d8b77a49"
+    },
+    {
+      "title": "cilium-dbg_bpf_ipcache_update.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bpf_ipcache_update.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bpf_ipcache_update.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bpf_ipcache_update.md",
+      "sha256": "e7d17f3d2fc46c9f738eba2f8949e85075c4984c5603414f88491c6e7ce31e8b"
+    },
+    {
+      "title": "workflow.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cli/command-reference/workflow.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cli/command-reference/workflow.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cli/command-reference/workflow.mdx",
+      "sha256": "bc594964fd40ded182d546baebf55d96182ad0546cb43bae24e360880b51e27d"
+    },
+    {
+      "title": "ADR-56.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-56.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-56.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-56.md",
+      "sha256": "ababa9485c3750e41cb1384e4f07d2c40d7c29f9fd4fb7a43cf919feff15d407"
+    },
+    {
+      "title": "index.html",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "src/http-gateways/index.html",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/src/http-gateways/index.html",
+      "local_path": "sources/web-search-rounds/ipfs__specs/src/http-gateways/index.html",
+      "sha256": "af18f0b7d70e90a93cb37629b84f321fbf86a85d59a57cbbecd8d1bcc324b23f"
+    },
+    {
+      "title": "semi-automated.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/process-automation/semi-automated.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/process-automation/semi-automated.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/process-automation/semi-automated.mdx",
+      "sha256": "28532cef770eefbc9ca4dd1c2b94b20da1e3288614f2e5013fa3eba678926071"
+    },
+    {
+      "title": "backup-and-restore-monitoring.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/backup-and-restore-monitoring.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/backup-and-restore-monitoring.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/backup-and-restore-monitoring.md",
+      "sha256": "dc4a06f87ca54eabecb003e8f3c494071ddef036ffebe0bf1ef91daa8d67ec3d"
+    },
+    {
+      "title": "segments.md",
+      "repository": "apache/druid",
+      "commit": "4315d9cf58c61fb16d6b44dc6df9e159ef6122a0",
+      "relative_path": "docs/design/segments.md",
+      "domain": "real-time-analytics-and-olap",
+      "source_url": "https://github.com/apache/druid/blob/4315d9cf58c61fb16d6b44dc6df9e159ef6122a0/docs/design/segments.md",
+      "local_path": "sources/web-search-rounds/apache__druid/docs/design/segments.md",
+      "sha256": "b9a67516501cb96dfabef9426289ca18863a70ec9fcc4506e6d0a0b036e743cf"
+    },
+    {
+      "title": "hash-rings.md",
+      "repository": "grafana/loki",
+      "commit": "e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3",
+      "relative_path": "docs/sources/get-started/hash-rings.md",
+      "domain": "log-aggregation-and-observability",
+      "source_url": "https://github.com/grafana/loki/blob/e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3/docs/sources/get-started/hash-rings.md",
+      "local_path": "sources/web-search-rounds/grafana__loki/docs/sources/get-started/hash-rings.md",
+      "sha256": "59c1fe9411969e769ea037ac3c97f5e34feaecb20577e71ee34de122882149ff"
+    },
+    {
+      "title": "subscribe_sync.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/subscribe_sync.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/subscribe_sync.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/subscribe_sync.html",
+      "sha256": "f08b6ba2be5cf7ec99f96465ee3d0876a5a617cb0cffb57f990fb1d6e0d52323"
+    },
+    {
+      "title": "api-dashboard.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/reference/install-configuration/api-dashboard.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/reference/install-configuration/api-dashboard.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/reference/install-configuration/api-dashboard.md",
+      "sha256": "1e0131da4245be49ce919bd5abd80dba487dff4e23c497cf911da52e49b34904"
+    },
+    {
+      "title": "cilium-dbg_bpf_ipmasq.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bpf_ipmasq.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bpf_ipmasq.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bpf_ipmasq.md",
+      "sha256": "93394fdea8a73a87edb9a9b048bb979f20e3215c481d7c3ead23aff4df32a5fd"
+    },
+    {
+      "title": "index.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cli/index.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cli/index.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cli/index.mdx",
+      "sha256": "25a5528a46de68feafa255056db233efba911b6f67e4150d7ae2bf05dec806d3"
+    },
+    {
+      "title": "ADR-57.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-57.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-57.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-57.md",
+      "sha256": "a23d71e7a89e8dfc438a433586608334e4ab2862bebb01f1f6e8540a83bf0a08"
+    },
+    {
+      "title": "libp2p-gateway.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "src/http-gateways/libp2p-gateway.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/src/http-gateways/libp2p-gateway.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/src/http-gateways/libp2p-gateway.md",
+      "sha256": "a2eab96d4d0e46ab98f0af54283d2e1c73faf8eb56942e2ae788f69b11364e3e"
+    },
+    {
+      "title": "design-control-data-management-plane.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/design-resilient-systems/design-control-data-management-plane.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/design-resilient-systems/design-control-data-management-plane.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/design-resilient-systems/design-control-data-management-plane.mdx",
+      "sha256": "6d2b6837d61826023c04dbc7c850b1ebd1fea187f1d7bb485c1693bd8cd8acb3"
+    },
+    {
+      "title": "backup-and-restore-overview.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/backup-and-restore-overview.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/backup-and-restore-overview.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/backup-and-restore-overview.md",
+      "sha256": "b44512943da7e41551f846a3b0a0641919435df5d16d9b058cee09406391bc6f"
+    },
+    {
+      "title": "storage.md",
+      "repository": "apache/druid",
+      "commit": "4315d9cf58c61fb16d6b44dc6df9e159ef6122a0",
+      "relative_path": "docs/design/storage.md",
+      "domain": "real-time-analytics-and-olap",
+      "source_url": "https://github.com/apache/druid/blob/4315d9cf58c61fb16d6b44dc6df9e159ef6122a0/docs/design/storage.md",
+      "local_path": "sources/web-search-rounds/apache__druid/docs/design/storage.md",
+      "sha256": "fb1fcb5da5ef17ec4020cc7b24d5a8bf042313ef018984386490dc214b5d3411"
+    },
+    {
+      "title": "noop.md",
+      "repository": "open-telemetry/opentelemetry-specification",
+      "commit": "041241bf911cf0d74fa8e7249f57f27323760a62",
+      "relative_path": "specification/metrics/noop.md",
+      "domain": "telemetry-protocols-and-semantic-conventions",
+      "source_url": "https://github.com/open-telemetry/opentelemetry-specification/blob/041241bf911cf0d74fa8e7249f57f27323760a62/specification/metrics/noop.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry-specification/specification/metrics/noop.md",
+      "sha256": "05373c0cacca6b803e14826f2254b84abca162ccd28dcaad3f482e003b0163ba"
+    },
+    {
+      "title": "_index.md",
+      "repository": "grafana/loki",
+      "commit": "e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3",
+      "relative_path": "docs/sources/get-started/labels/_index.md",
+      "domain": "log-aggregation-and-observability",
+      "source_url": "https://github.com/grafana/loki/blob/e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3/docs/sources/get-started/labels/_index.md",
+      "local_path": "sources/web-search-rounds/grafana__loki/docs/sources/get-started/labels/_index.md",
+      "sha256": "7f47552eae372312c3e0b5266d8303a0a57ec1049812edfd17db4fa217eadb6a"
+    },
+    {
+      "title": "subscribe_w_reply.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/subscribe_w_reply.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/subscribe_w_reply.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/subscribe_w_reply.html",
+      "sha256": "a6a5f4fe7105df2a6b36282ef66cb48858979e03dd0704ad81cd22790d1a076f"
+    },
+    {
+      "title": "boot-environment.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/reference/install-configuration/boot-environment.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/reference/install-configuration/boot-environment.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/reference/install-configuration/boot-environment.md",
+      "sha256": "82cfe80c61a9e42e0d8bc2350ef9ba3e409459a798ba38d401f67dc087c60150"
+    },
+    {
+      "title": "cilium-dbg_bpf_ipmasq_list.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bpf_ipmasq_list.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bpf_ipmasq_list.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bpf_ipmasq_list.md",
+      "sha256": "9a4184ee95bf80aec76d7c22af580deb8aa505b34aa3497c51fb4b1eb133dc22"
+    },
+    {
+      "title": "setup-cli.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cli/setup-cli.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cli/setup-cli.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cli/setup-cli.mdx",
+      "sha256": "3879aa3ff75d62134088fec0d7fd0982e086476a65159aa2637ea521b9042337"
+    },
+    {
+      "title": "ADR-58.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-58.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-58.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-58.md",
+      "sha256": "54755ff0e0ed52d4f7b0bc4e086eacc89156702521a3d31687803ebc59f21e79"
+    },
+    {
+      "title": "path-gateway.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "src/http-gateways/path-gateway.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/src/http-gateways/path-gateway.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/src/http-gateways/path-gateway.md",
+      "sha256": "cc7fc19708588717112c17d6ebcb0f72458f909b50923797d46acddf185de466"
+    },
+    {
+      "title": "failover.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/design-resilient-systems/failover.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/design-resilient-systems/failover.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/design-resilient-systems/failover.mdx",
+      "sha256": "17205f317b0bf0135902b4a1c77eea150c8f36597e03cade209da039c297972f"
+    },
+    {
+      "title": "backup-architecture.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/backup-architecture.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/backup-architecture.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/backup-architecture.md",
+      "sha256": "b90803541e094514ed8c2dae8f5331a3f3e287665b2767e531d39eaed2dacbbf"
+    },
+    {
+      "title": "zookeeper.md",
+      "repository": "apache/druid",
+      "commit": "4315d9cf58c61fb16d6b44dc6df9e159ef6122a0",
+      "relative_path": "docs/design/zookeeper.md",
+      "domain": "real-time-analytics-and-olap",
+      "source_url": "https://github.com/apache/druid/blob/4315d9cf58c61fb16d6b44dc6df9e159ef6122a0/docs/design/zookeeper.md",
+      "local_path": "sources/web-search-rounds/apache__druid/docs/design/zookeeper.md",
+      "sha256": "b9a6264d5d27b1ebd1663079e59a0c79cbcbb89f95ab0b276067509626c89ab6"
+    },
+    {
+      "title": "sdk.md",
+      "repository": "open-telemetry/opentelemetry-specification",
+      "commit": "041241bf911cf0d74fa8e7249f57f27323760a62",
+      "relative_path": "specification/metrics/sdk.md",
+      "domain": "telemetry-protocols-and-semantic-conventions",
+      "source_url": "https://github.com/open-telemetry/opentelemetry-specification/blob/041241bf911cf0d74fa8e7249f57f27323760a62/specification/metrics/sdk.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry-specification/specification/metrics/sdk.md",
+      "sha256": "89082fc193cefe224a51842197548bddb674f497e19507c392fee3d4730653f5"
+    },
+    {
+      "title": "bp-labels.md",
+      "repository": "grafana/loki",
+      "commit": "e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3",
+      "relative_path": "docs/sources/get-started/labels/bp-labels.md",
+      "domain": "log-aggregation-and-observability",
+      "source_url": "https://github.com/grafana/loki/blob/e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3/docs/sources/get-started/labels/bp-labels.md",
+      "local_path": "sources/web-search-rounds/grafana__loki/docs/sources/get-started/labels/bp-labels.md",
+      "sha256": "e36204bc985aea95fb85036505d5f3127359529f23acc66b49d2596c422dcfca"
+    },
+    {
+      "title": "unsubscribe.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/unsubscribe.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/unsubscribe.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/unsubscribe.html",
+      "sha256": "8ae50c0121e6cee2e9c1e5a1911341482980dd30b3e00ce5e8e123d66d7024fd"
+    },
+    {
+      "title": "configuration-options.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/reference/install-configuration/configuration-options.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/reference/install-configuration/configuration-options.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/reference/install-configuration/configuration-options.md",
+      "sha256": "a015cc7b6bf16e3b24b2e56a07be719a304a79aff2f4e57e5fd7e4bb968490d1"
+    },
+    {
+      "title": "cilium-dbg_bpf_lb.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bpf_lb.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bpf_lb.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bpf_lb.md",
+      "sha256": "add5bf95d2b93a7e8491598481097cf35a340600266e1e5f5407a577b9d23073"
+    },
+    {
+      "title": "audit-logs-aws.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cloud/audit-logs-aws.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cloud/audit-logs-aws.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cloud/audit-logs-aws.mdx",
+      "sha256": "cc3b15c8a0814e9e5022ff5cf4910befe2b7b4bee043d91d81ae44e4aca055d8"
+    },
+    {
+      "title": "ADR-59.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-59.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-59.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-59.md",
+      "sha256": "3835d3fbb14a890a3a724d30d60f70400b22815870eef862e8de1b8c097ebb79"
+    },
+    {
+      "title": "subdomain-gateway.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "src/http-gateways/subdomain-gateway.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/src/http-gateways/subdomain-gateway.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/src/http-gateways/subdomain-gateway.md",
+      "sha256": "aa6620aa3f6669df92218a2bf83ff52275942337f68d0939671ee9900c828475"
+    },
+    {
+      "title": "index.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/design-resilient-systems/index.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/design-resilient-systems/index.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/design-resilient-systems/index.mdx",
+      "sha256": "d9c5f9a31c77ee8c3b9ecf0b7e447353d64014dc7498c78fa6bd48034e54c45f"
+    },
+    {
+      "title": "backup-validation.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/backup-validation.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/backup-validation.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/backup-validation.md",
+      "sha256": "df240970519f15013542960f0bf757c3feec629ea2efb60c736c23b165b28573"
+    },
+    {
+      "title": "build.md",
+      "repository": "apache/druid",
+      "commit": "4315d9cf58c61fb16d6b44dc6df9e159ef6122a0",
+      "relative_path": "docs/development/build.md",
+      "domain": "real-time-analytics-and-olap",
+      "source_url": "https://github.com/apache/druid/blob/4315d9cf58c61fb16d6b44dc6df9e159ef6122a0/docs/development/build.md",
+      "local_path": "sources/web-search-rounds/apache__druid/docs/development/build.md",
+      "sha256": "ffb540e64ad85631765837781fc9fbdc700cb8bb96a5cc4d370ace769fff53b4"
+    },
+    {
+      "title": "cardinality.md",
+      "repository": "grafana/loki",
+      "commit": "e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3",
+      "relative_path": "docs/sources/get-started/labels/cardinality.md",
+      "domain": "log-aggregation-and-observability",
+      "source_url": "https://github.com/grafana/loki/blob/e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3/docs/sources/get-started/labels/cardinality.md",
+      "local_path": "sources/web-search-rounds/grafana__loki/docs/sources/get-started/labels/cardinality.md",
+      "sha256": "0ba5f7380afe5e11ea976185c45f45604dc622759510044f2469d7ba9b13cd46"
+    },
+    {
+      "title": "unsubscribe_auto.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/unsubscribe_auto.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/unsubscribe_auto.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/unsubscribe_auto.html",
+      "sha256": "665d8ed41dd1171f88eb300bc3e38268f76a915af93c980c13ea1973791e71c6"
+    },
+    {
+      "title": "entrypoints.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/reference/install-configuration/entrypoints.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/reference/install-configuration/entrypoints.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/reference/install-configuration/entrypoints.md",
+      "sha256": "ea632683092aebe1e2399d22c95ea8d5cf7294b2e468f87e7fec91b105ba5e77"
+    },
+    {
+      "title": "cilium-dbg_bpf_lb_list.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bpf_lb_list.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bpf_lb_list.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bpf_lb_list.md",
+      "sha256": "a02cb3c15cc7594b6515122617b6502e5d0fd08269f66ecc020b9b041e699b7f"
+    },
+    {
+      "title": "audit-logs-gcp.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cloud/audit-logs-gcp.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cloud/audit-logs-gcp.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cloud/audit-logs-gcp.mdx",
+      "sha256": "9ac37192fa82bc6798494441dc510b74d97a39412e845e68922e306c05d9db37"
+    },
+    {
+      "title": "ADR-6.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-6.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-6.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-6.md",
+      "sha256": "f4544e3a43c5e00cb8a27a392c3d878579ed53eaf34fa20b826dda8b57f0cbba"
+    },
+    {
+      "title": "trustless-gateway.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "src/http-gateways/trustless-gateway.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/src/http-gateways/trustless-gateway.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/src/http-gateways/trustless-gateway.md",
+      "sha256": "c1f9551e1c6c706fd83df36011de18203326fc1fb0378ffc05351c76e9d6d146"
+    },
+    {
+      "title": "plan-for-resilience.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/design-resilient-systems/plan-for-resilience.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/design-resilient-systems/plan-for-resilience.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/design-resilient-systems/plan-for-resilience.mdx",
+      "sha256": "6af5dfa376a703cb739a41acf167d1a64b6bc69835e19ab969be6cab3ceae49a"
+    },
+    {
+      "title": "backup.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/backup.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/backup.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/backup.md",
+      "sha256": "7bfb013a67d5990cca8603cdcb777c8d5841bf4c6c024944e4ee2dbd59694c59"
+    },
+    {
+      "title": "docs-contribute.md",
+      "repository": "apache/druid",
+      "commit": "4315d9cf58c61fb16d6b44dc6df9e159ef6122a0",
+      "relative_path": "docs/development/docs-contribute.md",
+      "domain": "real-time-analytics-and-olap",
+      "source_url": "https://github.com/apache/druid/blob/4315d9cf58c61fb16d6b44dc6df9e159ef6122a0/docs/development/docs-contribute.md",
+      "local_path": "sources/web-search-rounds/apache__druid/docs/development/docs-contribute.md",
+      "sha256": "3778a2cda00b11007955ccf92e5e338ec99fdcbf3c01fb70ba34a132ce5a499d"
+    },
+    {
+      "title": "in-memory.md",
+      "repository": "open-telemetry/opentelemetry-specification",
+      "commit": "041241bf911cf0d74fa8e7249f57f27323760a62",
+      "relative_path": "specification/metrics/sdk_exporters/in-memory.md",
+      "domain": "telemetry-protocols-and-semantic-conventions",
+      "source_url": "https://github.com/open-telemetry/opentelemetry-specification/blob/041241bf911cf0d74fa8e7249f57f27323760a62/specification/metrics/sdk_exporters/in-memory.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry-specification/specification/metrics/sdk_exporters/in-memory.md",
+      "sha256": "1b15cc9734de56c99e803ebac1099ed955c1b9eb4021470f23675c98e2874dc8"
+    },
+    {
+      "title": "modify-default-labels.md",
+      "repository": "grafana/loki",
+      "commit": "e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3",
+      "relative_path": "docs/sources/get-started/labels/modify-default-labels.md",
+      "domain": "log-aggregation-and-observability",
+      "source_url": "https://github.com/grafana/loki/blob/e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3/docs/sources/get-started/labels/modify-default-labels.md",
+      "local_path": "sources/web-search-rounds/grafana__loki/docs/sources/get-started/labels/modify-default-labels.md",
+      "sha256": "03c92104aebb256d551a9b948a6e2ea4f0e53910d840e11787c34043eafe0f55"
+    },
+    {
+      "title": "wildcard_tester.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/wildcard_tester.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/wildcard_tester.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/wildcard_tester.html",
+      "sha256": "c870ae326d0a9afbf5b82a57af94e9b9d6bb55866f909b4b28d54e46df2d45ef"
+    },
+    {
+      "title": "fastproxy.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/reference/install-configuration/experimental/fastproxy.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/reference/install-configuration/experimental/fastproxy.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/reference/install-configuration/experimental/fastproxy.md",
+      "sha256": "32b0459e11c02189b6810b746b09a75d0b758ff78f30cec3ddeb4568c427cca0"
+    },
+    {
+      "title": "cilium-dbg_bpf_lb_maglev.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bpf_lb_maglev.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bpf_lb_maglev.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bpf_lb_maglev.md",
+      "sha256": "750e8afeca23d836867f4da13fce4354db72bbcf8127749fb239abf52d15ab2e"
+    },
+    {
+      "title": "audit-logs.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cloud/audit-logs.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cloud/audit-logs.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cloud/audit-logs.mdx",
+      "sha256": "690294f4883956c5840f1b471210f72280a20bd5a31ec51f88df85acec37cbb3"
+    },
+    {
+      "title": "ADR-60.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-60.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-60.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-60.md",
+      "sha256": "4aa9bfd920ff70a2dfdc5b8bff6c0c179352105ad405a9cd166896029876a20e"
+    },
+    {
+      "title": "web-redirects-file.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "src/http-gateways/web-redirects-file.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/src/http-gateways/web-redirects-file.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/src/http-gateways/web-redirects-file.md",
+      "sha256": "4432e43e36786aa2d04c33aa34d4515275f43a38092d3193761f96beef1dfb65"
+    },
+    {
+      "title": "disaster-recovery.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/design-resilient-systems/principles/disaster-recovery.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/design-resilient-systems/principles/disaster-recovery.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/design-resilient-systems/principles/disaster-recovery.mdx",
+      "sha256": "e8c7fc6e8c06f061b4662cf799ee8d9175d48e25af2c5f155f80b878a48e924c"
+    },
+    {
+      "title": "begin-transaction.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/begin-transaction.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/begin-transaction.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/begin-transaction.md",
+      "sha256": "ed539c97fc4f5e61b7c7afc085d2559f35cd3a612b3ee05f56c95dc338010a08"
+    },
+    {
+      "title": "experimental.md",
+      "repository": "apache/druid",
+      "commit": "4315d9cf58c61fb16d6b44dc6df9e159ef6122a0",
+      "relative_path": "docs/development/experimental.md",
+      "domain": "real-time-analytics-and-olap",
+      "source_url": "https://github.com/apache/druid/blob/4315d9cf58c61fb16d6b44dc6df9e159ef6122a0/docs/development/experimental.md",
+      "local_path": "sources/web-search-rounds/apache__druid/docs/development/experimental.md",
+      "sha256": "b0f4fbea0903b1587c798cfb08e6cdf52268a78d06e92f79767f5458000d67b0"
+    },
+    {
+      "title": "otlp.md",
+      "repository": "open-telemetry/opentelemetry-specification",
+      "commit": "041241bf911cf0d74fa8e7249f57f27323760a62",
+      "relative_path": "specification/metrics/sdk_exporters/otlp.md",
+      "domain": "telemetry-protocols-and-semantic-conventions",
+      "source_url": "https://github.com/open-telemetry/opentelemetry-specification/blob/041241bf911cf0d74fa8e7249f57f27323760a62/specification/metrics/sdk_exporters/otlp.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry-specification/specification/metrics/sdk_exporters/otlp.md",
+      "sha256": "8fe0e102b29933543d74b9122784376a443bbc5e44c48476f69d0ba2b00889a4"
+    },
+    {
+      "title": "structured-metadata.md",
+      "repository": "grafana/loki",
+      "commit": "e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3",
+      "relative_path": "docs/sources/get-started/labels/structured-metadata.md",
+      "domain": "log-aggregation-and-observability",
+      "source_url": "https://github.com/grafana/loki/blob/e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3/docs/sources/get-started/labels/structured-metadata.md",
+      "local_path": "sources/web-search-rounds/grafana__loki/docs/sources/get-started/labels/structured-metadata.md",
+      "sha256": "4687d53af6397fbbee6299b8d99c192b7651263b219a7632662cf176969da581"
+    },
+    {
+      "title": "page.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_layouts/website/page.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_layouts/website/page.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_layouts/website/page.html",
+      "sha256": "6a5ee5df14f597820bab7aeaa09b3cb70c1e998bb00f27b902eb7c27f1002318"
+    },
+    {
+      "title": "plugins.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/reference/install-configuration/experimental/plugins.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/reference/install-configuration/experimental/plugins.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/reference/install-configuration/experimental/plugins.md",
+      "sha256": "ce83f3029d3826e67ae933d6e88f0b57a15dee0928e2fa792cf809bd3d356fd0"
+    },
+    {
+      "title": "cilium-dbg_bpf_lb_maglev_list.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bpf_lb_maglev_list.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bpf_lb_maglev_list.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bpf_lb_maglev_list.md",
+      "sha256": "5b216b91e2ec846a08fdc15b90a2aea7448b3f6981b7b61ffef93dbcde373275"
+    },
+    {
+      "title": "aws-export-s3.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cloud/aws-export-s3.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cloud/aws-export-s3.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cloud/aws-export-s3.mdx",
+      "sha256": "217211c28eac65eded2a0475f1c913a6976c32c7341089771b9f52829cee0298"
+    },
+    {
+      "title": "ADR-7.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-7.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-7.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-7.md",
+      "sha256": "5672bc1646e532298f1cfa94e48ef60b9c283e35c368a7b4c33140956c0f8039"
+    },
+    {
+      "title": "index.html",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "src/index.html",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/src/index.html",
+      "local_path": "sources/web-search-rounds/ipfs__specs/src/index.html",
+      "sha256": "4b47ad3305766f3e7617a47fb360b19faa62071477a295ad50dba925cf365ac5"
+    },
+    {
+      "title": "distributed-systems.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/design-resilient-systems/principles/distributed-systems.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/design-resilient-systems/principles/distributed-systems.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/design-resilient-systems/principles/distributed-systems.mdx",
+      "sha256": "fda41002a14cb5a20f9db777b6d678723b9655662010d75a376c07b5bcced938"
+    },
+    {
+      "title": "bit.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/bit.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/bit.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/bit.md",
+      "sha256": "4f2f9424318dcef9fcf302f710bb37d8d21acb86d7cbcd018b452ae07b33ff0e"
+    },
+    {
+      "title": "aliyun-oss-extensions.md",
+      "repository": "apache/druid",
+      "commit": "4315d9cf58c61fb16d6b44dc6df9e159ef6122a0",
+      "relative_path": "docs/development/extensions-contrib/aliyun-oss-extensions.md",
+      "domain": "real-time-analytics-and-olap",
+      "source_url": "https://github.com/apache/druid/blob/4315d9cf58c61fb16d6b44dc6df9e159ef6122a0/docs/development/extensions-contrib/aliyun-oss-extensions.md",
+      "local_path": "sources/web-search-rounds/apache__druid/docs/development/extensions-contrib/aliyun-oss-extensions.md",
+      "sha256": "327f5e5ce9bd767a05a3a42ac051b3dc0575688e5ab0cffb82a187701350f80b"
+    },
+    {
+      "title": "prometheus.md",
+      "repository": "open-telemetry/opentelemetry-specification",
+      "commit": "041241bf911cf0d74fa8e7249f57f27323760a62",
+      "relative_path": "specification/metrics/sdk_exporters/prometheus.md",
+      "domain": "telemetry-protocols-and-semantic-conventions",
+      "source_url": "https://github.com/open-telemetry/opentelemetry-specification/blob/041241bf911cf0d74fa8e7249f57f27323760a62/specification/metrics/sdk_exporters/prometheus.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry-specification/specification/metrics/sdk_exporters/prometheus.md",
+      "sha256": "c0d6ae143cd58f46c28aac4d8fcf7a1dd6e512c5dd5972b7d48e34e4b27fe831"
+    },
+    {
+      "title": "overview.md",
+      "repository": "grafana/loki",
+      "commit": "e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3",
+      "relative_path": "docs/sources/get-started/overview.md",
+      "domain": "log-aggregation-and-observability",
+      "source_url": "https://github.com/grafana/loki/blob/e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3/docs/sources/get-started/overview.md",
+      "local_path": "sources/web-search-rounds/grafana__loki/docs/sources/get-started/overview.md",
+      "sha256": "2ef3614bd1ca9da3b3ad995c382f5824958293817c7b6d6e1e5e979d0f34788c"
+    },
+    {
+      "title": "building_the_book.md",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "building_the_book.md",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/building_the_book.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/building_the_book.md",
+      "sha256": "4d00dc285f0b8baeb4ca34c8381d6cd47cbecbf5cf13038143812ceb1fc3813a"
+    },
+    {
+      "title": "healthcheck.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/reference/install-configuration/observability/healthcheck.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/reference/install-configuration/observability/healthcheck.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/reference/install-configuration/observability/healthcheck.md",
+      "sha256": "e75834d150e379934208b579649be556a4b111372887ad9e343cc87512c2a1f3"
+    },
+    {
+      "title": "cilium-dbg_bpf_metrics.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bpf_metrics.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bpf_metrics.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bpf_metrics.md",
+      "sha256": "ca460788b0a4a53b17c473ebfcd7e5089f65d150595ced2c90fcc4ec23345387"
+    },
+    {
+      "title": "actions-usage.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cloud/billing-and-usage/actions-usage.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cloud/billing-and-usage/actions-usage.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cloud/billing-and-usage/actions-usage.mdx",
+      "sha256": "8c7459838cf214f5c539f0967a867ad630799fb2701f4e722dee84eb7eecdce8"
+    },
+    {
+      "title": "ADR-8.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-8.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-8.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-8.md",
+      "sha256": "eb9aabc16f495c1dcf4ef14b9a18402cef17694cbfb6c07bb17bf2189ffbd6e9"
+    },
+    {
+      "title": "ipfs-uri.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "src/ipfs-uri.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/src/ipfs-uri.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/src/ipfs-uri.md",
+      "sha256": "54bb1213a40662bf744de2430f02de8c64db26ce6383764f0f2aadb2a23a3e87"
+    },
+    {
+      "title": "scale-and-tune-performance.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/design-resilient-systems/scale-and-tune-performance.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/design-resilient-systems/scale-and-tune-performance.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/design-resilient-systems/scale-and-tune-performance.mdx",
+      "sha256": "3b9c0b0bc821a0f7f920ed1eb9efe10302579c9c09e7be97a3e19895cd8213b6"
+    },
+    {
+      "title": "bool.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/bool.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/bool.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/bool.md",
+      "sha256": "86f3e7511b48342bd7b4fbf9155b981765f3a96d029322655a85f3417446d251"
+    },
+    {
+      "title": "ambari-metrics-emitter.md",
+      "repository": "apache/druid",
+      "commit": "4315d9cf58c61fb16d6b44dc6df9e159ef6122a0",
+      "relative_path": "docs/development/extensions-contrib/ambari-metrics-emitter.md",
+      "domain": "real-time-analytics-and-olap",
+      "source_url": "https://github.com/apache/druid/blob/4315d9cf58c61fb16d6b44dc6df9e159ef6122a0/docs/development/extensions-contrib/ambari-metrics-emitter.md",
+      "local_path": "sources/web-search-rounds/apache__druid/docs/development/extensions-contrib/ambari-metrics-emitter.md",
+      "sha256": "932a09ca6116da375b5782619af3a6cd8c71a34a969559e8433daea386f8eb64"
+    },
+    {
+      "title": "stdout.md",
+      "repository": "open-telemetry/opentelemetry-specification",
+      "commit": "041241bf911cf0d74fa8e7249f57f27323760a62",
+      "relative_path": "specification/metrics/sdk_exporters/stdout.md",
+      "domain": "telemetry-protocols-and-semantic-conventions",
+      "source_url": "https://github.com/open-telemetry/opentelemetry-specification/blob/041241bf911cf0d74fa8e7249f57f27323760a62/specification/metrics/sdk_exporters/stdout.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry-specification/specification/metrics/sdk_exporters/stdout.md",
+      "sha256": "38808d3252536154cde75cf9c0c1830a580f96293b8e9011f59bfb87fb12ae8f"
+    },
+    {
+      "title": "acks.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "docs/developer/concepts/acks.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/docs/developer/concepts/acks.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/docs/developer/concepts/acks.html",
+      "sha256": "d1e34bd9df44bf3b71b6cdaf500d35c2d0383d4225d7a4849d09e664891094d2"
+    },
+    {
+      "title": "logs-and-accesslogs.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/reference/install-configuration/observability/logs-and-accesslogs.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/reference/install-configuration/observability/logs-and-accesslogs.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/reference/install-configuration/observability/logs-and-accesslogs.md",
+      "sha256": "f9bc7046f808fd9c523a10e9081159c9600d2e5e7729de00848e908cfae2680c"
+    },
+    {
+      "title": "cilium-dbg_bpf_metrics_flush.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bpf_metrics_flush.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bpf_metrics_flush.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bpf_metrics_flush.md",
+      "sha256": "3a97ff350d64628d3be38bcd589f854ff96c85343fa9d2ceb43fb7c772c1f9e7"
+    },
+    {
+      "title": "billing-api.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cloud/billing-and-usage/billing-api.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cloud/billing-and-usage/billing-api.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cloud/billing-and-usage/billing-api.mdx",
+      "sha256": "4949240143daac581ef59715889b04f4d4ec878ea23ceaf3a3f3b06edf06981e"
+    },
+    {
+      "title": "ADR-9.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-9.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-9.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-9.md",
+      "sha256": "7512638133c3f14100f87ebd0be27e0ffce2bbdd4c7ab4a0eb451eeea754f9c0"
+    },
+    {
+      "title": "secure-distributed-systems.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/design-resilient-systems/secure-distributed-systems.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/design-resilient-systems/secure-distributed-systems.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/design-resilient-systems/secure-distributed-systems.mdx",
+      "sha256": "59c6e43d9f4a99ce25a6d49b06748eb4e1cf628234a062a0f2d491754955f8f0"
+    },
+    {
+      "title": "build-a-csharp-app-with-cockroachdb.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/build-a-csharp-app-with-cockroachdb.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/build-a-csharp-app-with-cockroachdb.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/build-a-csharp-app-with-cockroachdb.md",
+      "sha256": "7389bb7b97cdd72f79091df7ea608706396ecb41faeeb990f72331748d8b23f7"
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+{
+  "round": 26,
+  "limit": 100,
+  "downloaded": 100,
+  "skipped_duplicate_or_short": 210,
+  "articles": [
+    {
+      "title": "triggers.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/triggers.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/triggers.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/triggers.adoc",
+      "sha256": "eae739afefdb8fd9761d27e0f5102705d6430544134d8e7dc5d7c103498e3513"
+    },
+    {
+      "title": "string_handling.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/string_handling.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/string_handling.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/string_handling.md",
+      "sha256": "3f22727494654de43952d646a2c03edea278ada2eb20c3ee25a0e3f0d27c45f5"
+    },
+    {
+      "title": "Pinning_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Pinning_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Pinning_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Pinning_Cheat_Sheet.md",
+      "sha256": "14b32ec968d59b42647ca073551a5d07c307ad2efbb17a5a1b08730a44dcb7ed"
+    },
+    {
+      "title": "types.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/types.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/types.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/types.adoc",
+      "sha256": "952029c99d5559f4f8f2ff52d6260daf96142a36cff3a9d5a1cf7bcc15cef482"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/css-framework/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/css-framework/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/css-framework/index.md",
+      "sha256": "8886c6a4370adc3ecb54ca17ed4c8a054f0b78da19d10faa4ba7b294a3328886"
+    },
+    {
+      "title": "unit_format.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/unit_format.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/unit_format.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/unit_format.md",
+      "sha256": "251119348ef6c578b5d1abe2175d543a8395e06fbb85e5c7dccd41568d9e6786"
+    },
+    {
+      "title": "Prototype_Pollution_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Prototype_Pollution_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Prototype_Pollution_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Prototype_Pollution_Prevention_Cheat_Sheet.md",
+      "sha256": "ff29db769190f2f6997b6c174ec56434c2d7ac77a65e0897fe6c34d26898ef49"
+    },
+    {
+      "title": "data-modeling_conceptual.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/data-modeling/data-modeling_conceptual.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_conceptual.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_conceptual.adoc",
+      "sha256": "090028133a1d8812c9a7afbc346a1a55285af3a8e91f69d8c63a6dd1d0eda495"
+    },
+    {
+      "title": "conditions_overview.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/conditions_overview.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/conditions_overview.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/conditions_overview.md",
+      "sha256": "326c5981b4f64b8903bd1ea51d3dc10748e3b907ffaf541009be835f5b8687d3"
+    },
+    {
+      "title": "Query_Parameterization_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Query_Parameterization_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Query_Parameterization_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Query_Parameterization_Cheat_Sheet.md",
+      "sha256": "8e64e329d4ce874cea7dfb9a5ccc22d3668130140947cdfb2d56754cca576947"
+    },
+    {
+      "title": "data-modeling_logical.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/data-modeling/data-modeling_logical.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_logical.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_logical.adoc",
+      "sha256": "6a0240655892249c681874621433edc7ce3fe45b45b261a5df59796ef284fbe1"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/docker-swarm-container-orchestration/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/docker-swarm-container-orchestration/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/docker-swarm-container-orchestration/index.md",
+      "sha256": "4685e300530cc7ffa19c8203550cc3dcde4263ec90631f4c82289a5d745ccb7f"
+    },
+    {
+      "title": "includesaggregationlevelcurrencydifferences.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includesaggregationlevelcurrencydifferences.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includesaggregationlevelcurrencydifferences.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includesaggregationlevelcurrencydifferences.md",
+      "sha256": "a4e7beb06ddab57925fe3cf516c14de2876bb5ad809e621efc8ad824180543dd"
+    },
+    {
+      "title": "RAG_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/RAG_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/RAG_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/RAG_Security_Cheat_Sheet.md",
+      "sha256": "45f87022a5e234e1435325c8ef2e91ed1519ede5560d1d54fd0b48f1c9bdd093"
+    },
+    {
+      "title": "data-modeling_physical.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/data-modeling/data-modeling_physical.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_physical.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_physical.adoc",
+      "sha256": "8a9a8b7d8d077733cff3e42cf4317e0cafc56ba7ca35146cefef9498c3465b6b"
+    },
+    {
+      "title": "includesavailabilityzones.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includesavailabilityzones.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includesavailabilityzones.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includesavailabilityzones.md",
+      "sha256": "c634571075c2c63034723cb3095c21a75f04c8c7135d8c02982e3c6abb7455a6"
+    },
+    {
+      "title": "REST_Assessment_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/REST_Assessment_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/REST_Assessment_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/REST_Assessment_Cheat_Sheet.md",
+      "sha256": "82d04522582c3ba8d7986fb0138364de5bedc916256fb10717a6eef3c4914f09"
+    },
+    {
+      "title": "data-modeling_queries.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/data-modeling/data-modeling_queries.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_queries.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_queries.adoc",
+      "sha256": "0172a76220043c9e19ed49f1b5d8d28632445555ad8eb34066de6eb8a74a5908"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/environment-variable-configuration/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/environment-variable-configuration/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/environment-variable-configuration/index.md",
+      "sha256": "e8ab79a9fa9403553baf900ac8ff5301de26dd31bd5c51df128d0bccd6b5d060"
+    },
+    {
+      "title": "includesbillingpaymentcurrencydifferences.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includesbillingpaymentcurrencydifferences.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includesbillingpaymentcurrencydifferences.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includesbillingpaymentcurrencydifferences.md",
+      "sha256": "c739d0a49d78605e98a49a8909f1efdfb9ce3780532166e85a03ce9f7460afe3"
+    },
+    {
+      "title": "REST_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/REST_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/REST_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/REST_Security_Cheat_Sheet.md",
+      "sha256": "f2fe3313fefc45bf8866af465bcdc85e2dd3f488c8e5b701f0c7cf3766a86fdf"
+    },
+    {
+      "title": "data-modeling_rdbms.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/data-modeling/data-modeling_rdbms.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_rdbms.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_rdbms.adoc",
+      "sha256": "875590df5355c93c2b275de7aef3164ea7250038bc1d857ab9ed69869cd5a3ca"
+    },
+    {
+      "title": "includescapacityreservations.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includescapacityreservations.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includescapacityreservations.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includescapacityreservations.md",
+      "sha256": "f566719a74d1cd08bb411e1b6259a43a69ee91d398b43a9fdd6d2a9f7a38a2d1"
+    },
+    {
+      "title": "Ruby_on_Rails_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Ruby_on_Rails_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Ruby_on_Rails_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Ruby_on_Rails_Cheat_Sheet.md",
+      "sha256": "dcc48f76f34455a12048552694fe0e5a9399d145dfe5fc0f0cfba2139cc3a752"
+    },
+    {
+      "title": "data-modeling_refining.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/data-modeling/data-modeling_refining.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_refining.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_refining.adoc",
+      "sha256": "063043b38c49aeb9c213913df4c970177c418ebba1f1914db5a070f85dd966a6"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/go-programming-language/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/go-programming-language/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/go-programming-language/index.md",
+      "sha256": "1cba9cdaec4c7902373d7bc2a7e3fe3b126e12a40753be288ae3726716cc3507"
+    },
+    {
+      "title": "includescommitmentdiscounts.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includescommitmentdiscounts.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includescommitmentdiscounts.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includescommitmentdiscounts.md",
+      "sha256": "f512cd3a0343fc39455a89b17f50ef025f80861fb2aa0df835b80c7b217e046b"
+    },
+    {
+      "title": "SAML_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/SAML_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/SAML_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/SAML_Security_Cheat_Sheet.md",
+      "sha256": "ef5d76b72b71955839b5fa93574619e95431269e8e3a166b567de030d3ada79f"
+    },
+    {
+      "title": "data-modeling_schema.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/data-modeling/data-modeling_schema.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_schema.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_schema.adoc",
+      "sha256": "34aff3403d3a17798a06065fa960749c068b43604ba9e400381e1b807210561f"
+    },
+    {
+      "title": "includescommitmentprograms.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includescommitmentprograms.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includescommitmentprograms.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includescommitmentprograms.md",
+      "sha256": "f54937d5a27c90f770c07ca04dd41d5c1316ddf3a32ba6822696fb99be85e943"
+    },
+    {
+      "title": "SQL_Injection_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.md",
+      "sha256": "de2cbd95e633a97dd40f0c89e2d3ab8411c9385e5715505d1ea655f43ab60e9c"
+    },
+    {
+      "title": "data-modeling_tools.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/data-modeling/data-modeling_tools.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_tools.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/data-modeling/data-modeling_tools.adoc",
+      "sha256": "382ff6603aee1f29e76b5cc45ccf80aab21b4d789dd685e4bac3e292a061fd4b"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/google-cloud-platform/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/google-cloud-platform/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/google-cloud-platform/index.md",
+      "sha256": "f7c4d40447d037ea6ff069277e52f1a50b053abf5c3fc9971f218528b6eb63b5"
+    },
+    {
+      "title": "includescontractcommitments.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includescontractcommitments.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includescontractcommitments.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includescontractcommitments.md",
+      "sha256": "770d287284beb3f34328d67661485041d9fceb46bcb0367156b675af5e591daa"
+    },
+    {
+      "title": "Secrets_Management_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Secrets_Management_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Secrets_Management_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Secrets_Management_Cheat_Sheet.md",
+      "sha256": "d06b58f84fc3df35f2fbb50f56da18b0e73d7553c84c9929e64c6176eb9fe8dd"
+    },
+    {
+      "title": "index.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/data-modeling/index.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/data-modeling/index.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/data-modeling/index.adoc",
+      "sha256": "9baa2fe1d9c7d6764efa574a5a1141127d419c3dce2501bfd2381c1ef6fe2688"
+    },
+    {
+      "title": "includeslistunitprices.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includeslistunitprices.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includeslistunitprices.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includeslistunitprices.md",
+      "sha256": "6cb3c599da152a5dd3fbed5457a30afde92d9bc31a13977ba1e90077dee794d9"
+    },
+    {
+      "title": "Secure_AI_Model_Ops_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Secure_AI_Model_Ops_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Secure_AI_Model_Ops_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Secure_AI_Model_Ops_Cheat_Sheet.md",
+      "sha256": "e0af7bccf7b9706dbb013a3de0a91cff717dbcdb4227ee7765e4a97352c3861b"
+    },
+    {
+      "title": "intro.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/data-modeling/intro.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/data-modeling/intro.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/data-modeling/intro.adoc",
+      "sha256": "dd95552cb9a64a5e8a6d1ef7fe1a82a0c5763de8361d0388b1a08710e3c4d56b"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/high-trust-teamwork/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/high-trust-teamwork/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/high-trust-teamwork/index.md",
+      "sha256": "f8651bb5e5fc400740910518f22a2fd333a4ccbd682157bd9e6f182df3904864"
+    },
+    {
+      "title": "includesmultiplebillingaccounttypes.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includesmultiplebillingaccounttypes.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includesmultiplebillingaccounttypes.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includesmultiplebillingaccounttypes.md",
+      "sha256": "d3a270cc849d0efa8ec64702c093c29f01667b8160a52c8b7e938080181df7b7"
+    },
+    {
+      "title": "Secure_Cloud_Architecture_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Secure_Cloud_Architecture_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Secure_Cloud_Architecture_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Secure_Cloud_Architecture_Cheat_Sheet.md",
+      "sha256": "1179e00b62d21bd4ed05322ffd072a6cee38dc9e8aa4ee1ab2794c88e6e4c9fd"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/index.md",
+      "sha256": "ad08b93b7aff16c4527ae7c8d6a15c1be6fc5f6ccac02292799ddcbb795fed13"
+    },
+    {
+      "title": "includesmultiplepricingcategories.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includesmultiplepricingcategories.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includesmultiplepricingcategories.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includesmultiplepricingcategories.md",
+      "sha256": "a2152c1b4295011bfe100364407a11936e3b4532a5c63d8a8bcae0cda0caaddc"
+    },
+    {
+      "title": "Secure_Code_Review_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Secure_Code_Review_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Secure_Code_Review_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Secure_Code_Review_Cheat_Sheet.md",
+      "sha256": "b58b9afaeadf7482bd81b7cab93b6f4da0be5f79894c0102338e48ed8e64b842"
+    },
+    {
+      "title": "cassandra-quickstart.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/getting-started/cassandra-quickstart.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/getting-started/cassandra-quickstart.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/getting-started/cassandra-quickstart.adoc",
+      "sha256": "90a6f995a34791793ebc0484646f98b602db5c5b44046f39bcd66f89b95f4df6"
+    },
+    {
+      "title": "includesmultiplesubaccounttypes.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includesmultiplesubaccounttypes.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includesmultiplesubaccounttypes.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includesmultiplesubaccounttypes.md",
+      "sha256": "c0762e2a5e91e6ca89e4b3101829df099b5480c96918bd9f1bdc757053db75d6"
+    },
+    {
+      "title": "Secure_Coding_with_AI_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.md",
+      "sha256": "27d3d2a774bb71c74105026a124f81061cc1d34c4ebb056a52e12bf2be6384a4"
+    },
+    {
+      "title": "configuring.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/getting-started/configuring.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/getting-started/configuring.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/getting-started/configuring.adoc",
+      "sha256": "5d8397ab2522bb3bfe07ec715b150aa6e5b0f52cdffe25be25d9e548e6aa47a1"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/java-programming-language/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/java-programming-language/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/java-programming-language/index.md",
+      "sha256": "3f84720a8945a7592986190b983a46769affd4b79ece2fac27c79f37acd62b38"
+    },
+    {
+      "title": "includesnegotiatedpricing.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includesnegotiatedpricing.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includesnegotiatedpricing.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includesnegotiatedpricing.md",
+      "sha256": "28b89f307e82a2bc7693cc0115cdfc44592e63be5a5ef2a605ecc71995e44f84"
+    },
+    {
+      "title": "Secure_Product_Design_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Secure_Product_Design_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Secure_Product_Design_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Secure_Product_Design_Cheat_Sheet.md",
+      "sha256": "ca13ea2b9da7f0886b8f502d5f76c213076aa914158be71b5faca4754cfc0126"
+    },
+    {
+      "title": "drivers.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/getting-started/drivers.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/getting-started/drivers.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/getting-started/drivers.adoc",
+      "sha256": "7a30f152d06c7b0e7382de9cda0199f1506e657baee37592ef81917a433d8149"
+    },
+    {
+      "title": "includespartialupfrontpayments.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includespartialupfrontpayments.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includespartialupfrontpayments.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includespartialupfrontpayments.md",
+      "sha256": "315982eb763e98467163e537c2a32740e282720a315e6bec3745785b1a539cd3"
+    },
+    {
+      "title": "Securing_Cascading_Style_Sheets_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.md",
+      "sha256": "ef65ed75281cd51c918ea32e7a72da0a8e2401c51ff92165d4f6cf5cf641d9b2"
+    },
+    {
+      "title": "index.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/getting-started/index.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/getting-started/index.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/getting-started/index.adoc",
+      "sha256": "a1b422a4f890830482826b25969371c9f563ecdc15f65df723cee68ed86dabae"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/kubernetes-container-orchestration/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/kubernetes-container-orchestration/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/kubernetes-container-orchestration/index.md",
+      "sha256": "2c1d04ae25b6c30023888a07563d017ddf20a0f4af8c341c19b6c6be6150f9f6"
+    },
+    {
+      "title": "includespayableinvoices.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includespayableinvoices.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includespayableinvoices.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includespayableinvoices.md",
+      "sha256": "31e41bbd64eb721a26ff8e5c6756a50bc2daa5cca120373693236495c2b1ffc3"
+    },
+    {
+      "title": "Security_Terminology_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Security_Terminology_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Security_Terminology_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Security_Terminology_Cheat_Sheet.md",
+      "sha256": "1b093f8cb5943129d4a1e30b86c5e49945cf9f94c68d7fb80c6d395661357392"
+    },
+    {
+      "title": "mtlsauthenticators.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/getting-started/mtlsauthenticators.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/getting-started/mtlsauthenticators.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/getting-started/mtlsauthenticators.adoc",
+      "sha256": "adfb0227d1a970b3a4d08810f05e3594c953908dd4c04e6c9bb4644b6264ee34"
+    },
+    {
+      "title": "includespricingbillingcurrencydifferences.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includespricingbillingcurrencydifferences.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includespricingbillingcurrencydifferences.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includespricingbillingcurrencydifferences.md",
+      "sha256": "8a42060ea9d85475d645cc74d07704d4840ea370e43fdd2a44150883ebf7356f"
+    },
+    {
+      "title": "Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md",
+      "sha256": "cd6015e47ac2d7a9735115e2a8230c21995abbbc8b3b57c9854bc8e5f8d90436"
+    },
+    {
+      "title": "production.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/getting-started/production.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/getting-started/production.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/getting-started/production.adoc",
+      "sha256": "012798f17e3dbea1f427d9db0914ca33922bf6e67bc4836abc4631dfb80ad625"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/metrics-monitors-alerts/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/metrics-monitors-alerts/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/metrics-monitors-alerts/index.md",
+      "sha256": "812dbe99cb23ee69f9234a7db4a4ad7e3eb1f47a2d5924383c628a1c77d0a1a2"
+    },
+    {
+      "title": "includesprovisionedresources.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includesprovisionedresources.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includesprovisionedresources.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includesprovisionedresources.md",
+      "sha256": "51849153c4d4f22a6811c67d2f96fe51396702b27807c06ad8e8a4ff71c373db"
+    },
+    {
+      "title": "Serverless_FaaS_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Serverless_FaaS_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Serverless_FaaS_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Serverless_FaaS_Security_Cheat_Sheet.md",
+      "sha256": "a9b45f87f520abe76a441756b3714b23735cb0c1d31462a0c89154e42d7a7686"
+    },
+    {
+      "title": "querying.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/getting-started/querying.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/getting-started/querying.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/getting-started/querying.adoc",
+      "sha256": "dcab58869f3cfa7362576cefb09e83755fbb5884ad5c494b6146ddc89b94141e"
+    },
+    {
+      "title": "includespurchaseordernumbers.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includespurchaseordernumbers.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includespurchaseordernumbers.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includespurchaseordernumbers.md",
+      "sha256": "076f658151e06c79967bd58c46c477e6447343f32cb502728942b3efe718d993"
+    },
+    {
+      "title": "Session_Management_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Session_Management_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Session_Management_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Session_Management_Cheat_Sheet.md",
+      "sha256": "d53fc6b443a2a4070dd2db0b3fffa1259696a291297e2444ef466f10501d81e8"
+    },
+    {
+      "title": "secure-access.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/secure-systems/infrastructure/secure-access.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/secure-systems/infrastructure/secure-access.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/secure-systems/infrastructure/secure-access.mdx",
+      "sha256": "669a3d56340fdc037a9ea69bdeeed3b245879187ff58cf76dee6a61ed064d568"
+    },
+    {
+      "title": "choose-a-deployment-option.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/choose-a-deployment-option.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/choose-a-deployment-option.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/choose-a-deployment-option.md",
+      "sha256": "eeb5c6bb9e50725b94630cd3ee3e525c3f62134482e9792dae1bfc311b0c3537"
+    },
+    {
+      "title": "sai-quickstart.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/getting-started/sai-quickstart.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/getting-started/sai-quickstart.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/getting-started/sai-quickstart.adoc",
+      "sha256": "d5a45598ce586903ec7c8f442f47626894f68377b24e6d31e194dee0e2a8fad3"
+    },
+    {
+      "title": "druid-pac4j.md",
+      "repository": "apache/druid",
+      "commit": "4315d9cf58c61fb16d6b44dc6df9e159ef6122a0",
+      "relative_path": "docs/development/extensions-core/druid-pac4j.md",
+      "domain": "real-time-analytics-and-olap",
+      "source_url": "https://github.com/apache/druid/blob/4315d9cf58c61fb16d6b44dc6df9e159ef6122a0/docs/development/extensions-core/druid-pac4j.md",
+      "local_path": "sources/web-search-rounds/apache__druid/docs/development/extensions-core/druid-pac4j.md",
+      "sha256": "af277c6b5490fabd3b271c52043aa3b719ef8714e008df9bd87ef6be5c94dd55"
+    },
+    {
+      "title": "_index.md",
+      "repository": "grafana/loki",
+      "commit": "e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3",
+      "relative_path": "docs/sources/query/log_queries/_index.md",
+      "domain": "log-aggregation-and-observability",
+      "source_url": "https://github.com/grafana/loki/blob/e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3/docs/sources/query/log_queries/_index.md",
+      "local_path": "sources/web-search-rounds/grafana__loki/docs/sources/query/log_queries/_index.md",
+      "sha256": "1962096ce98160bdf8ed0ce8bb414065f598fa0a5130e3e539769f1a847a9725"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/microsoft-azure-cloud-infrastructure/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/microsoft-azure-cloud-infrastructure/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/microsoft-azure-cloud-infrastructure/index.md",
+      "sha256": "1ac040591fa99e8eecc442987a73c88b5416db9fbea486a770ade0482c0cc536"
+    },
+    {
+      "title": "includesregions.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includesregions.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includesregions.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includesregions.md",
+      "sha256": "dbdf9686eb903d8ebfceb7527f7b600d963105d1969f1d6eb4c79cb8ea42bd9b"
+    },
+    {
+      "title": "Software_Supply_Chain_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Software_Supply_Chain_Security_Cheat_Sheet.md",
+      "sha256": "a25b399d7ef0eed1fda066c584d3b8eb95d1b33cb924058169df969aa8490f6b"
+    },
+    {
+      "title": "intro.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "docs/developer/sending/intro.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/docs/developer/sending/intro.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/docs/developer/sending/intro.html",
+      "sha256": "d13ad3a9a239321c3733480ab69b77d9bf153e743967380069d0068afba7a54e"
+    },
+    {
+      "title": "hmac.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/reference/routing-configuration/http/middlewares/hmac.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/reference/routing-configuration/http/middlewares/hmac.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/reference/routing-configuration/http/middlewares/hmac.md",
+      "sha256": "75b7f7293de8a3ae6b0931815e7f35cbcae34288e374104eacdd55db2c480128"
+    },
+    {
+      "title": "cilium-dbg_config_get.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_config_get.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_config_get.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_config_get.md",
+      "sha256": "b8b6a84b967807b79ca289cba4988d49b96a50896f5b2d981e88cb03b5fdabd8"
+    },
+    {
+      "title": "automated.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cloud/migrate/automated.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cloud/migrate/automated.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cloud/migrate/automated.mdx",
+      "sha256": "35b2f66e6d94014615ef8309cca6cdfd815b21fd4267458a4879d62dbac2f853"
+    },
+    {
+      "title": "zero-trust-security.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/secure-systems/infrastructure/zero-trust-security.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/secure-systems/infrastructure/zero-trust-security.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/secure-systems/infrastructure/zero-trust-security.mdx",
+      "sha256": "dcfd27f01ca00b334c47dac368bfb8f811f779d385b4bbfb605aa56c5d3ef17f"
+    },
+    {
+      "title": "choosing-a-multi-region-configuration.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/choosing-a-multi-region-configuration.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/choosing-a-multi-region-configuration.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/choosing-a-multi-region-configuration.md",
+      "sha256": "967dd8708b826dc504ac80c186da0223261442d24b2d319c7090acecb7fe5220"
+    },
+    {
+      "title": "vector-search-quickstart.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/getting-started/vector-search-quickstart.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/getting-started/vector-search-quickstart.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/getting-started/vector-search-quickstart.adoc",
+      "sha256": "b7c0b0ac36b13101322c702f7608a0a483bce8c48ed3537ea813059dd4cbbe44"
+    },
+    {
+      "title": "_index.md",
+      "repository": "grafana/loki",
+      "commit": "e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3",
+      "relative_path": "docs/sources/query/logcli/_index.md",
+      "domain": "log-aggregation-and-observability",
+      "source_url": "https://github.com/grafana/loki/blob/e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3/docs/sources/query/logcli/_index.md",
+      "local_path": "sources/web-search-rounds/grafana__loki/docs/sources/query/logcli/_index.md",
+      "sha256": "ac19903db53cdf795f29d0c7ef778feee51129f0f3ead2e48d2527d1094157cb"
+    },
+    {
+      "title": "includesresourcetypeassignment.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includesresourcetypeassignment.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includesresourcetypeassignment.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includesresourcetypeassignment.md",
+      "sha256": "323aace86cd9df2b884c7d0364b20aafb9a247f95971fa3560a220e3c072cb3e"
+    },
+    {
+      "title": "Subdomain_Takeover_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Subdomain_Takeover_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Subdomain_Takeover_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Subdomain_Takeover_Prevention_Cheat_Sheet.md",
+      "sha256": "ad89e29872f2e82bbd3c7fa74b40513322458c4cd3596bbba2e66d36e5883490"
+    },
+    {
+      "title": "replyto.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "docs/developer/sending/replyto.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/docs/developer/sending/replyto.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/docs/developer/sending/replyto.html",
+      "sha256": "703821070c887c4614510043240f42071d2ad1cbbf6a85c0e64e1b89db515127"
+    },
+    {
+      "title": "inflightreq.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/reference/routing-configuration/http/middlewares/inflightreq.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/reference/routing-configuration/http/middlewares/inflightreq.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/reference/routing-configuration/http/middlewares/inflightreq.md",
+      "sha256": "51d6bda2e886633c70d34d79fe77b5586edeae35668a453b9564fb36c3a61757"
+    },
+    {
+      "title": "cilium-dbg_debuginfo.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_debuginfo.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_debuginfo.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_debuginfo.md",
+      "sha256": "74d9974682d6a56a60254e7d2b4d7f3484a71dc31dfe1bb2c1acd18c68155615"
+    },
+    {
+      "title": "estimate-actions.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cloud/migrate/estimate-actions.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cloud/migrate/estimate-actions.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cloud/migrate/estimate-actions.mdx",
+      "sha256": "2a3c33687de5ab77276fb15571d2fb0be37cc32fa390e89715c36dd6efc46b51"
+    },
+    {
+      "title": "detect-leaked-secrets.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/secure-systems/secrets/manage-leaked-secrets/detect-leaked-secrets.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/secure-systems/secrets/manage-leaked-secrets/detect-leaked-secrets.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/secure-systems/secrets/manage-leaked-secrets/detect-leaked-secrets.mdx",
+      "sha256": "1f4ca9651884e69dac0dde60672b47d004510f060c4f69a5a58f8dfea35540bf"
+    },
+    {
+      "title": "citext.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/citext.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/citext.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/citext.md",
+      "sha256": "2bf9dbc6e98569a6b767ad3fa292ae38a0063005fda9073be40cf2cd03efdbcc"
+    },
+    {
+      "title": "installing.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/installing/installing.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/installing/installing.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/installing/installing.adoc",
+      "sha256": "b4e507c38e4df717128c6462533163d0bb454162f3d34c8cd890fdec944edcce"
+    },
+    {
+      "title": "google.md",
+      "repository": "apache/druid",
+      "commit": "4315d9cf58c61fb16d6b44dc6df9e159ef6122a0",
+      "relative_path": "docs/development/extensions-core/google.md",
+      "domain": "real-time-analytics-and-olap",
+      "source_url": "https://github.com/apache/druid/blob/4315d9cf58c61fb16d6b44dc6df9e159ef6122a0/docs/development/extensions-core/google.md",
+      "local_path": "sources/web-search-rounds/apache__druid/docs/development/extensions-core/google.md",
+      "sha256": "c9f1a759609ce3163fd61554284e0d83fb307bd086f5a0206a7449fb72484322"
+    },
+    {
+      "title": "getting-started.md",
+      "repository": "grafana/loki",
+      "commit": "e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3",
+      "relative_path": "docs/sources/query/logcli/getting-started.md",
+      "domain": "log-aggregation-and-observability",
+      "source_url": "https://github.com/grafana/loki/blob/e377eb1b7bcfa3a34eb3d0ad7cf93dcaeb8a6fe3/docs/sources/query/logcli/getting-started.md",
+      "local_path": "sources/web-search-rounds/grafana__loki/docs/sources/query/logcli/getting-started.md",
+      "sha256": "a2a08325f83a60d79d4e9cd427edba150b2b206eb135a4cc31aa898700a1b9ce"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/microsoft-azure-devops/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/microsoft-azure-devops/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/microsoft-azure-devops/index.md",
+      "sha256": "7afb62cbea8c8ff206f1f353235894297a616c7ab1cfaf2ef8b34ff2b12b68e8"
+    },
+    {
+      "title": "includessplitcostallocation.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/conditions/includessplitcostallocation.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/conditions/includessplitcostallocation.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/conditions/includessplitcostallocation.md",
+      "sha256": "679db82a97d6290f4b38e678989aabe775a7013b6cbd3f832864ae8a3c992a79"
+    },
+    {
+      "title": "Symfony_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Symfony_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Symfony_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Symfony_Cheat_Sheet.md",
+      "sha256": "4fcc39983ddaaf11a418143c443dccbd9e6536c8ee5ae5bc58af718c7e2c93d0"
+    },
+    {
+      "title": "request_reply.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "docs/developer/sending/request_reply.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/docs/developer/sending/request_reply.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/docs/developer/sending/request_reply.html",
+      "sha256": "03f476b0b229d7291923802529a1709c545ffb10ea5d3242dc8ed3f92994a26d"
+    }
+  ]
+}

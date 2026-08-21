@@ -1,0 +1,1008 @@
+{
+  "round": 9,
+  "limit": 100,
+  "downloaded": 100,
+  "skipped_duplicate_or_short": 44,
+  "articles": [
+    {
+      "title": "development.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/development.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/development.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/development.md",
+      "sha256": "c4c15635e4907a0b97ae62cf16609a4e839209faec7026646d410fa87b4f5e1a"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/mesh/webhook/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/mesh/webhook/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/mesh/webhook/index.md",
+      "sha256": "547afb13a014391ba64c5f308f6a47fb80d1d66b3ee331fe6ced8306ac8a5303"
+    },
+    {
+      "title": "pip-249.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-249.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-249.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-249.md",
+      "sha256": "b2ee5989e5c4a4e8eb123e760e13ab06c4438c9f8a1c43cd35ee736fd1df124e"
+    },
+    {
+      "title": "docker-deployment.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/docker-deployment.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/docker-deployment.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/docker-deployment.md",
+      "sha256": "a29bcf6a40558f91976888ce4b4319a32041e47b22b59a12a0a3818637c706c1"
+    },
+    {
+      "title": "pip-25.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-25.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-25.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-25.md",
+      "sha256": "c1438516d842a1850576b00b3f20a91c156cc8c9c465ecf46acb8aa6f20945cd"
+    },
+    {
+      "title": "_index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/feature-flags/_index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/feature-flags/_index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/feature-flags/_index.md",
+      "sha256": "568c30e9e279d8c140d630951a38e4322a9610b04d624b4e0b21900420bea29c"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/security/harden-docker-images/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/security/harden-docker-images/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/security/harden-docker-images/index.md",
+      "sha256": "acce2ccdeae890ad458b69b9ac5a5b4d9614609edaa5d6f90dc14e1d6c5abe5b"
+    },
+    {
+      "title": "pip-259.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-259.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-259.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-259.md",
+      "sha256": "21e019f64d23ba9e573b4a12fb67f7175d500336b95cbc5e77eeb316d6175f18"
+    },
+    {
+      "title": "index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/feature-flags/recommendation-cache/index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/feature-flags/recommendation-cache/index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/feature-flags/recommendation-cache/index.md",
+      "sha256": "1a4393e5266ec0fcfd6bf37084a771e35c02cb22d64aa0ce7cde5ccc91a77ebe"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/security/security-policy-examples/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/security/security-policy-examples/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/security/security-policy-examples/index.md",
+      "sha256": "5984290216b3e32d7bee57b09dfa97e8ef4c818eb6cffabeeb8a9d7ed85d8290"
+    },
+    {
+      "title": "pip-26.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-26.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-26.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-26.md",
+      "sha256": "be6607891dc93053187c9b2fe93db736c73aad539432e857e5851a371f6aa6cf"
+    },
+    {
+      "title": "forking.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/forking.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/forking.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/forking.md",
+      "sha256": "b582a26374b540456c3af94df06e3b35247982aa62cff236e631b7aed35a69a4"
+    },
+    {
+      "title": "pip-261.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-261.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-261.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-261.md",
+      "sha256": "fcc0140db998db5bb29414ac88bb9d530666b91e9138e72ff20e75e48811a38a"
+    },
+    {
+      "title": "kubernetes-deployment.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/kubernetes-deployment.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/kubernetes-deployment.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/kubernetes-deployment.md",
+      "sha256": "aa019f9544f17daedfa391d5fbff79f7c2a304a73b02edd706633a6e0ae1785d"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/telemetry/envoy-stats/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/telemetry/envoy-stats/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/telemetry/envoy-stats/index.md",
+      "sha256": "12c399a49ce8423e059d53a0a934f3a4f9cc5910b055604066ec4a03aa129839"
+    },
+    {
+      "title": "pip-264.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-264.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-264.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-264.md",
+      "sha256": "5f755cd611e80358466751a5e9fe4933878c7bef3e7b90b6a5b7850868da584e"
+    },
+    {
+      "title": "_index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/requirements/_index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/requirements/_index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/requirements/_index.md",
+      "sha256": "50ddcc10b255271a4be760f58215fdf888a55a354e4b5bdb97a775c616d2bc12"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/telemetry/monitoring-multicluster-prometheus/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/telemetry/monitoring-multicluster-prometheus/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/telemetry/monitoring-multicluster-prometheus/index.md",
+      "sha256": "9aed7215f6174163a64f704c8891c89a93ca5b7f9a6d5ee19ea817e01c15e3a8"
+    },
+    {
+      "title": "pip-265.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-265.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-265.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-265.md",
+      "sha256": "35f87cbf1e3c70a47e719bf1e07a5e1493b972bae4af2b78be78be7ed709f6d3"
+    },
+    {
+      "title": "application.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/requirements/application.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/requirements/application.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/requirements/application.md",
+      "sha256": "5c6182cb9c9573cb45b835d04b9a6a93e908428fe305da12f3a627fd06ee1e98"
+    },
+    {
+      "title": "pip-27.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-27.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-27.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-27.md",
+      "sha256": "f4f388479a5675fc5a3023d411cffce8920fde8fa9548a9a3041b22c45b54de0"
+    },
+    {
+      "title": "architecture.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/requirements/architecture.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/requirements/architecture.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/requirements/architecture.md",
+      "sha256": "61727e88cf04c633ca0ae0dab86d2f14800e2ead6efb1a97333bc8483d6b4cb2"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/traffic-management/dns-proxy/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/traffic-management/dns-proxy/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/traffic-management/dns-proxy/index.md",
+      "sha256": "fee7fdaf483c68825e961833010e302fc5e36ab42d9876fc51c8e81cd3ac9d92"
+    },
+    {
+      "title": "pip-275.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-275.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-275.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-275.md",
+      "sha256": "212d6990f2046952dcc65333d165377ee9fe61e4077acc2bed244b50d9a4382d"
+    },
+    {
+      "title": "opentelemetry.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/requirements/opentelemetry.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/requirements/opentelemetry.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/requirements/opentelemetry.md",
+      "sha256": "840d7464846c0fddd7b17f6e7321ac775db4f9b82635d646ca04054b7fce04c0"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/traffic-management/dns/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/traffic-management/dns/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/traffic-management/dns/index.md",
+      "sha256": "2390bf750cbb8c62e6b52c04ab33d075f0996c4aea66ca3d2d30f96f5dfe9253"
+    },
+    {
+      "title": "pip-276.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-276.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-276.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-276.md",
+      "sha256": "cc79d5384a6f67d124dff6be1372f860dab2aa87c031aa6399ca04f28e64b3af"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/traffic-management/manage-mesh-certificates/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/traffic-management/manage-mesh-certificates/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/traffic-management/manage-mesh-certificates/index.md",
+      "sha256": "a7476f3da008ffcf2be1af0229eec26c07e14616f0eda5c73f39201459f885cd"
+    },
+    {
+      "title": "pip-277.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-277.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-277.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-277.md",
+      "sha256": "2a1d5830d532fcc441df6d4c5ee26560671c0161d4b6ad14769a770f075514e6"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/traffic-management/multicluster/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/traffic-management/multicluster/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/traffic-management/multicluster/index.md",
+      "sha256": "ce674be57daab4625d7604c66a04657bcade68e4b285e01c6132a30dbc4ac610"
+    },
+    {
+      "title": "pip-278.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-278.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-278.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-278.md",
+      "sha256": "5824e5015d773ac5521946e8a7a69cdf5db049ac80bf8841ecea2b10ac76314a"
+    },
+    {
+      "title": "tail-sampling-service-criticality.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/sample-configurations/tail-sampling-service-criticality.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/sample-configurations/tail-sampling-service-criticality.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/sample-configurations/tail-sampling-service-criticality.md",
+      "sha256": "1ad288df4a705eb3acf4ad6b3b2c8bb601710730ec09d6469afd7684e695d547"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/traffic-management/network-topologies/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/traffic-management/network-topologies/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/traffic-management/network-topologies/index.md",
+      "sha256": "de2786238839a43ceaea72f97b72b437e56a0683385276b90b4af1f77a47b651"
+    },
+    {
+      "title": "pip-279.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-279.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-279.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-279.md",
+      "sha256": "eae14916aa8f70e3f2449f019542f27462bcdcb87237e1017635c346f40f7dc1"
+    },
+    {
+      "title": "index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/screenshots/index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/screenshots/index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/screenshots/index.md",
+      "sha256": "e966429c77cb2e5158fc23d2f39579f3f0a68d04de239eb347d832992067c684"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/traffic-management/protocol-selection/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/traffic-management/protocol-selection/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/traffic-management/protocol-selection/index.md",
+      "sha256": "3798c6bdb20e710ac0ee1dda410783e2a82d07db05bb3d58ef114a6ff6d4511b"
+    },
+    {
+      "title": "pip-28.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-28.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-28.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-28.md",
+      "sha256": "f7ff25e47cbd77875b312565b4e276655728dbf0f42e12be5559c404ae60d91e"
+    },
+    {
+      "title": "index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/self-observability-dashboard/index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/self-observability-dashboard/index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/self-observability-dashboard/index.md",
+      "sha256": "5545b92e07629b815dd4e60816f8b2dce86e8944b5796b846551da9cb1e0a228"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/traffic-management/tls-configuration/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/traffic-management/tls-configuration/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/traffic-management/tls-configuration/index.md",
+      "sha256": "c222fe0b38630d1a100565afc7cffcd81d5df325b737301b018a039fa3ede5c5"
+    },
+    {
+      "title": "pip-280.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-280.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-280.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-280.md",
+      "sha256": "52f02ac92cd9acd573b9e03bbd883a3ad338cc19588c37d6b4109c844a12d31b"
+    },
+    {
+      "title": "_index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/_index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/_index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/_index.md",
+      "sha256": "14634e0273a946a5777183dbc8e2a9df728bda428aa182d74d7367c2ff7ae047"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/configuration/traffic-management/traffic-routing/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/configuration/traffic-management/traffic-routing/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/configuration/traffic-management/traffic-routing/index.md",
+      "sha256": "170be65ca1aaad42e9944095b027e35e67578fcdf7b307b12146ca1d4b99d05f"
+    },
+    {
+      "title": "pip-281.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-281.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-281.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-281.md",
+      "sha256": "9ce20bc7453ffa3ae5e4cb699d7e71601fe96c047b2a79c77e3899ab6a8b1448"
+    },
+    {
+      "title": "accounting.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/accounting.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/accounting.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/accounting.md",
+      "sha256": "7a66aebd101e6146f20bc8e3a43bbf54d74a6b9213c650816bf7882b70fc9d6a"
+    },
+    {
+      "title": "pip-282.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-282.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-282.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-282.md",
+      "sha256": "1c89a98819ad036a5e63b6315dcfd97edbd23aecddc9d29861c3946884d10ba3"
+    },
+    {
+      "title": "ad.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/ad.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/ad.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/ad.md",
+      "sha256": "1ccd928a2a3157776de4d843edb4b2d1432dee7807362791f2098689b515a7a0"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/deployment/ambient-mc-perf/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/deployment/ambient-mc-perf/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/deployment/ambient-mc-perf/index.md",
+      "sha256": "b9906281d707f798bcad5ca040d399b8582aefd4f36f05b24457349fb1991ef1"
+    },
+    {
+      "title": "pip-284.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-284.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-284.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-284.md",
+      "sha256": "9dde60363ec2324453d2b981c55a562130c1155b2bc0b495ca21f94c42b5eb09"
+    },
+    {
+      "title": "index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/cart/index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/cart/index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/cart/index.md",
+      "sha256": "b0bf0a8010f342eb0ad041a45cb4a8a2153be425b095c00fe0a544289d969ae4"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/deployment/application-requirements/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/deployment/application-requirements/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/deployment/application-requirements/index.md",
+      "sha256": "21fb9f2176f3209bcb2473c29fcb3d715f5eb129de17b7d504203ce6c2bd7cad"
+    },
+    {
+      "title": "pip-286.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-286.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-286.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-286.md",
+      "sha256": "adfee3eada40332976afddd7345ae71060ad374d051003088b1c83d628825dd1"
+    },
+    {
+      "title": "checkout.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/checkout.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/checkout.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/checkout.md",
+      "sha256": "f2e7b48b63fddc94070f0154487874400de9a18a63dc8bdf6774bddda03b8b7a"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/deployment/architecture/cni/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/deployment/architecture/cni/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/deployment/architecture/cni/index.md",
+      "sha256": "aed89e4032847a095e667705f610b162cd8c773faa12b8c1a4c22c38714152e4"
+    },
+    {
+      "title": "pip-289.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-289.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-289.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-289.md",
+      "sha256": "2605717add88164a6e4f0604d7b09d168880ba095e2ad02180388f3c29d2e488"
+    },
+    {
+      "title": "currency.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/currency.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/currency.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/currency.md",
+      "sha256": "71d7a0b4a3d7d92ad5526220e6c05cbb83688740922b20a2457eb5c5fdf81a31"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/deployment/architecture/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/deployment/architecture/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/deployment/architecture/index.md",
+      "sha256": "ac8797b373c9635251f3392b3795df5909f8600ad0fa41941535cc7d9cefc711"
+    },
+    {
+      "title": "pip-29.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-29.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-29.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-29.md",
+      "sha256": "b3f97a0b56f91f122bec9e05b0e6b41dd900c1e28f0583eb2d1c077d27d81762"
+    },
+    {
+      "title": "email.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/email.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/email.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/email.md",
+      "sha256": "ba92dbf0c11db058f7decdd2e29359730160c7fc862c4d76d796bb469219e896"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/deployment/deployment-models/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/deployment/deployment-models/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/deployment/deployment-models/index.md",
+      "sha256": "1aed1a06ab25868bc78864180d884be6bc9ac2ad38a475182421f91ea298caa1"
+    },
+    {
+      "title": "pip-290.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-290.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-290.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-290.md",
+      "sha256": "97925dd7eb882a31c63d330427820846a43e071640f2e94d0daced343defa1e3"
+    },
+    {
+      "title": "flagd-ui.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/flagd-ui.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/flagd-ui.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/flagd-ui.md",
+      "sha256": "f59c4e619659d3ab3677b248039b23a139d580de3d95ed47f2c7319d09c3f992"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/deployment/performance-and-scalability/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/deployment/performance-and-scalability/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/deployment/performance-and-scalability/index.md",
+      "sha256": "d1cec37e3382b7ac3b1dab31589655ccaea6420d5562ff9212c398ba7d3ce245"
+    },
+    {
+      "title": "pip-292.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-292.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-292.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-292.md",
+      "sha256": "fe9f5d4897c1e32dbda1bc0ae131903e7ad03d1ad0ed73c61ee7aad1c5f0869b"
+    },
+    {
+      "title": "fraud-detection.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/fraud-detection.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/fraud-detection.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/fraud-detection.md",
+      "sha256": "a53089445425e64b5598dca84a3d424a3ffabd119e43f561a9b5f53ee8132768"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/deployment/platform-requirements/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/deployment/platform-requirements/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/deployment/platform-requirements/index.md",
+      "sha256": "185beeaea95211c668dde3d10bbba5799d896a59cf3f6050dd112fa1042ccad6"
+    },
+    {
+      "title": "pip-293.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-293.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-293.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-293.md",
+      "sha256": "41bf0c6ef793af6d8054f027380422bc0f5480be0ff72883f948c131192aec8a"
+    },
+    {
+      "title": "frontend-proxy.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/frontend-proxy.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/frontend-proxy.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/frontend-proxy.md",
+      "sha256": "8d1146d54667cfb3aa14b619fe474c2af90f79e8ac8add9a427f87adc14cb123"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/deployment/security-model/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/deployment/security-model/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/deployment/security-model/index.md",
+      "sha256": "e4c6729a931027ccce238e6d0aeb2f27ea0305fa08d7d464c03daf5c315be349"
+    },
+    {
+      "title": "pip-296.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-296.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-296.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-296.md",
+      "sha256": "d3290f5c7db00c973d3c008802491ca16531a1f41ce8dc1e3aa9fc8779fad492"
+    },
+    {
+      "title": "frontend.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/frontend.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/frontend.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/frontend.md",
+      "sha256": "846743e36401293f8e6e4ff1cf0624d48a8ef8dab81804699a57ac70d3980bb7"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/deployment/vm-architecture/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/deployment/vm-architecture/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/deployment/vm-architecture/index.md",
+      "sha256": "073dfdd8fd63e17f4745fc553fd04fd3d913a1d17677c8ebc6c988112c806324"
+    },
+    {
+      "title": "pip-297.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-297.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-297.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-297.md",
+      "sha256": "f1a27ac339d65ee931f15c1e0242ae8274e63b5c00caf9b58da854dfa5b372ef"
+    },
+    {
+      "title": "pip-298.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-298.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-298.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-298.md",
+      "sha256": "d1ef96b4c0b4283556c5a474ff5e4ab149465dc2bb7597d016fb795831b6330d"
+    },
+    {
+      "title": "kafka.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/kafka.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/kafka.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/kafka.md",
+      "sha256": "13451081e9660c1fc8fc090b2cd1f564f74b5ea0bb402308d9486535788f1641"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/diagnostic-tools/check-inject/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/diagnostic-tools/check-inject/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/diagnostic-tools/check-inject/index.md",
+      "sha256": "8f5901cca7c48af9f2c9d482a0bceee845ee0c0e17ab731a20248f5a9ae76863"
+    },
+    {
+      "title": "pip-299.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-299.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-299.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-299.md",
+      "sha256": "d3c90e906a676f088323acb174ddd459613b1f3eb64c27c6945f6557d16b9dad"
+    },
+    {
+      "title": "load-generator.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/load-generator.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/load-generator.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/load-generator.md",
+      "sha256": "3d7cc831e3ae756db6511a567bf158fd87b0b79f829a0684a71970514655bb09"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/diagnostic-tools/cni/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/diagnostic-tools/cni/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/diagnostic-tools/cni/index.md",
+      "sha256": "6b75b4d1403ed48a6af622c431bfd688949af91cc44c19a6d9c7949adaaeee66"
+    },
+    {
+      "title": "pip-3.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-3.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-3.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-3.md",
+      "sha256": "d4c48fbacd619acdb463b11c197ca59fbaada6db69ebe6a57d8534c3a675a1bb"
+    },
+    {
+      "title": "payment.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/payment.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/payment.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/payment.md",
+      "sha256": "0ae93d3451a09a727704ad8205338c85287ac76649f2404cd9174c0beb9baa36"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/diagnostic-tools/component-logging/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/diagnostic-tools/component-logging/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/diagnostic-tools/component-logging/index.md",
+      "sha256": "db37be9c419712a1822d61b265628e32d8254c91ba26359bda6205f3ee340bd4"
+    },
+    {
+      "title": "pip-30.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-30.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-30.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-30.md",
+      "sha256": "4b1dc02a048b71a8fb538a9089273ae08fadb1bde4293170fa759d9005888d60"
+    },
+    {
+      "title": "product-catalog.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/product-catalog.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/product-catalog.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/product-catalog.md",
+      "sha256": "af623c586c79afb8f5243ee0c7b3ea01560387a7800f4207a1f5e08242b1397f"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/diagnostic-tools/controlz/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/diagnostic-tools/controlz/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/diagnostic-tools/controlz/index.md",
+      "sha256": "787674d62bed39684ce0d962b7112f3c82036921b4a1eaa5ad09191d358dad41"
+    },
+    {
+      "title": "pip-300.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-300.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-300.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-300.md",
+      "sha256": "d417af45e40da3a26038881858f91b1d64693fc6310969443d4eccdcd09b8b4b"
+    },
+    {
+      "title": "quote.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/quote.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/quote.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/quote.md",
+      "sha256": "5a2af4ed4d99a4f7169a6324684cb0f9927c08cbb22474fb4499fd4f8ff3d69d"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/diagnostic-tools/istioctl-analyze/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/diagnostic-tools/istioctl-analyze/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/diagnostic-tools/istioctl-analyze/index.md",
+      "sha256": "9925a87b353f6645b94c6cd321c0ecb108b141dd80eff141abeb0542f75c037c"
+    },
+    {
+      "title": "pip-301.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-301.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-301.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-301.md",
+      "sha256": "b00b529122d7042ad48210ba7a756d65f13513c0285045b14e4b14d3204f16cd"
+    },
+    {
+      "title": "react-native-app.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/react-native-app.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/react-native-app.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/react-native-app.md",
+      "sha256": "6712ebb898333d6ab6d06bdc3adf04e59c66458aa9e40ba49c702dc4f3ec6b65"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/diagnostic-tools/istioctl-describe/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/diagnostic-tools/istioctl-describe/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/diagnostic-tools/istioctl-describe/index.md",
+      "sha256": "c8de2917e8d5fb7c2d877ef0c0bd06830d2a8a14169d0334eaefb07dd123e09c"
+    },
+    {
+      "title": "pip-302.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-302.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-302.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-302.md",
+      "sha256": "66ed0427e8098a52b4dd5e7f7bba4e240ea89a08fd135606adbf5f2040c2ffb5"
+    },
+    {
+      "title": "recommendation.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/recommendation.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/recommendation.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/recommendation.md",
+      "sha256": "ea3c61c8f6e65b617918d70aafdfbc62de2c6616edf30728e792ac4ec337215f"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/diagnostic-tools/istioctl/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/diagnostic-tools/istioctl/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/diagnostic-tools/istioctl/index.md",
+      "sha256": "baa5fccdbeae199874cbcf501b0a8abe9ef13f84236cb692ed7dc886b112e7ef"
+    },
+    {
+      "title": "pip-303.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-303.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-303.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-303.md",
+      "sha256": "1f807bc4bcae5bc23aac1b584cad84b092dd98aa2bc2bd07d8641fc45feb9a57"
+    },
+    {
+      "title": "shipping.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/services/shipping.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/services/shipping.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/services/shipping.md",
+      "sha256": "da0011ef55b8d5ecbb6b2a94f63c41ca8e907c18e92e928bf995167b27cf6b89"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/diagnostic-tools/multicluster/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/diagnostic-tools/multicluster/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/diagnostic-tools/multicluster/index.md",
+      "sha256": "0334934cb990e3bdd1f5a05f3082a1c2a0adb5a7694ce915293ef129e9641ae8"
+    },
+    {
+      "title": "pip-305.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-305.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-305.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-305.md",
+      "sha256": "656ba3b50cf87465c114239ee3d60331ae1944299fbdd9f6289bc1f0b2398ac5"
+    },
+    {
+      "title": "_index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/demo/telemetry-features/_index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/demo/telemetry-features/_index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/demo/telemetry-features/_index.md",
+      "sha256": "c32d94f9f99bf15d190a4fdb15c166a2ab3fcaa0462ddc17abad97bde979a1e3"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ops/diagnostic-tools/proxy-cmd/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ops/diagnostic-tools/proxy-cmd/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ops/diagnostic-tools/proxy-cmd/index.md",
+      "sha256": "35475363138758e9a8b9003be085afc6e9d5b2dc8af5fdf7c76329fe593e1eff"
+    },
+    {
+      "title": "pip-306.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-306.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-306.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-306.md",
+      "sha256": "3add5d741c2e25bec5b0aed74903234c83de6d4b2fa5969a2d07bdd3a0e2757d"
+    }
+  ]
+}

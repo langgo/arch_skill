@@ -1,0 +1,1008 @@
+{
+  "round": 24,
+  "limit": 100,
+  "downloaded": 100,
+  "skipped_duplicate_or_short": 168,
+  "articles": [
+    {
+      "title": "cql_singlefile.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/cql_singlefile.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/cql_singlefile.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/cql_singlefile.adoc",
+      "sha256": "eba473a0c4893b11402936b10832f90f2d84f70de352a02df20e2ebc07b41f28"
+    },
+    {
+      "title": "create-custom-index.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/create-custom-index.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/create-custom-index.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/create-custom-index.adoc",
+      "sha256": "e26da5930538bde831e3e8b5710d3c4ef384a0327b2ba2d2e451b3e8f0b205f3"
+    },
+    {
+      "title": "create-index.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/create-index.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/create-index.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/create-index.adoc",
+      "sha256": "ec7e2f37182da846a20d2ab1942290090af778687bb889acbe8119409db2b457"
+    },
+    {
+      "title": "ddl.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/ddl.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/ddl.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/ddl.adoc",
+      "sha256": "51402eb56c28680880be014671387b4f78fe04ea108a44fd3f8b0de18919f67c"
+    },
+    {
+      "title": "definitions.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/definitions.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/definitions.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/definitions.adoc",
+      "sha256": "7333ee8d46182c9d3d64940c96ecde7ecdef1d19f1099ce0784e8e494c59d3ed"
+    },
+    {
+      "title": "verified-properties.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/verified-properties.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/verified-properties.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/verified-properties.md",
+      "sha256": "2861a3d96464684d51d7c9c88e8737ec585cbff75c1615e90595629076d1e7d4"
+    },
+    {
+      "title": "one_hundred_percent_utilization_with_commitment_discount_flexibility_with_2_resources.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/examples/commitment_discount_flexibility_examples/one_hundred_percent_utilization_with_commitment_discount_flexibility_with_2_resources.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/examples/commitment_discount_flexibility_examples/one_hundred_percent_utilization_with_commitment_discount_flexibility_with_2_resources.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/examples/commitment_discount_flexibility_examples/one_hundred_percent_utilization_with_commitment_discount_flexibility_with_2_resources.md",
+      "sha256": "d85ead092e638091b3c9c07d8f90eb8cc002913eee9701bae87f351c804cf35d"
+    },
+    {
+      "title": "dml.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/dml.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/dml.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/dml.adoc",
+      "sha256": "e355393864aac62586ff6f2562a50652c5c7015beaa86b62c6bccf96e4b2bc67"
+    },
+    {
+      "title": "verifying-artifacts.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/verifying-artifacts.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/verifying-artifacts.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/verifying-artifacts.md",
+      "sha256": "cad23004e3e4726787016a348155872a9622c4332363396a61d0de0433524150"
+    },
+    {
+      "title": "one_hundred_percent_utilization_without_commitment_discount_flexibility.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/examples/commitment_discount_flexibility_examples/one_hundred_percent_utilization_without_commitment_discount_flexibility.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/examples/commitment_discount_flexibility_examples/one_hundred_percent_utilization_without_commitment_discount_flexibility.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/examples/commitment_discount_flexibility_examples/one_hundred_percent_utilization_without_commitment_discount_flexibility.md",
+      "sha256": "c057bde18a580faffcef756cda76c4253ea3bf331913cf1e646c6ab891085557"
+    },
+    {
+      "title": "drop-index.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/drop-index.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/drop-index.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/drop-index.adoc",
+      "sha256": "465d3f25f9016555d39d9ed01a3458965cb580c071d70da6115b14913ac87a0a"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/templedi/templed-cofnod-penderfyniad-gan-jeff-tyree-and-art-akerman/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/templedi/templed-cofnod-penderfyniad-gan-jeff-tyree-and-art-akerman/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/templedi/templed-cofnod-penderfyniad-gan-jeff-tyree-and-art-akerman/index.md",
+      "sha256": "9feb7f54d16903604ffb8fed504e9a8911b7bea13a0b8d2f2d347c4c5e28d44b"
+    },
+    {
+      "title": "verifying-source.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/verifying-source.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/verifying-source.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/verifying-source.md",
+      "sha256": "6bb9c82016926a7fec5573c964390f3f7908ee025dfd0ac46b9c27076327268a"
+    },
+    {
+      "title": "zero_percent_utilization_without_commitment_discount_flexibility.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/examples/commitment_discount_flexibility_examples/zero_percent_utilization_without_commitment_discount_flexibility.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/examples/commitment_discount_flexibility_examples/zero_percent_utilization_without_commitment_discount_flexibility.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/examples/commitment_discount_flexibility_examples/zero_percent_utilization_without_commitment_discount_flexibility.md",
+      "sha256": "77bc250d39bbbbe53a0627c52270d355529e9cecd05fb861c433d5a74837fe60"
+    },
+    {
+      "title": "dynamic-data-masking.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/dynamic-data-masking.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/dynamic-data-masking.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/dynamic-data-masking.adoc",
+      "sha256": "3a926c2d9461a6e296bd8947079af32e3d7b6d426638b80de2404b5cb8e875d7"
+    },
+    {
+      "title": "verifying-systems.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/verifying-systems.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/verifying-systems.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/verifying-systems.md",
+      "sha256": "d12e2cdc0b204b045b0c68ff95bab739be8ef300ac92fd60dd8f9539a9077eb9"
+    },
+    {
+      "title": "functions.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/functions.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/functions.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/functions.adoc",
+      "sha256": "170474301a81917d2fcd26870ebd272f54e882da94dae9228c355aa43636ce8d"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/templedi/templed-cofnod-penderfyniad-gan-michael-nygard/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/templedi/templed-cofnod-penderfyniad-gan-michael-nygard/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/templedi/templed-cofnod-penderfyniad-gan-michael-nygard/index.md",
+      "sha256": "6c90baf84f6a5b7feb9b7964ae3db3ef1adc4acde484a654d489188f8444bf73"
+    },
+    {
+      "title": "whats-new.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/whats-new.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/whats-new.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/whats-new.md",
+      "sha256": "20aaa833754f7f30c22cb74b326f00321846bd6d569240b2dc948d0914d31374"
+    },
+    {
+      "title": "grouping_constructs_for_resources_and_or_services.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/grouping_constructs_for_resources_and_or_services.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/grouping_constructs_for_resources_and_or_services.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/grouping_constructs_for_resources_and_or_services.md",
+      "sha256": "f9b2531daf40ae42c38a876369b8d1c6bd716194affd7976d3cdf4d699096b98"
+    },
+    {
+      "title": "index.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/index.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/index.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/index.adoc",
+      "sha256": "7dab08bfbdc276f8db5d8f598e0187173f70b5ccd874066ae85dba252d89b2c9"
+    },
+    {
+      "title": "zonepage.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/zonepage.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/zonepage.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/zonepage.md",
+      "sha256": "3e278c612aefcb806ccb6169459870ba89ad689116421effcd2da676c0bad2ce"
+    },
+    {
+      "title": "invoice_and_billing_period_handling.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/invoice_and_billing_period_handling.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/invoice_and_billing_period_handling.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/invoice_and_billing_period_handling.md",
+      "sha256": "9cbed4d60085bb8d875aab7652f511336444d8640eddf260de52ab55e85eab81"
+    },
+    {
+      "title": "indexes.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexes.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexes.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexes.adoc",
+      "sha256": "87a41d7f3254ebf6d02f8271694fb40ef46ab8d3c708e52b14d2464cb65201fa"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/templedi/templed-cofnod-penderfyniad-gan-planguage/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/templedi/templed-cofnod-penderfyniad-gan-planguage/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/templedi/templed-cofnod-penderfyniad-gan-planguage/index.md",
+      "sha256": "300572fa0d096de0f20abc8b2691c3a2f6570b7ea3c30e3a81a6842a8919774c"
+    },
+    {
+      "title": "invoice_detail.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/invoice_detail/invoice_detail.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/invoice_detail/invoice_detail.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/invoice_detail/invoice_detail.md",
+      "sha256": "875eb9f2c1e62ad1df0bbc1a94c633f04679dbfa6cd9c5968f5cb9c785f87e8a"
+    },
+    {
+      "title": "2i-concepts.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-concepts.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-concepts.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-concepts.adoc",
+      "sha256": "6d79af7c2048ede30ca881d995ed9d3e3a6d9c42143a75a01dd0cebd2165c51b"
+    },
+    {
+      "title": "allocated_method_details_examples.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/json_object_examples/allocated_method_details_examples.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/json_object_examples/allocated_method_details_examples.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/json_object_examples/allocated_method_details_examples.md",
+      "sha256": "8de56ed1f05a0e008b0753408bbc89769ca91b6bfd205b22a9c6937da96838bf"
+    },
+    {
+      "title": "2i-overview.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-overview.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-overview.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-overview.adoc",
+      "sha256": "577594b18645f626dda990c1be26bc3df11d39afc04443dea32045f0552d2ad9"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/templedi/templed-cofnod-penderfyniad-y-prosiect-madr/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/templedi/templed-cofnod-penderfyniad-y-prosiect-madr/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/templedi/templed-cofnod-penderfyniad-y-prosiect-madr/index.md",
+      "sha256": "6ef8ab6812a2d9b8bbfaef760d3a887e7b4550897617ab2d3dbada953db68328"
+    },
+    {
+      "title": "commitment_program_eligibility_details_examples.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/json_object_examples/commitment_program_eligibility_details_examples.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/json_object_examples/commitment_program_eligibility_details_examples.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/json_object_examples/commitment_program_eligibility_details_examples.md",
+      "sha256": "3ce6fda289af4b0f386ed0d8d70490d99bf6fe8f1595b9b220ac71931d66b0d1"
+    },
+    {
+      "title": "2i-when-to-use.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-when-to-use.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-when-to-use.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-when-to-use.adoc",
+      "sha256": "68a8bacc3d48c462bddc06522436c19860216847caa04f6dd8e56eaf13965ef7"
+    },
+    {
+      "title": "contract_applied_examples.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/json_object_examples/contract_applied_examples.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/json_object_examples/contract_applied_examples.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/json_object_examples/contract_applied_examples.md",
+      "sha256": "b7929d6830fc19725a1add4621e6400365633b594fcc1183203f57af9a6099fe"
+    },
+    {
+      "title": "2i-working-with.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-working-with.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-working-with.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/2i/2i-working-with.adoc",
+      "sha256": "176d54c47de658072972bc4ea1455801e111e2feed80d1e2285e9e9e4f758519"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/documents/aws-adr-process/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/documents/aws-adr-process/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/documents/aws-adr-process/index.md",
+      "sha256": "523b911ef6d15591f48e434847ff06fa92144e145f536ca49e0a226888364cca"
+    },
+    {
+      "title": "contract_commitment_applicability_examples.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/json_object_examples/contract_commitment_applicability_examples.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/json_object_examples/contract_commitment_applicability_examples.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/json_object_examples/contract_commitment_applicability_examples.md",
+      "sha256": "ec5ddfd5d4b1ac1910cea9b17f505e65ac7153663a34d9f7fa67960f5e1f7f60"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/documents/decision-sustainability-criteria/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/documents/decision-sustainability-criteria/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/documents/decision-sustainability-criteria/index.md",
+      "sha256": "8bdccd7cb7b620f930dc07cef55b56e8c8d605d5460517d58346dfb4794258de"
+    },
+    {
+      "title": "adding_new_columns_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/adding_new_columns_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/adding_new_columns_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/adding_new_columns_example.md",
+      "sha256": "fb2e5f858cbab6fdbce68e69e525fd7324e9e6ab9ad9da4cc70871a4566bd42a"
+    },
+    {
+      "title": "_2i-create-on-collection.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/2i/_2i-create-on-collection.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/2i/_2i-create-on-collection.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/2i/_2i-create-on-collection.adoc",
+      "sha256": "e5eb3cb1c32aa239d5d77079266539518ff541b1ebea953d51b77f783f5af08b"
+    },
+    {
+      "title": "changing_column_metadata_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/changing_column_metadata_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/changing_column_metadata_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/changing_column_metadata_example.md",
+      "sha256": "c16728cbd857603ed5777328d48f0a661b26c177c89b520f5f64e50adeb01327"
+    },
+    {
+      "title": "_2i-create.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/2i/_2i-create.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/2i/_2i-create.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/2i/_2i-create.adoc",
+      "sha256": "9446948c781788bae33df310ac7ed8b0727c1f3060122a7890e63cd5b8d13736"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/documents/file-name-conventions-for-adrs/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/documents/file-name-conventions-for-adrs/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/documents/file-name-conventions-for-adrs/index.md",
+      "sha256": "16fb1a7a41ba38db2ba8519544b084c25fc09098c9703cbfd8c3edadc5a064c2"
+    },
+    {
+      "title": "correcting_schema_errors_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/correcting_schema_errors_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/correcting_schema_errors_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/correcting_schema_errors_example.md",
+      "sha256": "61740ab9bf5c66a8b1673c82d68837261add35e5483f9c2d04a1c9c907d9a4ea"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/documents/fitness-functions-for-decisions-as-code/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/documents/fitness-functions-for-decisions-as-code/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/documents/fitness-functions-for-decisions-as-code/index.md",
+      "sha256": "8de39c0fc671e9fcb4c6520eda6a735f3b86d875d8f5b0efabb3446fd5f3099b"
+    },
+    {
+      "title": "data_generator_version_changed_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/data_generator_version_changed_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/data_generator_version_changed_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/data_generator_version_changed_example.md",
+      "sha256": "9e59312c3d5477703f32839c7368ba4a2ee89f121f9348d68bc348c1b5b97ee8"
+    },
+    {
+      "title": "2i-build.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/2i/operations/2i-build.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/2i/operations/2i-build.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/2i/operations/2i-build.adoc",
+      "sha256": "246f11e308ee310eda299821c4a3c5dfc20083ec9ffd6d515fe904864be57ccf"
+    },
+    {
+      "title": "dataset_instance_metadata_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/dataset_instance_metadata_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/dataset_instance_metadata_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/dataset_instance_metadata_example.md",
+      "sha256": "225dc09eeb748f308a0b7b4c26ce9abb29917029e459e225fc885919ea012678"
+    },
+    {
+      "title": "indexing-concepts.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/indexing-concepts.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/indexing-concepts.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/indexing-concepts.adoc",
+      "sha256": "2c3e5bba3a3eb4c2565b24875a57bd5e6488a258a4ba45b893b3f201721017f2"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/documents/guidelines-to-achieve-sustainable-decisions/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/documents/guidelines-to-achieve-sustainable-decisions/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/documents/guidelines-to-achieve-sustainable-decisions/index.md",
+      "sha256": "b7c58aa51b72c1b3d8fd665d483886891f45a3733d7c40eb2528ab0af47a1ac8"
+    },
+    {
+      "title": "deprecating_columns_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/deprecating_columns_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/deprecating_columns_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/deprecating_columns_example.md",
+      "sha256": "4ef53ff84137544e2e7282472999e1985c04593129090ca126636374591c7968"
+    },
+    {
+      "title": ".index-table.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/.index-table.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/.index-table.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/.index-table.adoc",
+      "sha256": "b8fb0ad0aae8b77740f5bc8ae2552b5de168a5aea5d16791593e2e2748bb3222"
+    },
+    {
+      "title": "focus_version_changed_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/focus_version_changed_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/focus_version_changed_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/focus_version_changed_example.md",
+      "sha256": "0dde5991061e42baea98370433ff0e376722169f9e6f5a2be1150c82c1ffd197"
+    },
+    {
+      "title": "_collections-list.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_collections-list.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_collections-list.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_collections-list.adoc",
+      "sha256": "68415f4368cdbf7fa4b37776436a35bc6295802c5159cd987f3a6cd569ee909d"
+    },
+    {
+      "title": "focus_version_changed_with_data_generator_version_used_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/focus_version_changed_with_data_generator_version_used_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/focus_version_changed_with_data_generator_version_used_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/focus_version_changed_with_data_generator_version_used_example.md",
+      "sha256": "2d0d3d9db748e2ef125a547ce17f78fc0b642e1ead7ed20f0a1bbbe5eca8b634"
+    },
+    {
+      "title": "_collections-map.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_collections-map.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_collections-map.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_collections-map.adoc",
+      "sha256": "b5398e59410bceab0cbfa3deed6d4d29c43ad76030b9cd8f235910f28203d5a8"
+    },
+    {
+      "title": "metadata_examples_overview.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/metadata_examples_overview.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/metadata_examples_overview.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/metadata_examples_overview.md",
+      "sha256": "92be5639855447c58fb98347b10528ed1b1dc4150cf6b16dfb8318749a425511"
+    },
+    {
+      "title": "_collections-set.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_collections-set.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_collections-set.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_collections-set.adoc",
+      "sha256": "bfdb701abeec6d757815d12c0df920194dcfe8ac8f298a9312231c55035c8151"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/documents/how-to-start-using-adrs-with-tools/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/documents/how-to-start-using-adrs-with-tools/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/documents/how-to-start-using-adrs-with-tools/index.md",
+      "sha256": "6f7b912d20f24155d1b288508e97fe0128a92d714f06a19d7cc3c82e8ed4a2a3"
+    },
+    {
+      "title": "recency_metadata_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/recency_metadata_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/recency_metadata_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/recency_metadata_example.md",
+      "sha256": "254e943c23a472bcefe6dbef96af9f5b9aa2b55316f38be7586700a9e76874b4"
+    },
+    {
+      "title": "_composite-partition-key-index.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_composite-partition-key-index.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_composite-partition-key-index.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_composite-partition-key-index.adoc",
+      "sha256": "1e45687fce45d351b4a94d1fca993ea1d9cdac4d3c73059cbd894b52f37b6b23"
+    },
+    {
+      "title": "recency_metadata_update_non_time_series_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/recency_metadata_update_non_time_series_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/recency_metadata_update_non_time_series_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/recency_metadata_update_non_time_series_example.md",
+      "sha256": "62ce331eadab8c2ad012ac55b6e3120dbea6e6911271ce3c9ff7d46724d41c36"
+    },
+    {
+      "title": "_multiple-index-match-with-and.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_multiple-index-match-with-and.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_multiple-index-match-with-and.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_multiple-index-match-with-and.adoc",
+      "sha256": "0998b814e54dcd7337055ed32cc464ef4d12cb5c92684ee3d14d6f1f4e6674c5"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/documents/how-to-start-using-adrs/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/documents/how-to-start-using-adrs/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/documents/how-to-start-using-adrs/index.md",
+      "sha256": "22d355dcb28bbabecb49f70b0aa4c2412116dffb587acc3c0cbdf52cbeb17c9f"
+    },
+    {
+      "title": "recency_metadata_update_time_series_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/recency_metadata_update_time_series_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/recency_metadata_update_time_series_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/recency_metadata_update_time_series_example.md",
+      "sha256": "39783065d0283acadcb0666bb32daf0706a4c321bd29592c3379f6b34acc1af3"
+    },
+    {
+      "title": "_multiple-index-match-with-in.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_multiple-index-match-with-in.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_multiple-index-match-with-in.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_multiple-index-match-with-in.adoc",
+      "sha256": "434662dff9ee9bc2109de8391d5e82c235de844a50ef57c9d5074fe021db36f6"
+    },
+    {
+      "title": "removing_columns_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/removing_columns_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/removing_columns_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/removing_columns_example.md",
+      "sha256": "1bb02ed95f7345c21d0ed82d5627e64ec5cfafc0f7f0f7b683295c2c9bdfa549"
+    },
+    {
+      "title": "_multiple-index-match-with-or.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_multiple-index-match-with-or.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_multiple-index-match-with-or.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_multiple-index-match-with-or.adoc",
+      "sha256": "ed379f6276550448124720b419c631f0149762ca32d591f0ca99425a5476df41"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/documents/suggestions-for-writing-good-adrs/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/documents/suggestions-for-writing-good-adrs/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/documents/suggestions-for-writing-good-adrs/index.md",
+      "sha256": "579ec095b5f897779685acadfa1371ebdf91a86d5c5679f11a4fa04e52a0e358"
+    },
+    {
+      "title": "renaming_columns_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/renaming_columns_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/renaming_columns_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/renaming_columns_example.md",
+      "sha256": "e85a7d593a3eb485a4fa4d305aa1f9478908627744795bc281f9ef55cc81647a"
+    },
+    {
+      "title": "_sai-alter.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_sai-alter.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_sai-alter.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_sai-alter.adoc",
+      "sha256": "3fd6490622f85e52702ddf15b7a09ed061e53977b41c768b4fcd60d0d9745caf"
+    },
+    {
+      "title": "schema_dataset_instance_id_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/schema_dataset_instance_id_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/schema_dataset_instance_id_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/schema_dataset_instance_id_example.md",
+      "sha256": "a8925c5d9a228e4a4b184da9b67e76cd8fc824655f9f4b03180c6bfc4eab103a"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/documents/teamwork-advice-for-adrs/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/documents/teamwork-advice-for-adrs/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/documents/teamwork-advice-for-adrs/index.md",
+      "sha256": "d39d4d3eb11d7f921e62bc7ca5b5786e55372fd0c0d2ff737d8e5727dee6f987"
+    },
+    {
+      "title": "schema_metadata_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/schema_metadata_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/schema_metadata_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/schema_metadata_example.md",
+      "sha256": "000d0e18deddf5e5d7f6e8442f3c79cb654b3fb943349ff56f51682f1ca3e142"
+    },
+    {
+      "title": "_sai-create.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_sai-create.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_sai-create.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_sai-create.adoc",
+      "sha256": "06074d90bec69ab78e8ee7f74d5e836d887b7375a6a7a0a7d6665ad00c618711"
+    },
+    {
+      "title": "schema_metadata_reference_example.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/metadata_examples/schema_metadata_reference_example.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/metadata_examples/schema_metadata_reference_example.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/metadata_examples/schema_metadata_reference_example.md",
+      "sha256": "b21908085b9a8e5fcb4167611f2ab64b5d79f48352b8587408b875e6e5bea7a2"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/documents/teamwork-questions-for-adrs/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/documents/teamwork-questions-for-adrs/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/documents/teamwork-questions-for-adrs/index.md",
+      "sha256": "b1c8c00302cb181fb2901ac952f64234200de75c4a1b02062a0ecc5aad4270d5"
+    },
+    {
+      "title": "participating_entity_identification.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/participating_entity_identification.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/participating_entity_identification.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/participating_entity_identification.md",
+      "sha256": "17c641b96d6e42d34f56a618e31f32aef7c5c027746ee1529dc0ed18cac3147a"
+    },
+    {
+      "title": "_single-index-match.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_single-index-match.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_single-index-match.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_single-index-match.adoc",
+      "sha256": "e87b3aa6758e2c4ea017c9adb2cf6107f9a26f1babfaa518cc9c4fdebcb7afa8"
+    },
+    {
+      "title": "rounding_variance_tolerance.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/rounding_variance_tolerance.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/rounding_variance_tolerance.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/rounding_variance_tolerance.md",
+      "sha256": "e47043e831dff291a70ae22b58ba9ce8ebfb07d7d57644493d67f86432b3e26c"
+    },
+    {
+      "title": "_single-index-with-case-sensitive.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_single-index-with-case-sensitive.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_single-index-with-case-sensitive.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_single-index-with-case-sensitive.adoc",
+      "sha256": "e382a1efd4a592012eafe2cd1aab0a235a1508d1b110af4e1c53827d70cbc822"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/documents/what-is-an-architecture-decision-record/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/documents/what-is-an-architecture-decision-record/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/documents/what-is-an-architecture-decision-record/index.md",
+      "sha256": "b493bfa62021434640e40de7f281bc87ef2dda781466a54ebb8d97de152fc4ed"
+    },
+    {
+      "title": "billing_scenario_examples.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/saas_examples/billing_scenario_examples.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/saas_examples/billing_scenario_examples.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/saas_examples/billing_scenario_examples.md",
+      "sha256": "bc44813605297cbd7dba4ade615a47da9f0efe4328d5f26381f1e4b928e129d6"
+    },
+    {
+      "title": "_user-defined-type-match.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/_user-defined-type-match.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/_user-defined-type-match.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/_user-defined-type-match.adoc",
+      "sha256": "3fc510d8b98e75f8de0c84183c267e414c35431cf91d202fb3f7941992722820"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/4-day-work-week/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/4-day-work-week/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/4-day-work-week/index.md",
+      "sha256": "b0111ac5274c46a21a65b709258310f0cae25d3aa953358a8719b33440800931"
+    },
+    {
+      "title": "simple_agreements.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/saas_examples/simple_agreements.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/saas_examples/simple_agreements.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/saas_examples/simple_agreements.md",
+      "sha256": "bca549ba4d8cd957b32547dfb51d69897f65f945826693fbbce8f972da06ade2"
+    },
+    {
+      "title": "collections.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/collections.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/collections.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/collections.adoc",
+      "sha256": "14780f7965afddc2c56f778626eac7cc3cd296a77e9a00ad13e85cac3ec2bb43"
+    },
+    {
+      "title": "spend_agreements.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/saas_examples/spend_agreements.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/saas_examples/spend_agreements.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/saas_examples/spend_agreements.md",
+      "sha256": "ba50771eb14100511ba40efa408e30118e3656cf218e2837003489c3e4fb32b1"
+    },
+    {
+      "title": "configuring.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/operations/configuring.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/operations/configuring.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/operations/configuring.adoc",
+      "sha256": "3839acc518548e0e68668d43be70a4f98c7b4138d459f8589aa64f59a8c8d7fd"
+    },
+    {
+      "title": "virtual_currency_pricing_model.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/saas_examples/virtual_currency_pricing_model.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/saas_examples/virtual_currency_pricing_model.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/saas_examples/virtual_currency_pricing_model.md",
+      "sha256": "d329bc6db8b4e16c05392c2e26f885f17ffbe7398c64f4f06662c85e32728322"
+    },
+    {
+      "title": "monitoring.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/operations/monitoring.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/operations/monitoring.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/operations/monitoring.adoc",
+      "sha256": "5265328b0f69af47e68b022ddf1f934bc6ea8d0b0d8c3c0345fe323d3d6bd6dd"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/agile-software-development/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/agile-software-development/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/agile-software-development/index.md",
+      "sha256": "c06ea831fe047458efbe407980bbaabf42cf7d94cd2e333842c8cb819cc794ba"
+    },
+    {
+      "title": "split_cost_allocation_examples.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/split_cost_allocation_examples.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/split_cost_allocation_examples.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/split_cost_allocation_examples.md",
+      "sha256": "7789013f7070e9dc3d18323598c6d0162de0f8b1d850af5f472460449f6a7be6"
+    },
+    {
+      "title": "attributes_overview.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/attributes_overview.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/attributes_overview.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/attributes_overview.md",
+      "sha256": "9e9408f2cffdee86e4fe40e4b8a295bb80b557b693ee65a3deb15d31ec7c9ff7"
+    },
+    {
+      "title": "sai-concepts.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-concepts.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-concepts.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-concepts.adoc",
+      "sha256": "268f28e9e18f8a9f97806dd459fdb9aadab180ab17bffbcc30e11a3423f6a75b"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/amazon-web-services/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/amazon-web-services/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/amazon-web-services/index.md",
+      "sha256": "52d3912893fa207c1f1c384dfae42f0c0b4df57430c354e4b172ee605adc0ba8"
+    },
+    {
+      "title": "correction_handling.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/correction_handling.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/correction_handling.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/correction_handling.md",
+      "sha256": "da2dc1b00d9ee26d26b20f0b49487e06a2ccc5d46397a30121c470dfa8cacc14"
+    },
+    {
+      "title": "sai-faq.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-faq.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-faq.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-faq.adoc",
+      "sha256": "f3eab2f91a36da2a5c5b46d04dc7c90567be51f58c04fbd56a2002475b05ea15"
+    },
+    {
+      "title": "currency_format.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/currency_format.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/currency_format.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/currency_format.md",
+      "sha256": "412f33eece7640144a2b5b93c84131fd3f2ac3953b845e7ad9926726fb07c6b3"
+    },
+    {
+      "title": "sai-overview.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-overview.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-overview.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-overview.adoc",
+      "sha256": "9d1b23cf043aa051cf8b3f17eafda886ba3793bf089939c61df7d32633de4ffa"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/api-using-json-v-grpc/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/api-using-json-v-grpc/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/api-using-json-v-grpc/index.md",
+      "sha256": "81b4db2d471e4c94839a322a2a40007a34e8d5d2f5ec246cffb43aa7e5253fda"
+    }
+  ]
+}

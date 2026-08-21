@@ -1,0 +1,78 @@
+{
+  "round": 27,
+  "limit": 100,
+  "discovery": "web_search provider=tinyfish",
+  "downloaded": 7,
+  "skipped_duplicate": 0,
+  "failures": [
+    {
+      "url": "https://www.systemdesignhandbook.com/guides/system-design-principles/",
+      "error": "extracted content below 800 characters"
+    }
+  ],
+  "articles": [
+    {
+      "title": "架构原则",
+      "publisher": "Microsoft Learn",
+      "domain": "learn.microsoft.com",
+      "topic": "architecture-principles-system-design-and-tradeoffs",
+      "source_url": "https://learn.microsoft.com/zh-cn/dotnet/architecture/modern-web-apps-azure/architectural-principles",
+      "local_path": "sources/direct-web-articles/round-27/architecture-principles.md",
+      "sha256": "eefd9108c291f64e0a33645fd46bbc400ad1b5fdea18f3cd8b8aacb205a1252c"
+    },
+    {
+      "title": "复杂系统设计原则与案例",
+      "publisher": "博客园",
+      "domain": "www.cnblogs.com",
+      "topic": "architecture-principles-system-design-and-tradeoffs",
+      "source_url": "https://www.cnblogs.com/88223100/p/Principles-and-Cases-of-Complex-System-Design.html",
+      "local_path": "sources/direct-web-articles/round-27/complex-system-design-principles-and-cases.md",
+      "sha256": "71edcb63afad33e5314bd69f0fec964754a0e88e32765d5fbabb253029281971"
+    },
+    {
+      "title": "如何学习架构",
+      "publisher": "千昆里",
+      "domain": "qiankunli.github.io",
+      "topic": "architecture-principles-system-design-and-tradeoffs",
+      "source_url": "https://qiankunli.github.io/2019/04/19/learn_architecture.html",
+      "local_path": "sources/direct-web-articles/round-27/how-to-learn-architecture.md",
+      "sha256": "cde42b53ba6927760a3ad3cf60164282a2c60c6e954d1600e2b8768eda9eeb37"
+    },
+    {
+      "title": "常见架构设计",
+      "publisher": "Thoughtworks",
+      "domain": "www.thoughtworks.com",
+      "topic": "architecture-principles-system-design-and-tradeoffs",
+      "source_url": "https://www.thoughtworks.com/zh-cn/insights/blog/architecture/common-architecture-design",
+      "local_path": "sources/direct-web-articles/round-27/common-architecture-design.md",
+      "sha256": "e24efb5e8506cc72eb26e1c47cd7e618de714db9607b68a949905dd8ba420185"
+    },
+    {
+      "title": "高可用架构设计",
+      "publisher": "TKStorm",
+      "domain": "tkstorm.com",
+      "topic": "architecture-principles-system-design-and-tradeoffs",
+      "source_url": "https://tkstorm.com/2021/06/%E9%AB%98%E5%8F%AF%E7%94%A8%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1-high-availability/",
+      "local_path": "sources/direct-web-articles/round-27/high-availability-architecture-design.md",
+      "sha256": "97746bffe31b5a62a6c044d0ce7fdb5ca6a1f2ba03df43a9f39c4866a209f900"
+    },
+    {
+      "title": "The First Law of Software Architecture: Understanding Trade-offs",
+      "publisher": "DEV Community",
+      "domain": "dev.to",
+      "topic": "architecture-principles-system-design-and-tradeoffs",
+      "source_url": "https://dev.to/devcorner/the-first-law-of-software-architecture-understanding-trade-offs-2bef",
+      "local_path": "sources/direct-web-articles/round-27/software-architecture-tradeoffs.md",
+      "sha256": "1225a61261e7452fc95ee07ddb9da488569749c47410fbddd668982ca725983d"
+    },
+    {
+      "title": "10 System Design Trade-offs You Cannot Ignore",
+      "publisher": "ByteByteGo",
+      "domain": "bytebytego.com",
+      "topic": "architecture-principles-system-design-and-tradeoffs",
+      "source_url": "https://bytebytego.com/guides/10-system-design-tradeoffs-you-cannot-ignore/",
+      "local_path": "sources/direct-web-articles/round-27/ten-system-design-tradeoffs.md",
+      "sha256": "29501b97a4da3d3d35b13e5ca9031dfa8aafa9b2738dcaf43f830afc46767d6f"
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+{
+  "round": 23,
+  "limit": 100,
+  "downloaded": 100,
+  "skipped_duplicate_or_short": 88,
+  "articles": [
+    {
+      "title": "CODE_OF_CONDUCT.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "CODE_OF_CONDUCT.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/CODE_OF_CONDUCT.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/CODE_OF_CONDUCT.md",
+      "sha256": "bf5954101a95f29971e318e4bda9b3aa9e1afc55f1eeb877e3fdd22d6a346092"
+    },
+    {
+      "title": "01_introduction_and_goals.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/01_introduction_and_goals.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/01_introduction_and_goals.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/01_introduction_and_goals.adoc",
+      "sha256": "3e02e21a79d903f4c562ace8073493b3ad383566ea2b694d5f2e1e908d1ea36c"
+    },
+    {
+      "title": "README.adoc",
+      "repository": "wwerner/event-storming-cheatsheet",
+      "commit": "84e312f6b80859ba249b42c56c21513356f679ff",
+      "relative_path": "README.adoc",
+      "domain": "domain-driven-design-and-event-storming",
+      "source_url": "https://github.com/wwerner/event-storming-cheatsheet/blob/84e312f6b80859ba249b42c56c21513356f679ff/README.adoc",
+      "local_path": "sources/web-search-rounds/wwerner__event-storming-cheatsheet/README.adoc",
+      "sha256": "1fa4c16410ed353eceb7f4d25b8ff2f0aaf603533e904ec4161f09049ce29201"
+    },
+    {
+      "title": "about.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/about.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/about.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/about.md",
+      "sha256": "4fb781cd621f5866113ff1b4ee71baf3926e881e38ef047e19efbbe0a7fc22f9"
+    },
+    {
+      "title": "ai_model_identity_examples.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/ai_model_identity_examples.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/ai_model_identity_examples.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/ai_model_identity_examples.md",
+      "sha256": "7ee0bf3fb7677a01aa418048f0c7475090eda95aa82e394c5e1d285f98dc2515"
+    },
+    {
+      "title": "02_architecture_constraints.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/02_architecture_constraints.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/02_architecture_constraints.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/02_architecture_constraints.adoc",
+      "sha256": "9167a62e23a70b20e2f536f120d7858b5b4cda3974dae877c45838313320ba92"
+    },
+    {
+      "title": "assessing-build-platforms.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/assessing-build-platforms.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/assessing-build-platforms.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/assessing-build-platforms.md",
+      "sha256": "a9802a75aca11f2ceb22966a6ddf0b98c1cf23f97c4ca547f32b54955e019de6"
+    },
+    {
+      "title": "appendix_overview.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/appendix_overview.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/appendix_overview.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/appendix_overview.md",
+      "sha256": "87fc9607ed90e6c7686a6da12bc4bcd4533f5d2ce82c07243aa40597b24d9d5f"
+    },
+    {
+      "title": "nav.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/ROOT/nav.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/ROOT/nav.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/ROOT/nav.adoc",
+      "sha256": "4aa273fa51c8247d304084cbefdc1565a64204fefee57e5988e32bc5b059c9e8"
+    },
+    {
+      "title": "README.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "README.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/README.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/README.md",
+      "sha256": "c276f249b779635876b42536726e5285faa98720bd9150e6bad40bb456fec3cc"
+    },
+    {
+      "title": "03_context_and_scope.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/03_context_and_scope.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/03_context_and_scope.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/03_context_and_scope.adoc",
+      "sha256": "2a15b2ac2d2e2afb37d6e0d7aae43b6ad942d9a6b14422c1f1028b5cee5b5163"
+    },
+    {
+      "title": "assessing-source-systems.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/assessing-source-systems.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/assessing-source-systems.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/assessing-source-systems.md",
+      "sha256": "a749b5b21f62e84ce32d6906def9fef6f5e8ddeda739e6513c8984ddc6480b53"
+    },
+    {
+      "title": "aura_web_flexible_spend_plan_all_upfront_0pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_0pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_0pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_0pct.md",
+      "sha256": "aafafa94a02b9bee4b584157eb3299161a3e6c33203dc9627cc6c17b62658792"
+    },
+    {
+      "title": "index.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/ROOT/pages/index.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/ROOT/pages/index.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/ROOT/pages/index.adoc",
+      "sha256": "2103f646ed73e0d41fb2b1ecddaf8b9b65d24b6a0a5c0cd6557b1ec5d0b6a623"
+    },
+    {
+      "title": "04_solution_strategy.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/04_solution_strategy.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/04_solution_strategy.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/04_solution_strategy.adoc",
+      "sha256": "6b400d297f7ce4bd7a05ce193efdd93f26527a7ffd90ba286e554e770e1d0e50"
+    },
+    {
+      "title": "attestation-model.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/attestation-model.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/attestation-model.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/attestation-model.md",
+      "sha256": "c61f29798993c7cdafc319b876d4c265017e3932b0e8332aacf3f40d1160d80f"
+    },
+    {
+      "title": "aura_web_flexible_spend_plan_all_upfront_100pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_100pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_100pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_100pct.md",
+      "sha256": "007db03a7c2d0da6231e7f80bd8cbdf8b6b361c43b67ba8f94ad21f116faed46"
+    },
+    {
+      "title": "nav.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/nav.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/nav.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/nav.adoc",
+      "sha256": "196907f85cf824f3c7cdd75ea7738e15b5214e8aac7513efb89ffe7b71948ae5"
+    },
+    {
+      "title": "05_building_block_view.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/05_building_block_view.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/05_building_block_view.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/05_building_block_view.adoc",
+      "sha256": "795f6239c51314d0babc6731b31b409be8f996e518d789c83742a091333b1c06"
+    },
+    {
+      "title": "attested-build-env-levels.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/attested-build-env-levels.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/attested-build-env-levels.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/attested-build-env-levels.md",
+      "sha256": "6ba1e723eb3f168c89bcfe5ada87f1d739c4acf33de7a25261d5835d54903d70"
+    },
+    {
+      "title": "aura_web_flexible_spend_plan_all_upfront_50pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_50pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_50pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_50pct.md",
+      "sha256": "597120d338aaff066cbb67342d966f247402bd9235ea6eeb0d072616ffbbd3c5"
+    },
+    {
+      "title": "accord-architecture.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/architecture/accord-architecture.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/architecture/accord-architecture.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/architecture/accord-architecture.adoc",
+      "sha256": "056e2f507b32bba671fc5a55d6126f68313f3d9345b91c8d788136e079bc457e"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/nogfennau/awgrymiadau-ar-gyfer-ysgrifennu-adrs-da/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/nogfennau/awgrymiadau-ar-gyfer-ysgrifennu-adrs-da/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/nogfennau/awgrymiadau-ar-gyfer-ysgrifennu-adrs-da/index.md",
+      "sha256": "7c099f348e291beacb239b66953ae8a54c7630afb964872f831142120a29669a"
+    },
+    {
+      "title": "06_runtime_view.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/06_runtime_view.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/06_runtime_view.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/06_runtime_view.adoc",
+      "sha256": "9397c016ea10719618134fcb3f6d91245b53ef9a642df4be190fb103fc9a31df"
+    },
+    {
+      "title": "aura_web_flexible_spend_plan_all_upfront_75pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_75pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_75pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_75pct.md",
+      "sha256": "cf84b1023c019fc745a8072e154caae3a1714171f6719cb8022a06cc2e7a03da"
+    },
+    {
+      "title": "07_deployment_view.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/07_deployment_view.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/07_deployment_view.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/07_deployment_view.adoc",
+      "sha256": "740b2e2b751a9dd22f78ca5a5e42577d7d7997fb8ac9347ab425c06a3f4f2f6c"
+    },
+    {
+      "title": "build-provenance.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/build-provenance.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/build-provenance.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/build-provenance.md",
+      "sha256": "12c2700cce3c41372e8ff28b1acfe97d27b29f4906003f499d896cc7091b28fd"
+    },
+    {
+      "title": "aura_web_flexible_spend_plan_all_upfront_overage.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_overage.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_overage.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_all_upfront_overage.md",
+      "sha256": "bb0871eb92e7936b78c2801c2284d5c7d490fd1e6fabe55e6ad0925def341dbb"
+    },
+    {
+      "title": "cql-on-accord.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/architecture/cql-on-accord.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/architecture/cql-on-accord.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/architecture/cql-on-accord.adoc",
+      "sha256": "f49ae854b232b9af691e6818ed9f0e95d68ad072bb8222b5ecf0295854a2103f"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/nogfennau/canllawiau-i-gyflawni-penderfyniadau-cynaliadwy/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/nogfennau/canllawiau-i-gyflawni-penderfyniadau-cynaliadwy/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/nogfennau/canllawiau-i-gyflawni-penderfyniadau-cynaliadwy/index.md",
+      "sha256": "0ff4f7ed747ceefeed52f083761ed10670bbc5ce3d767f28c0e5f88d3ab06d4e"
+    },
+    {
+      "title": "08_concepts.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/08_concepts.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/08_concepts.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/08_concepts.adoc",
+      "sha256": "144703be62abed0729dc54bbc6d857228a3c049b63ef7c0cbd5bdc64302dad05"
+    },
+    {
+      "title": "05_building_block_view.adoc",
+      "repository": "bitsmuggler/arc42-c4-software-architecture-documentation-example",
+      "commit": "72b9b088fdd7a190cdffa80c4530185baca99eb1",
+      "relative_path": "documentation/arc42/05_building_block_view.adoc",
+      "domain": "architecture-documentation-c4-and-adr-example",
+      "source_url": "https://github.com/bitsmuggler/arc42-c4-software-architecture-documentation-example/blob/72b9b088fdd7a190cdffa80c4530185baca99eb1/documentation/arc42/05_building_block_view.adoc",
+      "local_path": "sources/web-search-rounds/bitsmuggler__arc42-c4-software-architecture-documentation-example/documentation/arc42/05_building_block_view.adoc",
+      "sha256": "50baa62b1fe78edbbe7e5411f9451d2a38859db08864b99a9c9db7e19e9ad2c1"
+    },
+    {
+      "title": "build-requirements.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/build-requirements.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/build-requirements.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/build-requirements.md",
+      "sha256": "1356581a2346d9fe96641cb07083adb1a62ea8b0f4e1b3927d21b2d3fc3a55da"
+    },
+    {
+      "title": "aura_web_flexible_spend_plan_no_upfront_100pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_no_upfront_100pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_no_upfront_100pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_no_upfront_100pct.md",
+      "sha256": "4e8a54fa4077c04a0368c1860ca0a64b641377ce138e2cfa4547dde3c7030247"
+    },
+    {
+      "title": "dynamo.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/architecture/dynamo.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/architecture/dynamo.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/architecture/dynamo.adoc",
+      "sha256": "79997344f910c865e485649c64dcc6fa313986691cf9605c2a2e19822c7405d8"
+    },
+    {
+      "title": "09_architecture_decisions.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/09_architecture_decisions.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/09_architecture_decisions.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/09_architecture_decisions.adoc",
+      "sha256": "ba9946487842fa52357fb2c97be2105466d03dfcc39292dcf01590416df41124"
+    },
+    {
+      "title": "06_runtime_view.adoc",
+      "repository": "bitsmuggler/arc42-c4-software-architecture-documentation-example",
+      "commit": "72b9b088fdd7a190cdffa80c4530185baca99eb1",
+      "relative_path": "documentation/arc42/06_runtime_view.adoc",
+      "domain": "architecture-documentation-c4-and-adr-example",
+      "source_url": "https://github.com/bitsmuggler/arc42-c4-software-architecture-documentation-example/blob/72b9b088fdd7a190cdffa80c4530185baca99eb1/documentation/arc42/06_runtime_view.adoc",
+      "local_path": "sources/web-search-rounds/bitsmuggler__arc42-c4-software-architecture-documentation-example/documentation/arc42/06_runtime_view.adoc",
+      "sha256": "b4d01237c2a37268f1b8ed62fc2fb0b32bdc65c5d48731e9b3ddc379acedb066"
+    },
+    {
+      "title": "build-track-basics.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/build-track-basics.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/build-track-basics.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/build-track-basics.md",
+      "sha256": "53968a896c6d7c57d3ed346f8feb5c115d14b0e233293174b36ca0242b26df3b"
+    },
+    {
+      "title": "aura_web_flexible_spend_plan_partial_upfront_100pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_partial_upfront_100pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_partial_upfront_100pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/aura_web_flexible_spend_plan_partial_upfront_100pct.md",
+      "sha256": "9e57d5a79a31f40b77adf676e5f12a869065dd6ebb7044489186ab9a34352f64"
+    },
+    {
+      "title": "guarantees.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/architecture/guarantees.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/architecture/guarantees.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/architecture/guarantees.adoc",
+      "sha256": "2d11d33c5f109060a80b692c1f53e748871b23f9fa0c83a4ee9b0085ad3fbd29"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/nogfennau/confensiynau-enw-ffeil/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/nogfennau/confensiynau-enw-ffeil/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/nogfennau/confensiynau-enw-ffeil/index.md",
+      "sha256": "76d72585a1fe8245d643d829c9ba706e77f059289e82d83dfe7a1c0e15aea4e5"
+    },
+    {
+      "title": "10_quality_requirements.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/10_quality_requirements.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/10_quality_requirements.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/10_quality_requirements.adoc",
+      "sha256": "c5ee6e892abe4d097e8234f819511e979c85e6c5ba954a99adb854e5124aa1d0"
+    },
+    {
+      "title": "07_deployment_view.adoc",
+      "repository": "bitsmuggler/arc42-c4-software-architecture-documentation-example",
+      "commit": "72b9b088fdd7a190cdffa80c4530185baca99eb1",
+      "relative_path": "documentation/arc42/07_deployment_view.adoc",
+      "domain": "architecture-documentation-c4-and-adr-example",
+      "source_url": "https://github.com/bitsmuggler/arc42-c4-software-architecture-documentation-example/blob/72b9b088fdd7a190cdffa80c4530185baca99eb1/documentation/arc42/07_deployment_view.adoc",
+      "local_path": "sources/web-search-rounds/bitsmuggler__arc42-c4-software-architecture-documentation-example/documentation/arc42/07_deployment_view.adoc",
+      "sha256": "9387cb102a8cbacd84d7ec1e1825cd14896e835be57b622b8b97c48517434b9a"
+    },
+    {
+      "title": "dependency-track.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/dependency-track.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/dependency-track.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/dependency-track.md",
+      "sha256": "090740f073e74ecdd406e2d078e97783a22420c9527b0bf75f61eb674a46e956"
+    },
+    {
+      "title": "aura_web_resource_reservation_all_upfront_100pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/aura_web_resource_reservation_all_upfront_100pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/aura_web_resource_reservation_all_upfront_100pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/aura_web_resource_reservation_all_upfront_100pct.md",
+      "sha256": "e4ef2d473ba3163fb1a13db08454dba4c8b7908fb56e01af64649f2ac3469cd5"
+    },
+    {
+      "title": "11_technical_risks.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/11_technical_risks.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/11_technical_risks.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/11_technical_risks.adoc",
+      "sha256": "78a284dcdb2346634d312a263b5411c9aa944a50e83e332e1c2fce5f17f98eab"
+    },
+    {
+      "title": "distributing-provenance.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/distributing-provenance.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/distributing-provenance.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/distributing-provenance.md",
+      "sha256": "593a4a3b1f964d1728c011f151ba2cf23a789cca0a9febadd9ef851ab3d1c6c0"
+    },
+    {
+      "title": "aura_web_resource_reservation_partial_upfront_100pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/aura_web_resource_reservation_partial_upfront_100pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/aura_web_resource_reservation_partial_upfront_100pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/aura_web_resource_reservation_partial_upfront_100pct.md",
+      "sha256": "9739c2c0b70c428d1926ee5a17c9fac95143ce2e76be413ea3190307f5860160"
+    },
+    {
+      "title": "messaging.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/architecture/messaging.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/architecture/messaging.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/architecture/messaging.adoc",
+      "sha256": "e970549c6f44ac406782a065b6642be816aef24ef0b79d22e99fa43b1ab4a1be"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/nogfennau/meini-prawf-cynaliadwyedd-penderfynu/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/nogfennau/meini-prawf-cynaliadwyedd-penderfynu/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/nogfennau/meini-prawf-cynaliadwyedd-penderfynu/index.md",
+      "sha256": "216ebe7273bb6edc62d60fa39990022f15239c57f5ac3ed94ee1bccfdeab6a1f"
+    },
+    {
+      "title": "12_glossary.adoc",
+      "repository": "arc42/arc42-template",
+      "commit": "8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f",
+      "relative_path": "EN/adoc/12_glossary.adoc",
+      "domain": "architecture-documentation-and-quality-requirements",
+      "source_url": "https://github.com/arc42/arc42-template/blob/8dff0d9b1f9640684df8c3bbcdc2ee45f989ca0f/EN/adoc/12_glossary.adoc",
+      "local_path": "sources/web-search-rounds/arc42__arc42-template/EN/adoc/12_glossary.adoc",
+      "sha256": "38f68e69cf01f2fa17cf83f66ab0ccb15971e35a4efff68060a4ac5ad9fea205"
+    },
+    {
+      "title": "faq.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/faq.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/faq.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/faq.md",
+      "sha256": "0ff948d534162bfd2f77529a232d4bd0d35282210429eb495dec73b8684ca62d"
+    },
+    {
+      "title": "commitment_discounts.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/commitment_discounts.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/commitment_discounts.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/commitment_discounts.md",
+      "sha256": "4f16ab09879a3be270379a97eab241615c75da0572eff8ac4d7908dce88bf872"
+    },
+    {
+      "title": "overview.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/architecture/overview.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/architecture/overview.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/architecture/overview.adoc",
+      "sha256": "646aa0249c6c556bd87895807da233300a2c4eab4c685cd0e7124978e34b3a8a"
+    },
+    {
+      "title": "future-directions.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/future-directions.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/future-directions.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/future-directions.md",
+      "sha256": "f31c184e2ff5df6844013a1a14dd344100c324f31a53fa3276a7adfe6d2caaee"
+    },
+    {
+      "title": "crestnode_flexible_spend_plan_all_upfront_100pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/crestnode_flexible_spend_plan_all_upfront_100pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/crestnode_flexible_spend_plan_all_upfront_100pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/crestnode_flexible_spend_plan_all_upfront_100pct.md",
+      "sha256": "321991a523c040e21d3678c140bc91ee4f87a3cba35bf094b44ff22a6b1ec077"
+    },
+    {
+      "title": "storage-engine.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/architecture/storage-engine.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/architecture/storage-engine.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/architecture/storage-engine.adoc",
+      "sha256": "dcd170d2de16ac71235ef6eca7082cad3117061de2c50f848685837766bcfcfd"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/nogfennau/sut-i-ddechrau-defnyddio-adrs-gyda-git/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/nogfennau/sut-i-ddechrau-defnyddio-adrs-gyda-git/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/nogfennau/sut-i-ddechrau-defnyddio-adrs-gyda-git/index.md",
+      "sha256": "fd405edb6597424f6eace6dd3f7f6e0c48d42b0dd9e7be3e9822d5a3132a7226"
+    },
+    {
+      "title": "index.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/index.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/index.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/index.md",
+      "sha256": "b9f7022a53ce779b9395a871a5be999e64ecf4a0dbd1dcc3dd58d949ff6d6d07"
+    },
+    {
+      "title": "crestnode_resource_reservation_all_upfront_100pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/crestnode_resource_reservation_all_upfront_100pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/crestnode_resource_reservation_all_upfront_100pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/crestnode_resource_reservation_all_upfront_100pct.md",
+      "sha256": "8a576fb71a73ca9a81126c714545384644e3fb89161a1490a23670b165df45c4"
+    },
+    {
+      "title": "streaming.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/architecture/streaming.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/architecture/streaming.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/architecture/streaming.adoc",
+      "sha256": "7e33a17256506c06efd016701a71ab5e4922e85ffbaa79a30a9c7ddae36387b6"
+    },
+    {
+      "title": "principles.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/principles.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/principles.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/principles.md",
+      "sha256": "de5970fae564d2ad8f7d038ec197ae0a75921f9dfc104def44fb237a5a6b1ecf"
+    },
+    {
+      "title": "crestnode_resource_reservation_no_upfront_100pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/crestnode_resource_reservation_no_upfront_100pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/crestnode_resource_reservation_no_upfront_100pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/crestnode_resource_reservation_no_upfront_100pct.md",
+      "sha256": "0f68a6a1d6149ba26cd05972e2d5fb95c223885dc84cf100d67f5dd2849dae50"
+    },
+    {
+      "title": "SASI.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/SASI.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/SASI.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/SASI.adoc",
+      "sha256": "7743d524f6d3c0797bf74b018288e392599c3c18b4715d20234da0e8a136bfd3"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/nogfennau/sut-i-ddechrau-defnyddio-adrs-gydag-offer/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/nogfennau/sut-i-ddechrau-defnyddio-adrs-gydag-offer/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/nogfennau/sut-i-ddechrau-defnyddio-adrs-gydag-offer/index.md",
+      "sha256": "66adc457bae78ce1dc883bcb7d0ff6ffbbcf13c9e1b2233fd096734d272e8a41"
+    },
+    {
+      "title": "provenance.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/provenance.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/provenance.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/provenance.md",
+      "sha256": "3e0e2b2a0f3b471c2ec97877edfe5b720ca46f3d6366f42e26a781cc42194126"
+    },
+    {
+      "title": "latticescale_dynamic_compute_commitment_no_upfront_100pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/latticescale_dynamic_compute_commitment_no_upfront_100pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/latticescale_dynamic_compute_commitment_no_upfront_100pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/latticescale_dynamic_compute_commitment_no_upfront_100pct.md",
+      "sha256": "36465077ac7f8d2cd79de03411ae2a8cdb2b2203cd0fb725820ad916272a0688"
+    },
+    {
+      "title": "appendices.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/appendices.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/appendices.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/appendices.adoc",
+      "sha256": "703302720dc93747d58bd3c124fc64e934def730cb0653f31a1eabb89287e051"
+    },
+    {
+      "title": "latticescale_resource_reservation_no_upfront_100pct.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_discounts/latticescale_resource_reservation_no_upfront_100pct.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_discounts/latticescale_resource_reservation_no_upfront_100pct.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_discounts/latticescale_resource_reservation_no_upfront_100pct.md",
+      "sha256": "aa93c833b67c6a8660fdb85d6e17db85286883efb27dd2fa8410554569a3d545"
+    },
+    {
+      "title": "batch-good-example.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/batch/batch-good-example.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/batch/batch-good-example.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/batch/batch-good-example.adoc",
+      "sha256": "382b2c352e09c7bf60f510dca4a751e1329dbdb4f074f048a578184aa27b3b1d"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/nogfennau/sut-i-ddechrau-defnyddio-adrs/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/nogfennau/sut-i-ddechrau-defnyddio-adrs/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/nogfennau/sut-i-ddechrau-defnyddio-adrs/index.md",
+      "sha256": "0216597dd3e4da0e4e4a29b61abe4b5e79eb58ad8b424335c0e0cbcaf3120cfd"
+    },
+    {
+      "title": "internet-banking-system.adoc",
+      "repository": "bitsmuggler/arc42-c4-software-architecture-documentation-example",
+      "commit": "72b9b088fdd7a190cdffa80c4530185baca99eb1",
+      "relative_path": "documentation/internet-banking-system.adoc",
+      "domain": "architecture-documentation-c4-and-adr-example",
+      "source_url": "https://github.com/bitsmuggler/arc42-c4-software-architecture-documentation-example/blob/72b9b088fdd7a190cdffa80c4530185baca99eb1/documentation/internet-banking-system.adoc",
+      "local_path": "sources/web-search-rounds/bitsmuggler__arc42-c4-software-architecture-documentation-example/documentation/internet-banking-system.adoc",
+      "sha256": "9654954ff0940d560f2357dc8f2730eefea344d78f94ea9c0ca0d127cc59864a"
+    },
+    {
+      "title": "source-example-controls.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/source-example-controls.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/source-example-controls.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/source-example-controls.md",
+      "sha256": "57878454a92f015058b4a6af1cc58c2368418a782c96e6adb4b10c4389d1ca98"
+    },
+    {
+      "title": "commitment_program_eligibility_details_examples.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/commitment_program_eligibility_details_examples.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/commitment_program_eligibility_details_examples.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/commitment_program_eligibility_details_examples.md",
+      "sha256": "786f2a90343fe01359446a88312f3a7f1829fc13397d50817b795d2697d06f97"
+    },
+    {
+      "title": "changes.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/changes.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/changes.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/changes.adoc",
+      "sha256": "2e4007a06751466d894fff3072a381ef42cb44269c72a66741370d77a91980fe"
+    },
+    {
+      "title": "source-requirements.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/source-requirements.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/source-requirements.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/source-requirements.md",
+      "sha256": "b36376737cab903a23d4b52444b98334191b4ae81333384e7030e6dad6800d94"
+    },
+    {
+      "title": "contract_commitments.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/contract_commitments/contract_commitments.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/contract_commitments/contract_commitments.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/contract_commitments/contract_commitments.md",
+      "sha256": "bd339ffc7f916762453241076a9d992fcaf772aa7ba07e2cbf7b50707cc2f6ad"
+    },
+    {
+      "title": "collection-create.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/collections/collection-create.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/collections/collection-create.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/collections/collection-create.adoc",
+      "sha256": "a264c4dfe03832b651ee49c27a7d87177673f5974678ef59048b0fb1fe26b3c2"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/templedi/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/templedi/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/templedi/index.md",
+      "sha256": "f613aadecc3d16542955a3d6c52457f41322ce4c016222b539cb7b9c0511aa85"
+    },
+    {
+      "title": "terminology.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/terminology.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/terminology.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/terminology.md",
+      "sha256": "4a040bff59abcf003958d937d3b78421773ee34cf2d6db9a8d039a2c421beea7"
+    },
+    {
+      "title": "closed_billing_period.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/correction_handling_examples/closed_billing_period.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/correction_handling_examples/closed_billing_period.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/correction_handling_examples/closed_billing_period.md",
+      "sha256": "89885decd3358e6762a03a6fab80e5509135661cb96e6b305322d7eaad8f94f8"
+    },
+    {
+      "title": "collections-overview.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/collections/collections-overview.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/collections/collections-overview.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/collections/collections-overview.adoc",
+      "sha256": "2b19869ffc1ed34cb7185ac154916f2e4fbc1c15542e41469d158031f1a40b66"
+    },
+    {
+      "title": "threats-overview.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/threats-overview.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/threats-overview.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/threats-overview.md",
+      "sha256": "7845e5b2b86ef3e319c1cb6b3d54ef937cf72011736c0c622845f7c94846c2e4"
+    },
+    {
+      "title": "correction_handling_examples_overview.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/correction_handling_examples/correction_handling_examples_overview.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/correction_handling_examples/correction_handling_examples_overview.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/correction_handling_examples/correction_handling_examples_overview.md",
+      "sha256": "4161d961df48d9d4db5cf959a5556cd53ebb45fb25d23036f83d583484b453cd"
+    },
+    {
+      "title": "list.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/collections/list.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/collections/list.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/collections/list.adoc",
+      "sha256": "1024d6307f6896865b9f7221fc473a5317295cb3aef1a4a365d681d2f3fedb9f"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/templedi/templed-cofnod-penderfyniad-ar-gyfer-achos-busnes/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/templedi/templed-cofnod-penderfyniad-ar-gyfer-achos-busnes/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/templedi/templed-cofnod-penderfyniad-ar-gyfer-achos-busnes/index.md",
+      "sha256": "5afb1b3a91c8e06fcd8b889e08f2d14232c04d80ed6384c10eefa3ad97d2342c"
+    },
+    {
+      "title": "threats.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/threats.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/threats.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/threats.md",
+      "sha256": "665f4de0abd6ad240095e3b8a02c47b626555ba6aa2803673c53a605d6be2fa4"
+    },
+    {
+      "title": "open_billing_period.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/correction_handling_examples/open_billing_period.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/correction_handling_examples/open_billing_period.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/correction_handling_examples/open_billing_period.md",
+      "sha256": "fd205582f606e781c0b8f87d583b00189942e05932680c054fee157f207fce57"
+    },
+    {
+      "title": "map.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/collections/map.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/collections/map.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/collections/map.adoc",
+      "sha256": "3b3b520ba85e62e74448e3f187247dd811683f9a23772df475142194714c6f75"
+    },
+    {
+      "title": "tracks.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/tracks.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/tracks.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/tracks.md",
+      "sha256": "b650b70aa3c856352669083b9e8c016c759e90a46769709633f0a6638771861e"
+    },
+    {
+      "title": "discount_handling.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/discount_handling.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/discount_handling.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/discount_handling.md",
+      "sha256": "73ac39b67808be250caf1b8b5c7f6736b3c433fbacb7e907e48fc6e2684caff9"
+    },
+    {
+      "title": "set.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/collections/set.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/collections/set.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/collections/set.adoc",
+      "sha256": "e668e4de0c78b625d3b929e154068eba572b2ee2f4c6027b3aa6ccba1d2f16b5"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/templedi/templed-cofnod-penderfyniad-ar-gyfer-patrwm-alecsandraidd/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/templedi/templed-cofnod-penderfyniad-ar-gyfer-patrwm-alecsandraidd/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/templedi/templed-cofnod-penderfyniad-ar-gyfer-patrwm-alecsandraidd/index.md",
+      "sha256": "8996bfc3b08fd72f4f4f4c697d5284ce2a1a36701bb529d1f816c72148d4100c"
+    },
+    {
+      "title": "use-cases.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/use-cases.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/use-cases.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/use-cases.md",
+      "sha256": "9110f2ead476c45564b0373534c8aa2021c40bacdc26b99cb3856629c9586136"
+    },
+    {
+      "title": "commitment_discount_flexibility_examples_overview.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/examples/commitment_discount_flexibility_examples/commitment_discount_flexibility_examples_overview.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/examples/commitment_discount_flexibility_examples/commitment_discount_flexibility_examples_overview.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/examples/commitment_discount_flexibility_examples/commitment_discount_flexibility_examples_overview.md",
+      "sha256": "33efc413370817b5434086f1efc87817a2e60349759c6d75383e2e204868bd17"
+    },
+    {
+      "title": "constraints.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/constraints.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/constraints.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/constraints.adoc",
+      "sha256": "5fa28f21a171c9cf9cdf7a92b964e2022f89ecedf50e96b73a08655e3314a661"
+    },
+    {
+      "title": "verification_summary.md",
+      "repository": "slsa-framework/slsa",
+      "commit": "1686afeba11a456e470235ecf50cfc0d2f9ecbc3",
+      "relative_path": "spec/verification_summary.md",
+      "domain": "software-supply-chain-security-and-provenance",
+      "source_url": "https://github.com/slsa-framework/slsa/blob/1686afeba11a456e470235ecf50cfc0d2f9ecbc3/spec/verification_summary.md",
+      "local_path": "sources/web-search-rounds/slsa-framework__slsa/spec/verification_summary.md",
+      "sha256": "fd30ef505e799d2232338d9203ef53a486becbe5ecfe3584aa683365ffd62e08"
+    },
+    {
+      "title": "one_hundred_percent_utilization_with_commitment_discount_flexibility_with_1_resource.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/appendix/examples/commitment_discount_flexibility_examples/one_hundred_percent_utilization_with_commitment_discount_flexibility_with_1_resource.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/appendix/examples/commitment_discount_flexibility_examples/one_hundred_percent_utilization_with_commitment_discount_flexibility_with_1_resource.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/appendix/examples/commitment_discount_flexibility_examples/one_hundred_percent_utilization_with_commitment_discount_flexibility_with_1_resource.md",
+      "sha256": "8508410903d92c4666fbae3d1d4aa08c0b0407c6b065d339b8451397091fb954"
+    },
+    {
+      "title": "counter-column.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/counter-column.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/counter-column.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/counter-column.adoc",
+      "sha256": "cb207f16ab65c90aca122494bb8d8e6f36ed7bcb8fd6478baa66c2723d26570a"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/cy/templedi/templed-cofnod-penderfyniad-gan-edgex/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/cy/templedi/templed-cofnod-penderfyniad-gan-edgex/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/cy/templedi/templed-cofnod-penderfyniad-gan-edgex/index.md",
+      "sha256": "b1fb413bc4840a2714df54f7f721f41669e83b1c2535419a0cfae762ef1d36de"
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+{
+  "round": 5,
+  "limit": 100,
+  "downloaded": 100,
+  "skipped_duplicate_or_short": 14,
+  "articles": [
+    {
+      "title": "CLITools.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/CLITools.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/CLITools.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/CLITools.md",
+      "sha256": "867b014ac6e0bc46ad2fa33e0aada07fca1c5fa6d1cfc2b4073fadc3e5ac614f"
+    },
+    {
+      "title": "README.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/README.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/README.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/README.md",
+      "sha256": "14381ac10756dad8f5be6d63a63758b007e6aedfcec94bd71075ae6ae0d05513"
+    },
+    {
+      "title": "async_http_filters.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/async_http_filters.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/async_http_filters.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/async_http_filters.md",
+      "sha256": "6271e5aceb4fbb165ec6c61ede6613d883b4735d51fd4211625fdca53d3c2fa7"
+    },
+    {
+      "title": "intro.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/_includes/exporters/intro.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/_includes/exporters/intro.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/_includes/exporters/intro.md",
+      "sha256": "79284dc9fa5d2ad6d95026cb369c4e859e66cdfb2e39040aa1056e131df32985"
+    },
+    {
+      "title": "Concept.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Concept.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Concept.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Concept.md",
+      "sha256": "10a2151bdcf48f27121129c4f6ebd8708fc3b6fedeeea3e272e8f236f372c478"
+    },
+    {
+      "title": "TEMPLATE.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/TEMPLATE.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/TEMPLATE.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/TEMPLATE.md",
+      "sha256": "b0cd822b95bc2b3010bde1dc4acb73c879545829ba34d11c780123a2d9ecc855"
+    },
+    {
+      "title": "branch_management.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/branch_management.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/branch_management.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/branch_management.md",
+      "sha256": "40fee83db813dad7e564288d084f82b7b6b85a9c7aa0eac84a45c4a85610416e"
+    },
+    {
+      "title": "coverage.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/coverage.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/coverage.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/coverage.md",
+      "sha256": "ab9502436b9006f8e34c458cc23f4fbc656e3edb988c006cac201a0cfcbd2a82"
+    },
+    {
+      "title": "resources-intro.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/_includes/resources-intro.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/_includes/resources-intro.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/_includes/resources-intro.md",
+      "sha256": "e44470c6518bc30be42e2701da47e21ab973196e749f242b833635c81f2a8500"
+    },
+    {
+      "title": "Configuration_Client.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Configuration_Client.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Configuration_Client.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Configuration_Client.md",
+      "sha256": "548d8d80d77f3fce66e39798c6c53737b5042d735b3141fdca5a61e7e4d40e4c"
+    },
+    {
+      "title": "pip-1.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-1.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-1.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-1.md",
+      "sha256": "09753ee057e8c725fbde65ed35d3c6fc147a7da467ac2a04e75d0cc0c6a2f8ec"
+    },
+    {
+      "title": "bump_etcd_version_k8s.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/bump_etcd_version_k8s.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/bump_etcd_version_k8s.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/bump_etcd_version_k8s.md",
+      "sha256": "113b20801c133696be48f5f38dba9bb99c7f8df0c4e034e2c2d3e53237a3eb44"
+    },
+    {
+      "title": "cache_filter.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/filters/http/cache/cache_filter.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/filters/http/cache/cache_filter.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/filters/http/cache/cache_filter.md",
+      "sha256": "2a1f4f091c74a94009ab121749fb52ff7267aa6a5d578954cea1f950d39b364c"
+    },
+    {
+      "title": "_index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/_index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/_index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/_index.md",
+      "sha256": "73086e212228273aa8e6d074358733ef05982b813ea5f5fbd2c3751cfbcb8742"
+    },
+    {
+      "title": "Configuration_System.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Configuration_System.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Configuration_System.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Configuration_System.md",
+      "sha256": "91b0820d0bdf647b784d1f520c61794326e2b0c9375bd1dda280bf9dd8ee55cf"
+    },
+    {
+      "title": "pip-10.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-10.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-10.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-10.md",
+      "sha256": "3335984395397763aa6ad1c8c9ada300115db90e12620faf22813c8a2139ff2c"
+    },
+    {
+      "title": "cherry-pick.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/cherry-pick.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/cherry-pick.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/cherry-pick.md",
+      "sha256": "2e8c1bc228b6cf3d4c44914ecd87dbb8a73abd6e40455d1d21621373c4899d7d"
+    },
+    {
+      "title": "cache_filter_plugins.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/filters/http/cache/cache_filter_plugins.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/filters/http/cache/cache_filter_plugins.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/filters/http/cache/cache_filter_plugins.md",
+      "sha256": "6a73c61ca5aa947c6fcdced29c44b528241231178b749ce490414955c51c2379"
+    },
+    {
+      "title": "_index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/collector/_index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/collector/_index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/collector/_index.md",
+      "sha256": "81cb9aaedc499f639d15972f55e6a7f5209b1c957866e055f07d4a41218542ec"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/architecture/control-plane/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/architecture/control-plane/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/architecture/control-plane/index.md",
+      "sha256": "321db9f905b2d17662b717d3d986ba1716ff3e76154c169639454dd0b3a259cc"
+    },
+    {
+      "title": "Deployment.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Deployment.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Deployment.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Deployment.md",
+      "sha256": "0d295336a8b23cc77889a93faf2866cbdb899fa27215c023b916576d3f272578"
+    },
+    {
+      "title": "pip-100.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-100.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-100.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-100.md",
+      "sha256": "6333f125bc9e3f56859c00f456250810fb9870bde80da02f0d798881e5167fe7"
+    },
+    {
+      "title": "community-membership.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/community-membership.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/community-membership.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/community-membership.md",
+      "sha256": "28dc1e38ed0901d0e961f2f0c16f84d78a3ba56f8f08c13aad03b4c697745c2a"
+    },
+    {
+      "title": "fine_grain_log.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/fine_grain_log.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/fine_grain_log.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/fine_grain_log.md",
+      "sha256": "edd7db39f848c7f1efdca380cc9b190a9ae20d801f1b20f8c5ae0b70343a1965"
+    },
+    {
+      "title": "architecture.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/collector/architecture.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/collector/architecture.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/collector/architecture.md",
+      "sha256": "1f4b1097f090fa4941f63752cd148250bcc9d00951f6edc6358cf67976492227"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/architecture/data-plane/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/architecture/data-plane/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/architecture/data-plane/index.md",
+      "sha256": "ecae22320600946712d0003ca0ef65ec5489671310c0d0abb211501bd8152daf"
+    },
+    {
+      "title": "Design_Filter.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Design_Filter.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Design_Filter.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Design_Filter.md",
+      "sha256": "ca9ea7a37a10318ea2b4f74fecaf7cdcf1b0a623da7e1906c4f903679fb28fd1"
+    },
+    {
+      "title": "dependency_management.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/dependency_management.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/dependency_management.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/dependency_management.md",
+      "sha256": "a61dafeee0e77a8f31dfbcef157937dd7f346c709e85952c546c2f446e703f24"
+    },
+    {
+      "title": "flow_control.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/flow_control.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/flow_control.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/flow_control.md",
+      "sha256": "e233d29746ba51db33106f98f551bd092511f67212dc46fa35ff76c2c9650542"
+    },
+    {
+      "title": "benchmarks.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/collector/benchmarks.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/collector/benchmarks.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/collector/benchmarks.md",
+      "sha256": "e418cf1c81f25695ce23904ccaebec4b5c30d013ccdfe70177837e6df9c96ac4"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/architecture/hbone/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/architecture/hbone/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/architecture/hbone/index.md",
+      "sha256": "c3e0e6104dd14de0ffdeec7e8ff3c324338fa128dfa0accaeb3d61adf332d04a"
+    },
+    {
+      "title": "Design_LoadBlancing.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Design_LoadBlancing.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Design_LoadBlancing.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Design_LoadBlancing.md",
+      "sha256": "d1295c0ce0aeb70776abbbc12163589844b2b77a59de2544215db9ef831fe7b8"
+    },
+    {
+      "title": "pip-104.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-104.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-104.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-104.md",
+      "sha256": "325316510fcbd470cda1469d25a71d7c2ae8c808541f56ce29c4c83a941852ae"
+    },
+    {
+      "title": "exit_codes.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/exit_codes.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/exit_codes.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/exit_codes.md",
+      "sha256": "983f683dd4edd1d061cca7e37016bc5ee356071bd0831d3173cfd8df97c30ca9"
+    },
+    {
+      "title": "h2_metadata.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/h2_metadata.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/h2_metadata.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/h2_metadata.md",
+      "sha256": "4332c923b9a0998ddb6bb91caa89670c35e87ffaddc3b9b2937afa1e47e4ec16"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/architecture/traffic-redirection/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/architecture/traffic-redirection/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/architecture/traffic-redirection/index.md",
+      "sha256": "3c03ac0d50b08ee1f3d7190750f7a2034c4d8e4dc39090c61950e063f0726ae2"
+    },
+    {
+      "title": "Design_Query.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Design_Query.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Design_Query.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Design_Query.md",
+      "sha256": "405609b8fb4f82c865b1eb21165591cd9f6c1e1a20837ccd9363bfb0b15e3ae5"
+    },
+    {
+      "title": "pip-105.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-105.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-105.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-105.md",
+      "sha256": "b93cdfbae392233e70456b6a08c2973e3801d28517d6240acc37a7bc64cbf1f8"
+    },
+    {
+      "title": "features.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/features.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/features.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/features.md",
+      "sha256": "0b441c99f348f08873e84197ec0165d4d0b4fdba113adb51b2c53969f05d505b"
+    },
+    {
+      "title": "header_map.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/header_map.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/header_map.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/header_map.md",
+      "sha256": "3f3a5c1258899f542d3194c5344898ce84583043b7439223f57eebe5e09c49c7"
+    },
+    {
+      "title": "_index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/collector/components/_index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/collector/components/_index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/collector/components/_index.md",
+      "sha256": "c063668129ef24c5f01e63e06cec56fc91c4b06f31d2f4d64cb3c1ca88102dbc"
+    },
+    {
+      "title": "_index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/getting-started/_index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/getting-started/_index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/getting-started/_index.md",
+      "sha256": "a77cf975b3559a85a7b4c4a363f14a8ae96616655ffee55880587450d62e5603"
+    },
+    {
+      "title": "Design_Remoting.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Design_Remoting.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Design_Remoting.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Design_Remoting.md",
+      "sha256": "5d35fe00721a713fe6928af05242d6b49dfc900fab2dc15f8b8f439b7deabea0"
+    },
+    {
+      "title": "pip-106.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-106.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-106.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-106.md",
+      "sha256": "07d4200bb5a9e1ddae3fc95a5f7c2409d892f738cadb7fd61e76610fba82e484"
+    },
+    {
+      "title": "local_cluster.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/local_cluster.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/local_cluster.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/local_cluster.md",
+      "sha256": "b0d92d351de27dcb001da26ebf9f0f9d70482d3f6c2408756bd88d4ed1f3a094"
+    },
+    {
+      "title": "header_transforms.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/header_transforms.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/header_transforms.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/header_transforms.md",
+      "sha256": "6280aefd68a58b130f2b717a69b41aa52e1fcb505eee04ae80858c857c60fe8d"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/getting-started/cleanup/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/getting-started/cleanup/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/getting-started/cleanup/index.md",
+      "sha256": "f3807e65e4d7741eaf213a298966e825d660a557375627eb42fe65cbd5efec7a"
+    },
+    {
+      "title": "Design_Store.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Design_Store.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Design_Store.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Design_Store.md",
+      "sha256": "f2c938d7884ee482209e21232d6c0bcd1c5e2111e5550c4a931fe52097b72ac9"
+    },
+    {
+      "title": "pip-107.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-107.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-107.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-107.md",
+      "sha256": "8c69f31ac8e0e97a1aade09d1874a6ad9020e03c3bc81bca5a310b71ff66749c"
+    },
+    {
+      "title": "logging.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/logging.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/logging.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/logging.md",
+      "sha256": "70e55088cd89259dcd373455f0d045799c98f44ac56cef66d66be6d36910a031"
+    },
+    {
+      "title": "http3_upstream.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/http3_upstream.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/http3_upstream.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/http3_upstream.md",
+      "sha256": "717fc18cd51454ceb9c1c7b67fa77e183e0f37053f3f351dc4d806869296a13c"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/getting-started/deploy-sample-app/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/getting-started/deploy-sample-app/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/getting-started/deploy-sample-app/index.md",
+      "sha256": "e5b93c3b08606d435bd949c1817b419eeb9f7b8f2ae60e346bee376664db1156"
+    },
+    {
+      "title": "Design_Trancation.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Design_Trancation.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Design_Trancation.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Design_Trancation.md",
+      "sha256": "dd7a6c137e996ea3af180c3b99433a7b58f62f6b40cec342f3b217dc9964dfdb"
+    },
+    {
+      "title": "modules.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/modules.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/modules.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/modules.md",
+      "sha256": "ed803513a5cf3d453767b8df5ac484d645402d6700bc0acc50f3a27dd42e0088"
+    },
+    {
+      "title": "listener.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/listener.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/listener.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/listener.md",
+      "sha256": "61c366b74527bf64b9501123997a439ad40faef733703c94d296ef2bb2cdcc15"
+    },
+    {
+      "title": "extension.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/collector/components/extension.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/collector/components/extension.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/collector/components/extension.md",
+      "sha256": "af01028219e895d5556a37f2f3c925b6985187daa371d0757cd0e89f0a6377a6"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/getting-started/enforce-auth-policies/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/getting-started/enforce-auth-policies/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/getting-started/enforce-auth-policies/index.md",
+      "sha256": "16c1b25a3d6ff8ea70bb25119ddcf8e7a314bd4f09c41f9120aa985d3d4779dd"
+    },
+    {
+      "title": "Example_Batch.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Example_Batch.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Example_Batch.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Example_Batch.md",
+      "sha256": "bd0aa325e92d92bd5ae36e1e404d0d8b574651aec3420b0af407dfb9bacf6622"
+    },
+    {
+      "title": "pip-109.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-109.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-109.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-109.md",
+      "sha256": "91a8f5f6d1ef88aa639889e31db65e536f98f21bf864845328dedbfcc1b9a4fe"
+    },
+    {
+      "title": "prow_jobs.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/prow_jobs.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/prow_jobs.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/prow_jobs.md",
+      "sha256": "9adbe8870836155afde1f5b0c15116c99db923d13553d9142dd9c4059f5ad8de"
+    },
+    {
+      "title": "logging.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/logging.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/logging.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/logging.md",
+      "sha256": "0fd4fb1f03cd05644343feb1aada56beb9c2e0e1795b5bd58dd7acf1f7a2703a"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/getting-started/manage-traffic/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/getting-started/manage-traffic/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/getting-started/manage-traffic/index.md",
+      "sha256": "dcf95078f2ccd7f9229cc8ba018df29e192a7b2482355204af874496d2387667"
+    },
+    {
+      "title": "Example_Delay.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Example_Delay.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Example_Delay.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Example_Delay.md",
+      "sha256": "f82089239684300d28bde7e601a948fd4f92925095b7abf3d4c0939fe5d6bff0"
+    },
+    {
+      "title": "pip-11.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-11.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-11.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-11.md",
+      "sha256": "f8412e55e1590201b45d5c30c5e5c997f13d922ef32c11e135f8f2a134644e99"
+    },
+    {
+      "title": "release.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/release.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/release.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/release.md",
+      "sha256": "85d5266272a7c53c7f38b664be3a86869c8a539ba1f93b8fd9b1e2e88b88fdd7"
+    },
+    {
+      "title": "network_filter_fuzzing.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/network_filter_fuzzing.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/network_filter_fuzzing.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/network_filter_fuzzing.md",
+      "sha256": "f3b825ef859e525c0f5f3525ee897b7705e1c2026b8a0dca404173a51a7dd41c"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/getting-started/secure-and-visualize/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/getting-started/secure-and-visualize/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/getting-started/secure-and-visualize/index.md",
+      "sha256": "297326e7073c30952ab76fc3ca4cf13389664f82d96f1181ccd3e687158a7b4a"
+    },
+    {
+      "title": "Example_Filter.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Example_Filter.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Example_Filter.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Example_Filter.md",
+      "sha256": "49ea49b267704807a695a2c1245f3fd5d8c66fa68acf85162364d3546d3da4c0"
+    },
+    {
+      "title": "pip-110.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-110.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-110.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-110.md",
+      "sha256": "bf053e615e77bb7016fc90cf6571490a40abe0b5739492e2d0079281a9a70401"
+    },
+    {
+      "title": "reporting_bugs.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/reporting_bugs.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/reporting_bugs.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/reporting_bugs.md",
+      "sha256": "c29561a21043602cccbae64d2adff035e6ac6f50f2125b6142f999346c1a358c"
+    },
+    {
+      "title": "quiche_integration.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/quiche_integration.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/quiche_integration.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/quiche_integration.md",
+      "sha256": "3cf4f6cbee65920c52e740747ae27c78944b5ea20c36f9aeb3e9fe4192882c79"
+    },
+    {
+      "title": "configuration.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/collector/configuration.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/collector/configuration.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/collector/configuration.md",
+      "sha256": "eb4e0dbfea826a20c332e659f562495e8163717504191b5b5fc5bd4b57d0c59f"
+    },
+    {
+      "title": "_index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/install/_index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/install/_index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/install/_index.md",
+      "sha256": "59c7ec3848b0bdf286995d63a8ebfcbe79db9ae02b787a90f2e94d39b449c8d9"
+    },
+    {
+      "title": "Example_OpenMessaging.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Example_OpenMessaging.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Example_OpenMessaging.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Example_OpenMessaging.md",
+      "sha256": "545cdcb662097b9580d9014beb0da8c7d5247751b278e30f45f3f907112fd51e"
+    },
+    {
+      "title": "pip-111.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-111.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-111.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-111.md",
+      "sha256": "81ec59098f6598303715ef1332b92037b095c44a60962b4a9accba0ac8a87db0"
+    },
+    {
+      "title": "roadmap.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/roadmap.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/roadmap.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/roadmap.md",
+      "sha256": "584f403d013e4202bc751acf8de1e19fe157cd696a7363a8df0f927692b4b226"
+    },
+    {
+      "title": "repokitteh.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/repokitteh.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/repokitteh.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/repokitteh.md",
+      "sha256": "2f050c903cb76832af2dc0a581a0a4e6e387a3c21c4c11ade11ef06962418bd4"
+    },
+    {
+      "title": "_index.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/collector/deploy/_index.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/collector/deploy/_index.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/collector/deploy/_index.md",
+      "sha256": "1682bb319e40bc3bdc4f885b96a02dbd9c22a5a61171d39abaa1d96be82e3955"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/install/helm/all-in-one/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/install/helm/all-in-one/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/install/helm/all-in-one/index.md",
+      "sha256": "f69548b9b3ee1cad9860457bf5c04cdb4fe992a107e09209e2f641a29e2eddb1"
+    },
+    {
+      "title": "Example_Orderly.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Example_Orderly.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Example_Orderly.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Example_Orderly.md",
+      "sha256": "d68ec268bff23279b9ade09e3b3151f7adb9ec6c40ec66cef4bd44658639300c"
+    },
+    {
+      "title": "pip-112.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-112.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-112.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-112.md",
+      "sha256": "fce67f43c298241e18b8a1cb82a826e70f2da9e9af8821b30a51d3a6dac1efb7"
+    },
+    {
+      "title": "triage_issues.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/triage_issues.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/triage_issues.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/triage_issues.md",
+      "sha256": "c0c24d68306a14a053188de7dbfe0ba6a353ada4d8deeb667c414ee7442e29eb"
+    },
+    {
+      "title": "stats.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/stats.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/stats.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/stats.md",
+      "sha256": "766992178f5fd54248c86bdeea3509a4cb4df20d8eb3dccfac824125ac24a4c5"
+    },
+    {
+      "title": "agent.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/collector/deploy/agent.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/collector/deploy/agent.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/collector/deploy/agent.md",
+      "sha256": "ed78d0727b72c63eb57371bb8e5bd015148c37a1b0295433399c02bf37c1d3d9"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/install/helm/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/install/helm/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/install/helm/index.md",
+      "sha256": "421ea77ab90e7edf129d77a3c48923761f1fe937af9d137aef2cca35ea4f77e3"
+    },
+    {
+      "title": "Example_Simple.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Example_Simple.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Example_Simple.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Example_Simple.md",
+      "sha256": "20b8c76a850620e989de3bc196b0dc52e37b9093b7074bca1431c1c30b1973f7"
+    },
+    {
+      "title": "triage_prs.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/contributor-guide/triage_prs.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/contributor-guide/triage_prs.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/contributor-guide/triage_prs.md",
+      "sha256": "be08d9ae5c3f03cf75cea346c1832a7aee46f5c1ab6fbbec4899748a0bbf4d63"
+    },
+    {
+      "title": "subset_load_balancer.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/subset_load_balancer.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/subset_load_balancer.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/subset_load_balancer.md",
+      "sha256": "b630e4565a596feb3788c4bd1cef1ee67a5fbe3e444e81cc2cb232aa2c5acf7c"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/install/istioctl/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/install/istioctl/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/install/istioctl/index.md",
+      "sha256": "3a80e17809a272c99bd3489ceed6dc198cb888b686f82f59f2efad03f6e0f97f"
+    },
+    {
+      "title": "Example_Transaction.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Example_Transaction.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Example_Transaction.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Example_Transaction.md",
+      "sha256": "1f97a64b90bfe68dc171b1147176488d6f80ba00e38b2a3ed6b5a7c08a3d1890"
+    },
+    {
+      "title": "pip-117.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-117.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-117.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-117.md",
+      "sha256": "e7933ba00e822431d9622509dfa9a1816ff573791f5482dc5d1b4abcd6232fbf"
+    },
+    {
+      "title": "v3.5-data-inconsistency.md",
+      "repository": "etcd-io/etcd",
+      "commit": "7b2ad21ddd2b52b9fee13d647d2bf85393a25805",
+      "relative_path": "Documentation/postmortems/v3.5-data-inconsistency.md",
+      "domain": "distributed-consensus-etcd",
+      "source_url": "https://github.com/etcd-io/etcd/blob/7b2ad21ddd2b52b9fee13d647d2bf85393a25805/Documentation/postmortems/v3.5-data-inconsistency.md",
+      "local_path": "sources/web-search-rounds/etcd-io__etcd/Documentation/postmortems/v3.5-data-inconsistency.md",
+      "sha256": "d82a64d12b271070e19899c290f51162f84a26d235c6a5c7ebf5bd55192a976e"
+    },
+    {
+      "title": "upstream_filters.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/upstream_filters.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/upstream_filters.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/upstream_filters.md",
+      "sha256": "1703bd97625f6245bbbbf18f6b6f659ac7f635ca070309c709722db7d2c135ac"
+    },
+    {
+      "title": "gateway.md",
+      "repository": "open-telemetry/opentelemetry.io",
+      "commit": "9d436315001f7d398401b064b7a8a095750f1c73",
+      "relative_path": "content/en/docs/collector/deploy/gateway.md",
+      "domain": "observability-open-telemetry",
+      "source_url": "https://github.com/open-telemetry/opentelemetry.io/blob/9d436315001f7d398401b064b7a8a095750f1c73/content/en/docs/collector/deploy/gateway.md",
+      "local_path": "sources/web-search-rounds/open-telemetry__opentelemetry.io/content/en/docs/collector/deploy/gateway.md",
+      "sha256": "0d6c91646734083f018608d0d1886704548f299659a321c274e970327c5c5057"
+    },
+    {
+      "title": "_index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/install/multicluster/_index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/install/multicluster/_index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/install/multicluster/_index.md",
+      "sha256": "69f222a330c90774479279cabc462145d41cb246c0acfa404a230726e5367623"
+    },
+    {
+      "title": "FAQ.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/FAQ.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/FAQ.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/FAQ.md",
+      "sha256": "831e2dcbcd1783e3bf7587aa3f74ce697fc46af7d00d93243f9ac4c091e5fd13"
+    },
+    {
+      "title": "pip-118.md",
+      "repository": "apache/pulsar",
+      "commit": "99ae8ae9f083ba63c7aa048a585ef8ac45cb634e",
+      "relative_path": "pip/pip-118.md",
+      "domain": "event-streaming-and-pulsar-improvement-proposals",
+      "source_url": "https://github.com/apache/pulsar/blob/99ae8ae9f083ba63c7aa048a585ef8ac45cb634e/pip/pip-118.md",
+      "local_path": "sources/web-search-rounds/apache__pulsar/pip/pip-118.md",
+      "sha256": "63969815d4be9084ca2af66b7a4a2970ff7c98e51a23ae9c633c6776582de7b8"
+    },
+    {
+      "title": "xds.md",
+      "repository": "envoyproxy/envoy",
+      "commit": "a50edda72612fafbd5ff2f5d5ea7a1694b88dea3",
+      "relative_path": "source/docs/xds.md",
+      "domain": "service-proxy-routing-and-load-balancing",
+      "source_url": "https://github.com/envoyproxy/envoy/blob/a50edda72612fafbd5ff2f5d5ea7a1694b88dea3/source/docs/xds.md",
+      "local_path": "sources/web-search-rounds/envoyproxy__envoy/source/docs/xds.md",
+      "sha256": "49ce95500fbb26e2d5040e17d3a53ce2eca104a28bf6ac75ff0b810f23de3d84"
+    },
+    {
+      "title": "index.md",
+      "repository": "istio/istio.io",
+      "commit": "382ba4244c5d682b4d269218d531c40989a9b2c4",
+      "relative_path": "content/en/docs/ambient/install/multicluster/before-you-begin/index.md",
+      "domain": "service-mesh-security-and-traffic-management",
+      "source_url": "https://github.com/istio/istio.io/blob/382ba4244c5d682b4d269218d531c40989a9b2c4/content/en/docs/ambient/install/multicluster/before-you-begin/index.md",
+      "local_path": "sources/web-search-rounds/istio__istio.io/content/en/docs/ambient/install/multicluster/before-you-begin/index.md",
+      "sha256": "1e5388a3be93a03b719a3e4dacb81f84fc87fafca81bae625326a3f94c9cdbc0"
+    },
+    {
+      "title": "Feature.md",
+      "repository": "ApacheRocketMQ/rocketmq",
+      "commit": "c121565c3eb59d536edc54512624e420136d30e5",
+      "relative_path": "docs/en/Feature.md",
+      "domain": "message-queue-and-event-driven-systems",
+      "source_url": "https://github.com/ApacheRocketMQ/rocketmq/blob/c121565c3eb59d536edc54512624e420136d30e5/docs/en/Feature.md",
+      "local_path": "sources/web-search-rounds/ApacheRocketMQ__rocketmq/docs/en/Feature.md",
+      "sha256": "c5fbdf27f75670cfe21806d5418b0c79144896246eedcd7db72ce20df5c519e0"
+    }
+  ]
+}

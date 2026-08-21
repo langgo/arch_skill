@@ -1,0 +1,1008 @@
+{
+  "round": 25,
+  "limit": 100,
+  "downloaded": 100,
+  "skipped_duplicate_or_short": 181,
+  "articles": [
+    {
+      "title": "AI_Agent_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/AI_Agent_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/AI_Agent_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/AI_Agent_Security_Cheat_Sheet.md",
+      "sha256": "0724150d8d36fd87fc66d8697cbe6ca50f05ebc3a1d7a2aa995fc9f6877ff7bf"
+    },
+    {
+      "title": "AJAX_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/AJAX_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/AJAX_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/AJAX_Security_Cheat_Sheet.md",
+      "sha256": "2a8a6415a5b3a84a5427db8be5972a592ec5997a75fbe42f93e12749ae80f0ff"
+    },
+    {
+      "title": "AML_Sanctions_AI_Agent_Payments_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/AML_Sanctions_AI_Agent_Payments_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/AML_Sanctions_AI_Agent_Payments_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/AML_Sanctions_AI_Agent_Payments_Cheat_Sheet.md",
+      "sha256": "0ab9fc0be8228aa7ef4cf5f3ead7cb70169bd18612221d9a45d5c1be24c70dc2"
+    },
+    {
+      "title": "Abuse_Case_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Abuse_Case_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Abuse_Case_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Abuse_Case_Cheat_Sheet.md",
+      "sha256": "f128217cb53a88005953189acfa2b8a0cf16fddb04a37ceba17ee5757d3dccce"
+    },
+    {
+      "title": "Attack_Surface_Analysis_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Attack_Surface_Analysis_Cheat_Sheet.md",
+      "sha256": "a901db9489e7f12abef41492a1be087932bfffae7914ab23e0039bea9f7afb5f"
+    },
+    {
+      "title": "Authentication_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Authentication_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Authentication_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Authentication_Cheat_Sheet.md",
+      "sha256": "cb9e6900a76216374f90a4a8f8a8ab9e8c23f0cedd772e705f16e82531b2ef41"
+    },
+    {
+      "title": "Authorization_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Authorization_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Authorization_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Authorization_Cheat_Sheet.md",
+      "sha256": "5b561667f5cb09af7a5a070ef578117533597a627145005be2f3f741be603d1f"
+    },
+    {
+      "title": "Authorization_Regression_Testing_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Authorization_Regression_Testing_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Authorization_Regression_Testing_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Authorization_Regression_Testing_Cheat_Sheet.md",
+      "sha256": "e0c6a1474c57c3eed026e4286c59a142fce36da54cf52ff531f3b1053db81de5"
+    },
+    {
+      "title": "Authorization_Testing_Automation_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Authorization_Testing_Automation_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Authorization_Testing_Automation_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Authorization_Testing_Automation_Cheat_Sheet.md",
+      "sha256": "6913c4a433721105478effaf667a33fd4d6ee352d80673e679edc2ef46c689ab"
+    },
+    {
+      "title": "Automotive_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Automotive_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Automotive_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Automotive_Security_Cheat_Sheet.md",
+      "sha256": "e40c3d9e87a96641d608b9e8eca82bd9190dd4dce74bbf525757fca0ed216029"
+    },
+    {
+      "title": "Bean_Validation_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Bean_Validation_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Bean_Validation_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Bean_Validation_Cheat_Sheet.md",
+      "sha256": "6bf082dfea11c2efb0542c769afe0f62df84959132042a45baf046b1a50e2d33"
+    },
+    {
+      "title": "Bot_Management_and_Anti-Automation_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Bot_Management_and_Anti-Automation_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Bot_Management_and_Anti-Automation_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Bot_Management_and_Anti-Automation_Cheat_Sheet.md",
+      "sha256": "24ff22d775504d71bcf5ffafd7cd668790dee71159019ba7f56e6bb7cb25f757"
+    },
+    {
+      "title": "Browser_Extension_Vulnerabilities_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Browser_Extension_Vulnerabilities_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Browser_Extension_Vulnerabilities_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Browser_Extension_Vulnerabilities_Cheat_Sheet.md",
+      "sha256": "b91d3e5b77d42e7cd6ba6af4a46baa187d05e69f711b7a4a021766c6df57daf9"
+    },
+    {
+      "title": "Business_Logic_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Business_Logic_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Business_Logic_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Business_Logic_Security_Cheat_Sheet.md",
+      "sha256": "f88f07f2d102ca1d80754e29731d77ac56b9c5dc41961cb0343e7e69561302f4"
+    },
+    {
+      "title": "C-Based_Toolchain_Hardening_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/C-Based_Toolchain_Hardening_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/C-Based_Toolchain_Hardening_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/C-Based_Toolchain_Hardening_Cheat_Sheet.md",
+      "sha256": "26133ff8fdf8f1f417b4636a9c5e0f016719acca8713179671798404693eac3b"
+    },
+    {
+      "title": "CI_CD_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/CI_CD_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/CI_CD_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/CI_CD_Security_Cheat_Sheet.md",
+      "sha256": "046772d3ca9128036e9f283506b51d1c8f74dbe67f32e1d9d773639e1cc46ec0"
+    },
+    {
+      "title": "Choosing_and_Using_Security_Questions_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Choosing_and_Using_Security_Questions_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Choosing_and_Using_Security_Questions_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Choosing_and_Using_Security_Questions_Cheat_Sheet.md",
+      "sha256": "9d310e6cc05f72010b404db8e13d41c2a9601d22f81d240f9d7c7875b2e71152"
+    },
+    {
+      "title": "Clickjacking_Defense_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Clickjacking_Defense_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Clickjacking_Defense_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Clickjacking_Defense_Cheat_Sheet.md",
+      "sha256": "b848c7d86ccce0ca08cdb6e881b51a8b49698ca7887adc270fa6cfb332fa3196"
+    },
+    {
+      "title": "Content_Security_Policy_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Content_Security_Policy_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Content_Security_Policy_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Content_Security_Policy_Cheat_Sheet.md",
+      "sha256": "75269292b573f74d3eb8db5dc2a7bfda3575f36c599898023e8c96cd88a7b718"
+    },
+    {
+      "title": "Cookie_Theft_Mitigation_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Cookie_Theft_Mitigation_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Cookie_Theft_Mitigation_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Cookie_Theft_Mitigation_Cheat_Sheet.md",
+      "sha256": "22bb4357e9c77029d3f7b136f3886b0225ae60337d871a7b4d0313ffaeb718bc"
+    },
+    {
+      "title": "Credential_Stuffing_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.md",
+      "sha256": "0d9e59ef2c62eff5b1c984b3480104544ba7d2017f863be942e300d0db96e3c3"
+    },
+    {
+      "title": "Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.md",
+      "sha256": "b09d8e3371aeb43ca5a57fc49456419f68ade374d266dbe684fc6abf765d6414"
+    },
+    {
+      "title": "Cross_Site_Scripting_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.md",
+      "sha256": "035021661a137cea4adad4ab425edc73be42e959f20253a841c441117bdfe0c7"
+    },
+    {
+      "title": "Cryptographic_Storage_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Cryptographic_Storage_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Cryptographic_Storage_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Cryptographic_Storage_Cheat_Sheet.md",
+      "sha256": "f2472b420d294de8cbc2728aaa66b58cb9a79440241f826de23962492dacbbeb"
+    },
+    {
+      "title": "DOM_Clobbering_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/DOM_Clobbering_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/DOM_Clobbering_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/DOM_Clobbering_Prevention_Cheat_Sheet.md",
+      "sha256": "59e8ea2feea26ac1d97e8809b9edfd9be4802d0b9bffe1e6dc3388d57e9706b0"
+    },
+    {
+      "title": "DOM_based_XSS_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.md",
+      "sha256": "abf14dbd0ba287a1763074eb71deed347e48c1c5db4e12066e7377a6616192cf"
+    },
+    {
+      "title": "Database_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Database_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Database_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Database_Security_Cheat_Sheet.md",
+      "sha256": "7aba357403d00be4f0740ab6d92d911def3316e4bf848f52afd3eb6a5da8f828"
+    },
+    {
+      "title": "Denial_of_Service_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Denial_of_Service_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Denial_of_Service_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Denial_of_Service_Cheat_Sheet.md",
+      "sha256": "50ae96947068ee03102117de30a0a32e4d45e667f534bd055522ab2e124e6c33"
+    },
+    {
+      "title": "Dependency_Graph_SBOM_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Dependency_Graph_SBOM_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Dependency_Graph_SBOM_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Dependency_Graph_SBOM_Cheat_Sheet.md",
+      "sha256": "071e5f780e969f01755e9e774082af7c0dfcbcc7c900e4754e1a9f37a4f80008"
+    },
+    {
+      "title": "Deserialization_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Deserialization_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Deserialization_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Deserialization_Cheat_Sheet.md",
+      "sha256": "237c4b4736281b5ef04eef7eff9dc7dbf2844a02c3a24c51440eda3a2db9095d"
+    },
+    {
+      "title": "Django_REST_Framework_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Django_REST_Framework_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Django_REST_Framework_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Django_REST_Framework_Cheat_Sheet.md",
+      "sha256": "14158f8a2edf0a875275b1f2a6b3834f58fd72f6053b0be87562816d5598aea5"
+    },
+    {
+      "title": "Django_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Django_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Django_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Django_Security_Cheat_Sheet.md",
+      "sha256": "cd6f696c3e8e36b70454f7a0a824d80220c8d4534b4b61d3a5fe55ab620d7ddd"
+    },
+    {
+      "title": "Docker_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Docker_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Docker_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Docker_Security_Cheat_Sheet.md",
+      "sha256": "225e17611d0024f706b592c67571bd723819d51b6b81cbbe2b7ab93fb931efd4"
+    },
+    {
+      "title": "DotNet_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/DotNet_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/DotNet_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/DotNet_Security_Cheat_Sheet.md",
+      "sha256": "b59ffc89c3cb7f3389fa15a72e48d14c5928b7c01a66c94f24ef638864926ee9"
+    },
+    {
+      "title": "Drone_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Drone_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Drone_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Drone_Security_Cheat_Sheet.md",
+      "sha256": "3a1898250deddde73c3a7bef93fc36776f3dd0cdd45f0375bdd458fef4bf8c31"
+    },
+    {
+      "title": "Email_Validation_and_Verification_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Email_Validation_and_Verification_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Email_Validation_and_Verification_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Email_Validation_and_Verification_Cheat_Sheet.md",
+      "sha256": "4520ce7b18a6eaa5e08ca1b937398980bba4fc377877a87850b5df6cd934af17"
+    },
+    {
+      "title": "Error_Handling_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Error_Handling_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Error_Handling_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Error_Handling_Cheat_Sheet.md",
+      "sha256": "b36630df87d94d6b5a71ccbec1309bba29ac96949cb665c1a413f5bcd87ba037"
+    },
+    {
+      "title": "File_Upload_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/File_Upload_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/File_Upload_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/File_Upload_Cheat_Sheet.md",
+      "sha256": "0da08d087fa91f28e6b55bc3d2856f0c7b7ccc0101321f9ab1b30636a95bd917"
+    },
+    {
+      "title": "Forgot_Password_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Forgot_Password_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Forgot_Password_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Forgot_Password_Cheat_Sheet.md",
+      "sha256": "342bef6c11dcd2ae7e6a57e90e9b238cbae5a973cc126eb3d68397d8ac620f8d"
+    },
+    {
+      "title": "GitHub_Actions_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/GitHub_Actions_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/GitHub_Actions_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/GitHub_Actions_Security_Cheat_Sheet.md",
+      "sha256": "9004513afaf025fee5949ac75624c8a46502715580420375321ce68f10cfb294"
+    },
+    {
+      "title": "GraphQL_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/GraphQL_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/GraphQL_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/GraphQL_Cheat_Sheet.md",
+      "sha256": "4fcf5270e5710e05f439d4688c1aefac0c7108c6613d66ba89560deff79b9c81"
+    },
+    {
+      "title": "HTML5_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/HTML5_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/HTML5_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/HTML5_Security_Cheat_Sheet.md",
+      "sha256": "34ea33b728d98fa7e9bd797cfa0e541efe85130d55faea4bdf424c25916258a9"
+    },
+    {
+      "title": "HTTP_Headers_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/HTTP_Headers_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/HTTP_Headers_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/HTTP_Headers_Cheat_Sheet.md",
+      "sha256": "dd17c075f4648350b3288c9f5a9992525a7b799cbd38a4c77fbba30f3f7d4874"
+    },
+    {
+      "title": "HTTP_Strict_Transport_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.md",
+      "sha256": "9ad0f83770d517776b78d63be05c96a80b0a6aaafee5b652e91c7a9d1fa92e03"
+    },
+    {
+      "title": "Infrastructure_as_Code_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Infrastructure_as_Code_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Infrastructure_as_Code_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Infrastructure_as_Code_Security_Cheat_Sheet.md",
+      "sha256": "e0e9da3ba0a429469e56b7d2c95250cad577968b75864ad5a495b80a9f772496"
+    },
+    {
+      "title": "Injection_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Injection_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Injection_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Injection_Prevention_Cheat_Sheet.md",
+      "sha256": "928276458ca4e133df88eef673113dbe80bba28619206e3f3cac7fd15e8475ed"
+    },
+    {
+      "title": "Input_Validation_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Input_Validation_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Input_Validation_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Input_Validation_Cheat_Sheet.md",
+      "sha256": "6db93da08dbeaa6d9fb4dcde0555fc65da3fb95f347b0fbfe4b121c4edd12a98"
+    },
+    {
+      "title": "Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.md",
+      "sha256": "7cb811f41716d6215ed2efc68b4c286d74679f2ee4c00f11c55b04c059de69f6"
+    },
+    {
+      "title": "JAAS_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/JAAS_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/JAAS_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/JAAS_Cheat_Sheet.md",
+      "sha256": "b3c48236fa6623b06f98bbba636706833b147720c4ae523947b25d24b5eded8e"
+    },
+    {
+      "title": "JSON_Web_Token_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/JSON_Web_Token_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/JSON_Web_Token_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/JSON_Web_Token_Cheat_Sheet.md",
+      "sha256": "bd42aba6e203426335785079957325bd4b6ff2520d4d2116a931858b438d6274"
+    },
+    {
+      "title": "Java_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Java_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Java_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Java_Security_Cheat_Sheet.md",
+      "sha256": "b83a0ee9650fd87137636eaca2752f920d700dcd013e43cdf9ee3d937a8a8c75"
+    },
+    {
+      "title": "Key_Management_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Key_Management_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Key_Management_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Key_Management_Cheat_Sheet.md",
+      "sha256": "6dacd0ad2c74bf3052ce37bb96f9cea4f4410edbc721cfe3407dcc33bdd35fca"
+    },
+    {
+      "title": "Kubernetes_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Kubernetes_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Kubernetes_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Kubernetes_Security_Cheat_Sheet.md",
+      "sha256": "b3884759504cee22db67bd923e96b0e1d35ec205986e0146d0dd63d264775ad4"
+    },
+    {
+      "title": "LDAP_Injection_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/LDAP_Injection_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/LDAP_Injection_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/LDAP_Injection_Prevention_Cheat_Sheet.md",
+      "sha256": "9ab7f7c4f1f9d343217fab6766b17c328b0a5de1c078772829c4d8010b8559a7"
+    },
+    {
+      "title": "LLM_Prompt_Injection_Prevention_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.md",
+      "sha256": "a0841f3cc55efb1e7654c4e3a534b85dc16b5aa6dd48b108feabe02ef97fdf54"
+    },
+    {
+      "title": "Laravel_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Laravel_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Laravel_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Laravel_Cheat_Sheet.md",
+      "sha256": "e7531abc2fd51247383e225b579a4e25d0fc6863641bc9274cc564a4f1333089"
+    },
+    {
+      "title": "Legacy_Application_Management_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Legacy_Application_Management_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Legacy_Application_Management_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Legacy_Application_Management_Cheat_Sheet.md",
+      "sha256": "d14c80546b838ee90ad55749f452825bad91d2ed5f92f8a4286f2dd901ba303e"
+    },
+    {
+      "title": "Logging_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Logging_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Logging_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Logging_Cheat_Sheet.md",
+      "sha256": "8b65d183d3240d55cbc053f5e044c89dd174cc47618b85d5c2b6bd11014e3307"
+    },
+    {
+      "title": "Logging_Vocabulary_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Logging_Vocabulary_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Logging_Vocabulary_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Logging_Vocabulary_Cheat_Sheet.md",
+      "sha256": "3e5635116d0f3479a58b9521ad5c9d216d82e863d03cb6465dc9ca84f4e62547"
+    },
+    {
+      "title": "MCP_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/MCP_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/MCP_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/MCP_Security_Cheat_Sheet.md",
+      "sha256": "dc43c3bf2d4e8980e8c6a3f3a171c0f1562a79bd0b4715721f8140ae3798a3df"
+    },
+    {
+      "title": "Mass_Assignment_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Mass_Assignment_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Mass_Assignment_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Mass_Assignment_Cheat_Sheet.md",
+      "sha256": "45ef8bd7dce5f280bf59b5caf6b8241ac76b72b93589d221aa6b396e4b9fb0f4"
+    },
+    {
+      "title": "Microservices_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Microservices_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Microservices_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Microservices_Security_Cheat_Sheet.md",
+      "sha256": "b54dd180c3c48591500e8cd39363e0d6d1f74f3aced7bf133b2df851d8a75965"
+    },
+    {
+      "title": "Microservices_based_Security_Arch_Doc_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Microservices_based_Security_Arch_Doc_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Microservices_based_Security_Arch_Doc_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Microservices_based_Security_Arch_Doc_Cheat_Sheet.md",
+      "sha256": "5b55b3b01975ab22cd4763b04579888e877d20e14a0c5413bc78b7ee82399afa"
+    },
+    {
+      "title": "Mobile_Application_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Mobile_Application_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Mobile_Application_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Mobile_Application_Security_Cheat_Sheet.md",
+      "sha256": "af2234040772dcff1a1dfebd88ab91dd7f1d8749a5aba6bc479f7243d9e2007c"
+    },
+    {
+      "title": "custom_column_handling.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/custom_column_handling.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/custom_column_handling.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/custom_column_handling.md",
+      "sha256": "16c2b95ecd4dc54c22300f840eaf146e25e5d7ca6e7b6b4f3240020cb529432d"
+    },
+    {
+      "title": "Multi_Tenant_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Multi_Tenant_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.md",
+      "sha256": "ef4752f13c443a552494a053d314e20a883f586dcf44bf1db12ecbcf98d7251c"
+    },
+    {
+      "title": "sai-query.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-query.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-query.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-query.adoc",
+      "sha256": "42b513d8ed313029d8333df1ee2111f8d521a7a56e789b9a70374b3bbe23c481"
+    },
+    {
+      "title": "data_generator_calculated_split_cost_allocation_handling.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/data_generator_calculated_split_cost_allocation_handling.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/data_generator_calculated_split_cost_allocation_handling.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/data_generator_calculated_split_cost_allocation_handling.md",
+      "sha256": "1e29736d92d902e55284bab51c2dd25aafcba19f8185780b0544fe7a3364873f"
+    },
+    {
+      "title": "Multifactor_Authentication_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Multifactor_Authentication_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Multifactor_Authentication_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Multifactor_Authentication_Cheat_Sheet.md",
+      "sha256": "ebf211cd07058396aa7ebaa13afb0c47713f269f7515d0342cea06a71a2b08ba"
+    },
+    {
+      "title": "sai-read-write-paths.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-read-write-paths.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-read-write-paths.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/indexing/sai/sai-read-write-paths.adoc",
+      "sha256": "8f85986df8a7df84d9fdb512c0b9c075d34702548a0758ad29e71467ea787062"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/authentication-authorization-options/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/authentication-authorization-options/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/authentication-authorization-options/index.md",
+      "sha256": "2d9190d83eff6a718166e1f0a5d4aa01a6793a85cdc469dab4a286a450cdd1fb"
+    },
+    {
+      "title": "dataset_completeness.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/dataset_completeness.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/dataset_completeness.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/dataset_completeness.md",
+      "sha256": "941917d5dcf99ededfad5aa13e5e2d7f178740a3b92c616ebb25e0a7a39d1ef9"
+    },
+    {
+      "title": "NPM_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/NPM_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/NPM_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/NPM_Security_Cheat_Sheet.md",
+      "sha256": "218507b0dec572e2e8fedec30f03f533b6ed8ce72f711b8a2f111cac4546982b"
+    },
+    {
+      "title": "dataset_configuration.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/dataset_configuration.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/dataset_configuration.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/dataset_configuration.md",
+      "sha256": "56df8634ac2a0d15f81309d5ff674eca703f4fabd88dd40a3e09e205882f1c56"
+    },
+    {
+      "title": "Network_Segmentation_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Network_Segmentation_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Network_Segmentation_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Network_Segmentation_Cheat_Sheet.md",
+      "sha256": "6ca14848f8c6e3c1d94200eaf43f60878f7b8b1b796e23a46dad169eb40e968d"
+    },
+    {
+      "title": "json.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/json.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/json.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/json.adoc",
+      "sha256": "943d215b2a99b5943e97c1b2c8f6238eddc79cdb45d7e3bfb71d44b7ce177966"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/browser-automation-framework-for-e2e-testing-playwright-vs-selenium/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/browser-automation-framework-for-e2e-testing-playwright-vs-selenium/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/browser-automation-framework-for-e2e-testing-playwright-vs-selenium/index.md",
+      "sha256": "9313f87a61ec3438becb45e910737f3706a1334ce3aca623b18e84aec9bab499"
+    },
+    {
+      "title": "datetime_format.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/datetime_format.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/datetime_format.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/datetime_format.md",
+      "sha256": "bd333be8ccb63fa3bf9e39dc803d54207df183b617305766ef541b1539989601"
+    },
+    {
+      "title": "NoSQL_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/NoSQL_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/NoSQL_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/NoSQL_Security_Cheat_Sheet.md",
+      "sha256": "52d8cfa1bc61f2a5fedf6f41c01021dbf6ef19a3baedd5033686124e5ab2453b"
+    },
+    {
+      "title": "mvs.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/mvs.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/mvs.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/mvs.adoc",
+      "sha256": "bebbc0866e79f26f15f960ab0c9cdc29097c155eb76b0f625bf1996fe82f09ee"
+    },
+    {
+      "title": "delivery_handling.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/delivery_handling.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/delivery_handling.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/delivery_handling.md",
+      "sha256": "d5a6e96838c84e7ebea4e584686e860f9e5926286a0914d1c7a77199d70a1fef"
+    },
+    {
+      "title": "NodeJS_Docker_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/NodeJS_Docker_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/NodeJS_Docker_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/NodeJS_Docker_Cheat_Sheet.md",
+      "sha256": "7f8094b6082601bf98ec967a3077139cafd254ab2aa240d9ccb3d03a1569203f"
+    },
+    {
+      "title": "operators.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/operators.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/operators.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/operators.adoc",
+      "sha256": "97e74187010ee209d14d275b09e3e583113da223d4c8c54b34ecb32d0b59b124"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/chart-library-toolkit-for-data-visualization-using-typescript-and-json/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/chart-library-toolkit-for-data-visualization-using-typescript-and-json/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/chart-library-toolkit-for-data-visualization-using-typescript-and-json/index.md",
+      "sha256": "7fb66ad26cc814b1317e73da7dc6bad20937ae169e62fd4c90fbb4502a6a700a"
+    },
+    {
+      "title": "focus_column_handling.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/focus_column_handling.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/focus_column_handling.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/focus_column_handling.md",
+      "sha256": "d7c56e183788ced20b6cb2cce00875ae48f581a1b61e9f9b67ec198d210875bd"
+    },
+    {
+      "title": "Nodejs_Security_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Nodejs_Security_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Nodejs_Security_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Nodejs_Security_Cheat_Sheet.md",
+      "sha256": "cf093991776d02f76775ad42e46813dc99cc5c0065d7661741de36fb55168caa"
+    },
+    {
+      "title": "security.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/security.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/security.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/security.adoc",
+      "sha256": "f92446cb684dc60cec26cf293041c60552c9de04b15336e1f32e6b53827af8ed"
+    },
+    {
+      "title": "json_object_format.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/json_object_format.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/json_object_format.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/json_object_format.md",
+      "sha256": "b40e597d325d8f2729b2ece74edd8ff4fc0d148d3b133632af5e0d270c9f30ae"
+    },
+    {
+      "title": "OAuth2_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/OAuth2_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/OAuth2_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/OAuth2_Cheat_Sheet.md",
+      "sha256": "00106fd576dcde64d5c47326a38c03931c4a2aecfc5e056c4cd93efbdbbb5c6f"
+    },
+    {
+      "title": "transactions-examples.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/transactions-examples.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/transactions-examples.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/transactions-examples.adoc",
+      "sha256": "9bb5aca68c4e7577958598659e21bc1b61a3d86ea7716373f15beed2f782ba48"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/choosing-a-database-technology/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/choosing-a-database-technology/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/choosing-a-database-technology/index.md",
+      "sha256": "4a93efcbefbf5c7c2496d901780afe54cb61cdac6267609776c31ea54f65b01b"
+    },
+    {
+      "title": "key_value_format.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/key_value_format.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/key_value_format.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/key_value_format.md",
+      "sha256": "29262d503fe67f8e7205b32984dfe3d1843c4f17b770d77b94750720011ccad3"
+    },
+    {
+      "title": "OS_Command_Injection_Defense_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.md",
+      "sha256": "5b6c4048815d9865413eae0d2085b94a5666c89e79729b7db47e7e49f6100fc8"
+    },
+    {
+      "title": "transactions-migration.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/transactions-migration.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/transactions-migration.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/transactions-migration.adoc",
+      "sha256": "ef451187f60156f7cf1f5be5aec67e12ca3ac506c4eedb14381ba3d3d1543f03"
+    },
+    {
+      "title": "null_handling.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/null_handling.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/null_handling.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/null_handling.md",
+      "sha256": "be4d22ae914ad369d6a4b83f858dcc2d9a1b684323d12373a178f6179118e2ff"
+    },
+    {
+      "title": "PHP_Configuration_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/PHP_Configuration_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/PHP_Configuration_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/PHP_Configuration_Cheat_Sheet.md",
+      "sha256": "7ed5305ba80bbc2359ac28cc0cfefdd626d4801f8d8cad51145c78631b548e04"
+    },
+    {
+      "title": "transactions.adoc",
+      "repository": "apache/cassandra",
+      "commit": "7e0f79fbbf1892c7bc36776de7c40f21ae685f80",
+      "relative_path": "doc/modules/cassandra/pages/developing/cql/transactions.adoc",
+      "domain": "wide-column-distributed-database",
+      "source_url": "https://github.com/apache/cassandra/blob/7e0f79fbbf1892c7bc36776de7c40f21ae685f80/doc/modules/cassandra/pages/developing/cql/transactions.adoc",
+      "local_path": "sources/web-search-rounds/apache__cassandra/doc/modules/cassandra/pages/developing/cql/transactions.adoc",
+      "sha256": "80a1e3b697bfb58408e95a7dcfd04965730581c96d030ee274bd672397aa67f7"
+    },
+    {
+      "title": "index.md",
+      "repository": "architecture-decision-record/architecture-decision-record",
+      "commit": "0c98bdc26c65893f9545d4179ba05e01948d0276",
+      "relative_path": "locales/en/examples/continuous-integration/index.md",
+      "domain": "architecture-decision-records-and-governance",
+      "source_url": "https://github.com/architecture-decision-record/architecture-decision-record/blob/0c98bdc26c65893f9545d4179ba05e01948d0276/locales/en/examples/continuous-integration/index.md",
+      "local_path": "sources/web-search-rounds/architecture-decision-record__architecture-decision-record/locales/en/examples/continuous-integration/index.md",
+      "sha256": "18fe37bdd6223cb8c700a465613a6311136f9d874088768dac623f0e5eacff9a"
+    },
+    {
+      "title": "numeric_format.md",
+      "repository": "FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec",
+      "commit": "7f19ccb85fac6da65ba24f05aee2679fc21a29d7",
+      "relative_path": "specification/attributes/numeric_format.md",
+      "domain": "finops-cloud-cost-data-and-governance",
+      "source_url": "https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/blob/7f19ccb85fac6da65ba24f05aee2679fc21a29d7/specification/attributes/numeric_format.md",
+      "local_path": "sources/web-search-rounds/FinOps-Open-Cost-and-Usage-Spec__FOCUS_Spec/specification/attributes/numeric_format.md",
+      "sha256": "767433370a8239610d9daf83606def998ec60727b05c889f72bafd064c247e1d"
+    },
+    {
+      "title": "Password_Storage_Cheat_Sheet.md",
+      "repository": "OWASP/CheatSheetSeries",
+      "commit": "6b8819da79e0537d072e04296ffa3adfc94ba881",
+      "relative_path": "cheatsheets/Password_Storage_Cheat_Sheet.md",
+      "domain": "application-security-privacy-and-threat-modeling",
+      "source_url": "https://github.com/OWASP/CheatSheetSeries/blob/6b8819da79e0537d072e04296ffa3adfc94ba881/cheatsheets/Password_Storage_Cheat_Sheet.md",
+      "local_path": "sources/web-search-rounds/OWASP__CheatSheetSeries/cheatsheets/Password_Storage_Cheat_Sheet.md",
+      "sha256": "ff82bb425b35c6b67191aa09262e3bda9fdf7ace5f0d71d99e825d407de18faf"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+---
+page_title: Centralize identity management across your infrastructure
+description: Centralize identity management to reduce security risks, enforce MFA policies, enable single sign-on, and simplify credential management.
+# START AUTO GENERATED METADATA, DO NOT EDIT
+created_at: 2025-09-16T17:05:36-04:00
+last_modified: 2026-01-29T10:31:53-06:00
+# END AUTO GENERATED METADATA
+---
+
+# Centralize identity management across your infrastructure
+
+Managing user identities separately across multiple systems creates security 
+vulnerabilities. Each system maintains its own user accounts, passwords, and 
+access policies, causing password fatigue for users and administrative overhead 
+for security teams.
+
+There are several ways to grant access to systems. Most systems have built-in
+identity solutions that allow you to create local users and groups. Those users
+and groups only have access to that specific system. While isolated identity
+management may seem secure, it does not scale well and may introduce more
+security risks than centralizing identity management.
+
+## What is centralized identity management
+
+Centralizing identity management allows you to manage access to all systems
+from a single location. Solutions like LDAP, Active Directory, or cloud identity
+providers like Okta, Azure EntraID, or Google Cloud Identity provide a way to
+centralize identity management. After you centralize authentication, you then
+integrate the identity provider with other systems and authorize access for those
+users. Each user has a single username and password, but can access the systems
+required to perform their job.
+
+![Diagram showing concept of centralized identity and access management.](/img/well-architected-framework/diagram-iam-centralized.png#light-theme-only)
+![Diagram showing concept of centralized identity and access management.](/img/well-architected-framework/diagram-iam-centralized-dark.png#dark-theme-only)
+
+Having individual user accounts on multiple platforms is similar to having a
+local user on your laptop. You can log in to the laptop with the local user, but
+that username and password do not provide access to your email or other systems.
+
+## Why centralize identity management
+
+Centralizing identity management addresses the following challenges:
+
+- **Manage password sprawl across systems:** When users maintain separate credentials for each system, they often reuse passwords or use weak passwords to avoid forgetting them. Password reuse across systems means a single compromised credential exposes multiple systems to unauthorized access.
+
+- **Enforce consistent security policies:** Without centralized identity management, each system implements its own password requirements, multi-factor authentication policies, and access controls. The inconsistency makes it difficult to maintain a strong security posture and increases the risk of configuration errors.
+
+- **Reduce administrative overhead for security teams:** Managing user accounts across multiple systems requires security teams to create, update, and deprovision accounts separately in each system. This manual work increases the likelihood of errors, such as forgetting to remove access when employees leave or change roles.
+
+- **Eliminate credential management for end users:** When users need different credentials for each system, they experience password fatigue and frequently reset forgotten passwords. Single sign-on through centralized identity management improves user productivity and reduces help desk burden.
+
+When you manage your users through a centralized
+identity provider, you can enforce strong security policies like multi-factor
+authentication (MFA), password complexity, and rotation policies. 
+
+From an end user perspective, centralizing identity management provides a
+single sign-on (SSO) experience, allowing users to access the systems they need
+with a single set of credentials. Using SSO reduces the risk of password
+fatigue and improves security by reducing the number of passwords that users
+need to remember.
+
+You can deploy HashiCorp Vault to support centralized identity management by:
+
+- **Acting as an OIDC provider:** Deploy Vault as an OIDC provider gives you
+  complete control over your identity management workflow and allows you to
+  expose the OIDC provider based on your security requirements.
+- **Generate credentials:** Generate dynamic, short-lived credentials that
+  eliminate static passwords stored in different systems.
+
+Boundary provides identity-aware proxying to infrastructure without exposing
+credentials to end users: 
+
+- **Integrate with identity providers** - Connect Boundary to OIDC providers or
+  Active Directory to authenticate users based on their existing corporate
+  identities.
+- **Role-based access control** - Map users and groups from your identity
+  provider to Boundary roles, controlling which systems each user can access.
+- **Session recording and auditing** - Track which users accessed which systems,
+  creating an audit trail tied to real identities rather than shared
+  credentials.
+
+Most HashiCorp tools and services like the [HashiCorp Cloud
+Platform](https://portal.cloud.hashicorp.com/sign-in), HCP Terraform, Boundary,
+and Vault integrate with third party identity providers natively or through
+OIDC allowing you to manage access to these tools from your centralized identity
+provider.
+
+## HashiCorp resources
+
+- Learn Vault with the [Vault tutorials](/vault/tutorials) and read the [Vault documentation](/vault/docs)
+- Learn Boundary with the [Boundary tutorials](/boundary/tutorials) and read the [Boundary documentation](/boundary/docs)
+- Authenticate and authorize users with [Vault as an OIDC provider for single sign-on](/nomad/tutorials/archive/sso-oidc-vault)
+- Deploy [Vault as an OIDC identity provider](/vault/docs/secrets/identity/oidc-provider) for centralized authentication
+- Secure workflows with [OIDC authentication in Vault](/vault/tutorials/auth-methods/oidc-auth)
+- Integrate Boundary with [identity providers](/boundary/docs/configuration/identity-providers) for centralized access
+- Map corporate identities with [Boundary roles and permissions](/boundary/docs/concepts/security/permissions)
+
+### External resources
+
+- [NIST SP 800-63 Digital Identity Guidelines](https://pages.nist.gov/800-63-3/sp800-63c.html) covers federation and assertions for identity management
+
+## Next steps
+
+Following these documents in order ensures a logical progression through the key
+concepts and best practices, helping you build a strong foundation to build your
+identity and access management program.
+
+- [Define access requirements](/well-architected-framework/secure-systems/identity-access-management/define-access-requirements)
+- [Grant least privilege](/well-architected-framework/secure-systems/identity-access-management/grant-least-privilege)
+- [Create permissions and guardrails](/well-architected-framework/secure-systems/identity-access-management/create-permissions-guardrails)
+- **Centralize identity management (this document)**
+- [Implement strong authentication methods](/well-architected-framework/secure-systems/identity-access-management/implement-strong-sign-in-workflows)
+- [Use dynamic credentials](/well-architected-framework/secure-systems/identity-access-management/use-dynamic-credentials)
+- [Manage access lifecycle](/well-architected-framework/secure-systems/identity-access-management/manage-access-lifecycle)
+
+In this section of Identity and access management you learned the benefits
+of centralizing identity management. Identity and access management is part of the
+[Secure systems](/well-architected-framework/secure-systems) pillar.

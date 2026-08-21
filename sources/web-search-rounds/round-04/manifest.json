@@ -1,0 +1,9 @@
+{
+  "round": 4,
+  "limit": 100,
+  "downloaded": 0,
+  "deduplicated_by_content": 0,
+  "skipped_too_short": 0,
+  "failures": [],
+  "articles": []
+}

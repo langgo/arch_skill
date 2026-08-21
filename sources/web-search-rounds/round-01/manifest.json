@@ -1,0 +1,1010 @@
+{
+  "round": 1,
+  "limit": 100,
+  "downloaded": 100,
+  "deduplicated_by_content": 0,
+  "skipped_too_short": 0,
+  "failures": [],
+  "articles": [
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/README.md",
+      "sha256": "b3e770515d615508d100ad5d2b51d9889d65cdad666b14ff8923611fb289a77e"
+    },
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/about-the-author/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/about-the-author/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/about-the-author/README.md",
+      "sha256": "272fab89daa671dd1efca3f18a81debc92be542629e4661f7e82f9acc7892809"
+    },
+    {
+      "title": "deprecated-java-technologies.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/about-the-author/deprecated-java-technologies.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/about-the-author/deprecated-java-technologies.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/about-the-author/deprecated-java-technologies.md",
+      "sha256": "a16c8d4a9da549b8fb8d567a1686fc0247314530a0b28746c0c0c58df12ee751"
+    },
+    {
+      "title": "dog-that-copies-other-people-essay.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/about-the-author/dog-that-copies-other-people-essay.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/about-the-author/dog-that-copies-other-people-essay.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/about-the-author/dog-that-copies-other-people-essay.md",
+      "sha256": "7775aca6d5e16acf059ee5910df38506684becf387e87010f3a885b451725b47"
+    },
+    {
+      "title": "feelings-after-one-month-of-induction-training.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/about-the-author/feelings-after-one-month-of-induction-training.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/about-the-author/feelings-after-one-month-of-induction-training.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/about-the-author/feelings-after-one-month-of-induction-training.md",
+      "sha256": "f7055b0e6506de541792e9667fbb23a8896539db2138e3f78af9f370c816b8ef"
+    },
+    {
+      "title": "feelings-of-half-a-year-from-graduation-to-entry.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/about-the-author/feelings-of-half-a-year-from-graduation-to-entry.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/about-the-author/feelings-of-half-a-year-from-graduation-to-entry.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/about-the-author/feelings-of-half-a-year-from-graduation-to-entry.md",
+      "sha256": "075f319f0842d67aa12e14ad1eeea4883e446dc45a87b13396d4173aa76fdd49"
+    },
+    {
+      "title": "internet-addiction-teenager.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/about-the-author/internet-addiction-teenager.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/about-the-author/internet-addiction-teenager.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/about-the-author/internet-addiction-teenager.md",
+      "sha256": "63756d4e0770ce602e734945c1153a829e13bf9b4ccd7e362fd24ee5ceafc964"
+    },
+    {
+      "title": "javaguide-100k-star.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/about-the-author/javaguide-100k-star.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/about-the-author/javaguide-100k-star.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/about-the-author/javaguide-100k-star.md",
+      "sha256": "16cef4f9d2c87bf7484acfbc8d161c1d711bbd975fc2faeb4b99372ccaa76d09"
+    },
+    {
+      "title": "my-article-was-stolen-and-made-into-video-and-it-became-popular.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/about-the-author/my-article-was-stolen-and-made-into-video-and-it-became-popular.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/about-the-author/my-article-was-stolen-and-made-into-video-and-it-became-popular.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/about-the-author/my-article-was-stolen-and-made-into-video-and-it-became-popular.md",
+      "sha256": "e3185398c04ad00d2d459f103301d247aa2caf245fe9af5110ce3385263a088f"
+    },
+    {
+      "title": "my-college-life.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/about-the-author/my-college-life.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/about-the-author/my-college-life.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/about-the-author/my-college-life.md",
+      "sha256": "36137b23172ff39573c3acb3eb2c423274ba4be0a776e60721be0bb31ba11586"
+    },
+    {
+      "title": "writing-technology-blog-six-years.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/about-the-author/writing-technology-blog-six-years.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/about-the-author/writing-technology-blog-six-years.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/about-the-author/writing-technology-blog-six-years.md",
+      "sha256": "bac5542a491c6a64e3e70bc595fd8bdb17167e0f86c220c157994db1da76e943"
+    },
+    {
+      "title": "zhishixingqiu-two-years.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/about-the-author/zhishixingqiu-two-years.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/about-the-author/zhishixingqiu-two-years.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/about-the-author/zhishixingqiu-two-years.md",
+      "sha256": "cafe18dc99f1a76b2936f6b2add3a61c6d037ef7f55f6b6dc172c3c33ffee2c6"
+    },
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/README.md",
+      "sha256": "770da31eca670cdde5d7d0a83e987a0d1047238ed8becb7a5ffd1b84fd6b8ed2"
+    },
+    {
+      "title": "cc-glm5.1.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/cases/cc-glm5.1.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/cases/cc-glm5.1.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/cases/cc-glm5.1.md",
+      "sha256": "bb82bb1e67e49e2e80b8c9c9042b68689f017b6b16bfb28b3414e0c6a30f7f4f"
+    },
+    {
+      "title": "cc-m3.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/cases/cc-m3.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/cases/cc-m3.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/cases/cc-m3.md",
+      "sha256": "7427e275468fa5d128670783f86e530ef18d3f73399049456bff37a288a01a5c"
+    },
+    {
+      "title": "deepseek-v4-claude-code.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/cases/deepseek-v4-claude-code.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/cases/deepseek-v4-claude-code.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/cases/deepseek-v4-claude-code.md",
+      "sha256": "58b22c322ef695d827fa2023af65cd8d677be8951ed6ee74a15a0752cec8379f"
+    },
+    {
+      "title": "idea-qoder-plugin.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/cases/idea-qoder-plugin.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/cases/idea-qoder-plugin.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/cases/idea-qoder-plugin.md",
+      "sha256": "f9730574c0abcf3861f95fea1882f09d1930be635041b6cf6bd64ce6abf839a1"
+    },
+    {
+      "title": "kimi-k3.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/cases/kimi-k3.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/cases/kimi-k3.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/cases/kimi-k3.md",
+      "sha256": "13aa2b584b72974b130422ce1b764cc4d8e91614a3e990c87b6b6e7ae34f27f5"
+    },
+    {
+      "title": "trae-m2.7.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/cases/trae-m2.7.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/cases/trae-m2.7.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/cases/trae-m2.7.md",
+      "sha256": "09f3f10577b1dd2bb310b15e6269e687ff54cf1b5d8a589281e092cb48e972ef"
+    },
+    {
+      "title": "ai-ide.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/ai-ide.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/ai-ide.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/ai-ide.md",
+      "sha256": "581cdd2f50f197d17dd6c66e6815f3442d03c82d51d01c619e54ef257184293a"
+    },
+    {
+      "title": "claude-md-best-practices.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/claude-md-best-practices.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/claude-md-best-practices.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/claude-md-best-practices.md",
+      "sha256": "00e3f202b936cb1a31e4a5d43a5d96509872718ac2ea18aa998bb7fd9f985cde"
+    },
+    {
+      "title": "claudecode-agentview.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/claudecode-agentview.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/claudecode-agentview.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/claudecode-agentview.md",
+      "sha256": "fc820f20e2f7849498d99eb2655f4b0269ade037ad7ea11d4a01c4ef9838a6b9"
+    },
+    {
+      "title": "claudecode-commands.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/claudecode-commands.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/claudecode-commands.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/claudecode-commands.md",
+      "sha256": "52725f8ab6561c778377de8b4195726d89b62276f186bb7383c38494df5d1b4e"
+    },
+    {
+      "title": "claudecode-tips.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/claudecode-tips.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/claudecode-tips.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/claudecode-tips.md",
+      "sha256": "488ff8269891c20ab623f48876cb2319d50692ecb4c80e9528f4f7344787cff9"
+    },
+    {
+      "title": "cli-vs-ide.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/cli-vs-ide.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/cli-vs-ide.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/cli-vs-ide.md",
+      "sha256": "81505e331a8bbdf747c0b04de4c482f693e144812b16779dccb47fbf482a09a9"
+    },
+    {
+      "title": "codex-best-practices.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/codex-best-practices.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/codex-best-practices.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/codex-best-practices.md",
+      "sha256": "e505b5298f56478e1e46d827bc9332c1ad8b2eb3983977cd41b674f3bef61d02"
+    },
+    {
+      "title": "drawio-chart-skill.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/drawio-chart-skill.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/drawio-chart-skill.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/drawio-chart-skill.md",
+      "sha256": "45b4711e509d4c26c2765cda023020cebd6a245e6be887335e628f3682847aea"
+    },
+    {
+      "title": "ghostty.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/ghostty.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/ghostty.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/ghostty.md",
+      "sha256": "edb9686016fdf215c6d4b2b8b95cdc4490b45d859e19b378ccf6853a743855cf"
+    },
+    {
+      "title": "mattpocock-skills.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/mattpocock-skills.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/mattpocock-skills.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/mattpocock-skills.md",
+      "sha256": "57a5b698bb36507fec5d1eb506756c7bf182c7bd27ebe31421ec3ab43280ec62"
+    },
+    {
+      "title": "oh-my-pi.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/oh-my-pi.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/oh-my-pi.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/oh-my-pi.md",
+      "sha256": "590fabbb635f6def0afe91cc86e2843a762243cdde994d7d3781484f6450224f"
+    },
+    {
+      "title": "programmer-essential-skills.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/programmer-essential-skills.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/programmer-essential-skills.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/programmer-essential-skills.md",
+      "sha256": "eaed6b44c02a94eb4d2c727bd7664c8012edd3f689dad0fc4bce53b08b651ca8"
+    },
+    {
+      "title": "skill-selection-and-pruning.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/skill-selection-and-pruning.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/skill-selection-and-pruning.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/skill-selection-and-pruning.md",
+      "sha256": "51d25c536449f9f8af4129d0c72a9dcdc6d663c9b4ddc1a8509bbf38c1e0a75a"
+    },
+    {
+      "title": "spec-coding.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/spec-coding.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/spec-coding.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/spec-coding.md",
+      "sha256": "a70f936d816e976f6ce0308c578583faae709ad6fe4fbccce2bfbfa554c6566d"
+    },
+    {
+      "title": "the-cool-tricks-for-vibe-coding.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/practices/the-cool-tricks-for-vibe-coding.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/practices/the-cool-tricks-for-vibe-coding.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/practices/the-cool-tricks-for-vibe-coding.md",
+      "sha256": "3666f27f2ac8b1e71ffa201592bcc7fc0139f5937bff2cb922552f6d3e68b7ad"
+    },
+    {
+      "title": "claude-code-context-management.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/principles/claude-code-context-management.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/principles/claude-code-context-management.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/principles/claude-code-context-management.md",
+      "sha256": "7ab97f5755d38f17cc689ed498db2d46b524bfe6f7b08ed372b316c8e8740618"
+    },
+    {
+      "title": "claude-code-hooks.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/principles/claude-code-hooks.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/principles/claude-code-hooks.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/principles/claude-code-hooks.md",
+      "sha256": "3b26ea177119dce75f87bbf0869b57696ad564b4333377a0c5c94d060cc51810"
+    },
+    {
+      "title": "claude-code-memory.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/principles/claude-code-memory.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/principles/claude-code-memory.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/principles/claude-code-memory.md",
+      "sha256": "91e92b102f4485d21b6f81fddd6aac638be8ab9e8858656fc532a71da17aec2d"
+    },
+    {
+      "title": "claude-code-multi-agent.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/principles/claude-code-multi-agent.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/principles/claude-code-multi-agent.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/principles/claude-code-multi-agent.md",
+      "sha256": "5ce4f60be9518c8355f9d4b3851c380986647e9fb1d0e6b04f7e6b164e856e8d"
+    },
+    {
+      "title": "claude-code-skills.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/principles/claude-code-skills.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/principles/claude-code-skills.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/principles/claude-code-skills.md",
+      "sha256": "e5acbc570429d48e552f302e662a4ac63ff9e996a951a743db3f36b4ae89a676"
+    },
+    {
+      "title": "cc-guide.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai-coding/project/cc-guide.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai-coding/project/cc-guide.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai-coding/project/cc-guide.md",
+      "sha256": "43ffd4b34922f152001a0d46a480c5e726e8eb11ea7cf01052d9041e0de0e8c3"
+    },
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/README.md",
+      "sha256": "020fae8d465745aaa33c17ed09f3ca2459060b27c86d33f66666d8e7db81e8f5"
+    },
+    {
+      "title": "TODO.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/TODO.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/TODO.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/TODO.md",
+      "sha256": "74d3bda928038e1cc9ec486e9a2ab3dd4b7bc2b042482fed17743c42109a4623"
+    },
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/agent/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/agent/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/agent/README.md",
+      "sha256": "c894ec6698192315936518bb42d4d35f0fb2018fb01b4a0b61757d3359fab818"
+    },
+    {
+      "title": "agent-basis.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/agent/agent-basis.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/agent/agent-basis.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/agent/agent-basis.md",
+      "sha256": "bf8bcb81f1fe6bd37a89018cb3cef3bc567cff9df66d77667836e87368a85fda"
+    },
+    {
+      "title": "agent-memory.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/agent/agent-memory.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/agent/agent-memory.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/agent/agent-memory.md",
+      "sha256": "059a042816eccc911c6f1fdfe8aecac3dc49fd51fafce7876d5c74bf56568a40"
+    },
+    {
+      "title": "context-engineering.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/agent/context-engineering.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/agent/context-engineering.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/agent/context-engineering.md",
+      "sha256": "14f387289dc5930de82e6e906ac55ec13d5d5efb9faa744e3f357a958773ec9c"
+    },
+    {
+      "title": "harness-engineering.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/agent/harness-engineering.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/agent/harness-engineering.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/agent/harness-engineering.md",
+      "sha256": "11cb26e964c00497f49451457c2c163ebaf8d8f38b40dad8da2d9eb35f1890ea"
+    },
+    {
+      "title": "loop-engineering.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/agent/loop-engineering.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/agent/loop-engineering.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/agent/loop-engineering.md",
+      "sha256": "f0ea5ad3fcc811f328fa1bb385e903b6d68c330d2a7948daa7e55d3c82c638f1"
+    },
+    {
+      "title": "mcp.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/agent/mcp.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/agent/mcp.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/agent/mcp.md",
+      "sha256": "bbedee24b7678aa1b2f14ecba3c60c01e9fb76b5d1d8700810df77437aaafd82"
+    },
+    {
+      "title": "multi-agent.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/agent/multi-agent.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/agent/multi-agent.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/agent/multi-agent.md",
+      "sha256": "d770dea0413b061cd503776bab7bcc13738e2b1034fc69444af4b2cfd023cc7c"
+    },
+    {
+      "title": "prompt-engineering.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/agent/prompt-engineering.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/agent/prompt-engineering.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/agent/prompt-engineering.md",
+      "sha256": "f13ca1571833293be56bf3403b004d82c0cd02104a3acb64e970fd999ff8c404"
+    },
+    {
+      "title": "skills.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/agent/skills.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/agent/skills.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/agent/skills.md",
+      "sha256": "2635912365dc199f16536d97e13f23a3fcca049471dbe750abd78db37acb0909"
+    },
+    {
+      "title": "workflow-graph-loop.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/agent/workflow-graph-loop.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/agent/workflow-graph-loop.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/agent/workflow-graph-loop.md",
+      "sha256": "e72e5ab2fe96f5ce42f932b55037825f237d5e489916378ad105bd21f1dbc334"
+    },
+    {
+      "title": "ai-core-concepts.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/ai-core-concepts.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/ai-core-concepts.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/ai-core-concepts.md",
+      "sha256": "c98abdd13275679233d323b3351bfa9314bfb28aee1eddb498b535368303c03b"
+    },
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/interview-questions/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/interview-questions/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/interview-questions/README.md",
+      "sha256": "8a07d3db21558e0e06cb4ba4745c44c070180c4c6284d7d5a396f188d13afd17"
+    },
+    {
+      "title": "agent-interview-questions.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/interview-questions/agent-interview-questions.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/interview-questions/agent-interview-questions.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/interview-questions/agent-interview-questions.md",
+      "sha256": "d235b384a5aa2507df8ccb3878086e6344ac2df00dee2bde284e07be5022d6cf"
+    },
+    {
+      "title": "agent-project-interview-guide.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/interview-questions/agent-project-interview-guide.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/interview-questions/agent-project-interview-guide.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/interview-questions/agent-project-interview-guide.md",
+      "sha256": "564d665e1ae5368e255132527d0c359a53e72af1c97dc7962c5d4b8496c371dd"
+    },
+    {
+      "title": "ai-interview-guide.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/interview-questions/ai-interview-guide.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/interview-questions/ai-interview-guide.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/interview-questions/ai-interview-guide.md",
+      "sha256": "28f1dcc6801bc435693f98ccaf459d46d21c94ba75caaaab8009197c2e6c0f8c"
+    },
+    {
+      "title": "ai-system-design-interview-questions.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/interview-questions/ai-system-design-interview-questions.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/interview-questions/ai-system-design-interview-questions.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/interview-questions/ai-system-design-interview-questions.md",
+      "sha256": "6872484e44297f8c7586e79ee0b51061e72349491fdca85df90aba28c3f1f7ff"
+    },
+    {
+      "title": "llm-interview-questions.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/interview-questions/llm-interview-questions.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/interview-questions/llm-interview-questions.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/interview-questions/llm-interview-questions.md",
+      "sha256": "802dd93c39987fed60054a9524398b187c775e154f7c1075cc69303742b1a535"
+    },
+    {
+      "title": "rag-interview-questions.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/interview-questions/rag-interview-questions.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/interview-questions/rag-interview-questions.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/interview-questions/rag-interview-questions.md",
+      "sha256": "b69a33b631fb49d9702a84d02252309c62f499e7df8be651a7241dd3585edb06"
+    },
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/llm-basis/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/llm-basis/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/llm-basis/README.md",
+      "sha256": "5f787b9efcca211d5cce1ca02974463a46bbb2024f6f313ecf8c9ab050d1efa6"
+    },
+    {
+      "title": "llm-api-engineering.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/llm-basis/llm-api-engineering.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/llm-basis/llm-api-engineering.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/llm-basis/llm-api-engineering.md",
+      "sha256": "bb04fc2d76e368669a7023b418602bd21b2d4fb32ef565caf67ff714cdbaadba"
+    },
+    {
+      "title": "llm-evaluation.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/llm-basis/llm-evaluation.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/llm-basis/llm-evaluation.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/llm-basis/llm-evaluation.md",
+      "sha256": "b4b64e3e97842895c51c63074ef552b814225912016633f5a4a853e1b5071841"
+    },
+    {
+      "title": "llm-operation-mechanism.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/llm-basis/llm-operation-mechanism.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/llm-basis/llm-operation-mechanism.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/llm-basis/llm-operation-mechanism.md",
+      "sha256": "fd924180868d91b0232fc6e50fdff61121641a2e706848e30835c0eece0abf76"
+    },
+    {
+      "title": "structured-output-function-calling.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/llm-basis/structured-output-function-calling.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/llm-basis/structured-output-function-calling.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/llm-basis/structured-output-function-calling.md",
+      "sha256": "8fe3ade7d5da5d2ab173e8429f691f93f85a11b6adec547a2d88f154dece1676"
+    },
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/rag/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/rag/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/rag/README.md",
+      "sha256": "c767191ec5740fcbf703af00ce30dd0a11cd3e5b8bc8357f272243ab7dbefcfc"
+    },
+    {
+      "title": "graphrag.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/rag/graphrag.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/rag/graphrag.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/rag/graphrag.md",
+      "sha256": "7e4334c1bbc49a2f6839b7e4822f1828fc0c24c77a7dc2ebf99ccb06a170141a"
+    },
+    {
+      "title": "rag-basis.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/rag/rag-basis.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/rag/rag-basis.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/rag/rag-basis.md",
+      "sha256": "e6022eefd3fac392ec15300e3dc05d8e98b88e6907fd92333d001ba5eb4cf5e4"
+    },
+    {
+      "title": "rag-document-processing.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/rag/rag-document-processing.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/rag/rag-document-processing.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/rag/rag-document-processing.md",
+      "sha256": "f4593d93a3639ce3d03ff714ded2dea4120ad6817271c82a748333c0a0ea2420"
+    },
+    {
+      "title": "rag-knowledge-update.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/rag/rag-knowledge-update.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/rag/rag-knowledge-update.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/rag/rag-knowledge-update.md",
+      "sha256": "c3815523bb7baa8602b121e0f8a391daafbdddfe9b0fb68cb60cca7e34995995"
+    },
+    {
+      "title": "rag-optimization.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/rag/rag-optimization.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/rag/rag-optimization.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/rag/rag-optimization.md",
+      "sha256": "cc15ecf1ecd7da90b912be3e87deeaf0ccf825a46a40f3dcc271ab67ec424969"
+    },
+    {
+      "title": "rag-vector-store.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/rag/rag-vector-store.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/rag/rag-vector-store.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/rag/rag-vector-store.md",
+      "sha256": "101cb24a0c086a2afd0a1463188792fc705e5427b0b9041f9eaef6f279b1d327"
+    },
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/system-design/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/system-design/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/system-design/README.md",
+      "sha256": "b44783708d584e5c3376a57a10f690b42cd99eb4c44ecb75428cd715b58ec47c"
+    },
+    {
+      "title": "ai-application-architecture.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/system-design/ai-application-architecture.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/system-design/ai-application-architecture.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/system-design/ai-application-architecture.md",
+      "sha256": "e687b6c0cd223d143093199935f960aaed8fe5d7502783e9d9750422dbb653c5"
+    },
+    {
+      "title": "ai-observability.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/system-design/ai-observability.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/system-design/ai-observability.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/system-design/ai-observability.md",
+      "sha256": "ff99d09022d14b01ed3d7c04e6b14c09b78aa8f2f917b4755eb9995b7cac80b5"
+    },
+    {
+      "title": "ai-voice.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/system-design/ai-voice.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/system-design/ai-voice.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/system-design/ai-voice.md",
+      "sha256": "760c6f1456ffac525641d21e1a66f8e11fee1df519e117359ea67b9ab9ec1cfa"
+    },
+    {
+      "title": "llm-gateway.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/system-design/llm-gateway.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/system-design/llm-gateway.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/system-design/llm-gateway.md",
+      "sha256": "960cefb61888b403590b01f1a9512e2d27b6f39aa9f952f0e7f27e5a061da023"
+    },
+    {
+      "title": "llm-security.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/ai/system-design/llm-security.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/ai/system-design/llm-security.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/ai/system-design/llm-security.md",
+      "sha256": "71f4e76b91d0895cff2ad9394ef8a9b3800738a3f91692adfed8a533c025ec69"
+    },
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/books/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/books/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/books/README.md",
+      "sha256": "9dd13850da61e54c70d4a85f07176c68bfadf164eadc8499abf379e75fe1e7db"
+    },
+    {
+      "title": "cs-basics.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/books/cs-basics.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/books/cs-basics.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/books/cs-basics.md",
+      "sha256": "46accfbd67e8ac7328b622f0956e0cc4b8695ff1ac80b4aa38f2f3a240cc15cf"
+    },
+    {
+      "title": "database.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/books/database.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/books/database.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/books/database.md",
+      "sha256": "9a88e2d652c4cbec0b37bb9bd4d5bb8973afc1c16520c1706bd474e9765e8218"
+    },
+    {
+      "title": "distributed-system.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/books/distributed-system.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/books/distributed-system.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/books/distributed-system.md",
+      "sha256": "3ee5d57cde5f0bcb175d715906c5b9459f4dc9ceeba3b20e183b65c0391dcda1"
+    },
+    {
+      "title": "java.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/books/java.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/books/java.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/books/java.md",
+      "sha256": "1249298c867b417fb7bc00578b0b6fc624a7286f8d2d22cdfc1a455483cace82"
+    },
+    {
+      "title": "search-engine.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/books/search-engine.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/books/search-engine.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/books/search-engine.md",
+      "sha256": "f303d0995f06c1c8145ef815f58313feb9a8fe43e45d652e5871086d3ee302b2"
+    },
+    {
+      "title": "software-quality.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/books/software-quality.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/books/software-quality.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/books/software-quality.md",
+      "sha256": "8ecd9afec7fa74a7da57f09d8948ef53cc2ac0243fbb00213b4fdda730ff24a9"
+    },
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/README.md",
+      "sha256": "edc44dcd0d709295e308556258c54ffd3069374ea6ae04e7039c18efffa147e7"
+    },
+    {
+      "title": "10-classical-sorting-algorithms.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/10-classical-sorting-algorithms.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/10-classical-sorting-algorithms.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/10-classical-sorting-algorithms.md",
+      "sha256": "118dfcaa138a9fa840e12812bbf354585be62b4eeda70bd823851539152b8d9c"
+    },
+    {
+      "title": "README.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/README.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/README.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/README.md",
+      "sha256": "09482e5ab8ae3fa1f2035dd9fdb9846d113982fd438bcb81f95fc0d2e93ebccd"
+    },
+    {
+      "title": "backtracking.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/backtracking.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/backtracking.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/backtracking.md",
+      "sha256": "1990669091bb23551fdc2e88cc09727fe4083a8977f81bf8d9a279b549eb441f"
+    },
+    {
+      "title": "binary-search.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/binary-search.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/binary-search.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/binary-search.md",
+      "sha256": "207a96f2fce42f7ae61b4f42197349561ea466c214f54a91e835588e3fc493ea"
+    },
+    {
+      "title": "classical-algorithm-problems-recommendations.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/classical-algorithm-problems-recommendations.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/classical-algorithm-problems-recommendations.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/classical-algorithm-problems-recommendations.md",
+      "sha256": "ca82688221d634f39c6fa55cd6124b2e8573e1fd34c0e01448642f6b964962cf"
+    },
+    {
+      "title": "common-data-structures-leetcode-recommendations.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/common-data-structures-leetcode-recommendations.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/common-data-structures-leetcode-recommendations.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/common-data-structures-leetcode-recommendations.md",
+      "sha256": "cd93b40389091964b11e0cc2d800f4c61929920cf9be2981e4f83daceac5e62a"
+    },
+    {
+      "title": "complexity-analysis.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/complexity-analysis.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/complexity-analysis.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/complexity-analysis.md",
+      "sha256": "21478aee057af816029ed76ecd9a6781f90b58c4642366f06db0ceeeefd0566e"
+    },
+    {
+      "title": "dfs-bfs.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/dfs-bfs.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/dfs-bfs.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/dfs-bfs.md",
+      "sha256": "ab7eaa0d2987a89472132ff9972dab9909bfaf0d26f613573b5992baacf904df"
+    },
+    {
+      "title": "dynamic-programming.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/dynamic-programming.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/dynamic-programming.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/dynamic-programming.md",
+      "sha256": "8d60011f131ec7234f127223e2f2d3b5ada1d24158bb93ceee03c85a25cd9588"
+    },
+    {
+      "title": "greedy.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/greedy.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/greedy.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/greedy.md",
+      "sha256": "66b16ebdb852d72ac05952646d40369cf8a72c7171d3a131383b4051199a0f5c"
+    },
+    {
+      "title": "linkedlist-algorithm-problems.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/linkedlist-algorithm-problems.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/linkedlist-algorithm-problems.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/linkedlist-algorithm-problems.md",
+      "sha256": "8cb534e5d251ead3d3ccc96852acbd922318b38a468738b3dc05e50946fcb712"
+    },
+    {
+      "title": "string-algorithm-problems.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/string-algorithm-problems.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/string-algorithm-problems.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/string-algorithm-problems.md",
+      "sha256": "ab9aa76368735675b1c02327db0da4ba3561e1245908c6458ee163e5fcde9ed8"
+    },
+    {
+      "title": "the-sword-refers-to-offer.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/the-sword-refers-to-offer.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/the-sword-refers-to-offer.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/the-sword-refers-to-offer.md",
+      "sha256": "49760cc5a3eb240ef03358d737328d9c3851d74ea51b986efe215a0a600ea92c"
+    }
+  ]
+}

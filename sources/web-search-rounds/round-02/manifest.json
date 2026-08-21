@@ -1,0 +1,1015 @@
+{
+  "round": 2,
+  "limit": 100,
+  "downloaded": 100,
+  "deduplicated_by_content": 0,
+  "skipped_too_short": 1,
+  "failures": [
+    {
+      "url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/basis.md",
+      "error": "<urlopen error _ssl.c:1112: The handshake operation timed out>"
+    }
+  ],
+  "articles": [
+    {
+      "title": "top-k.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/top-k.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/top-k.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/top-k.md",
+      "sha256": "ee22c50629ebf43842e6e6cdc09f81969a5c1df9b2c43dfa3ba8734edce55e5d"
+    },
+    {
+      "title": "two-pointers-and-sliding-window.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/algorithms/two-pointers-and-sliding-window.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/algorithms/two-pointers-and-sliding-window.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/algorithms/two-pointers-and-sliding-window.md",
+      "sha256": "4f81d4d3a6a5258a2007bfa46357b85a23366bf4b3bc489910a0e0c071040366"
+    },
+    {
+      "title": "bloom-filter.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/data-structure/bloom-filter.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/data-structure/bloom-filter.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/data-structure/bloom-filter.md",
+      "sha256": "dfa007039011f13bd004eb1c98fd992891cd42356f812a6287b845b6c21c11b5"
+    },
+    {
+      "title": "graph.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/data-structure/graph.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/data-structure/graph.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/data-structure/graph.md",
+      "sha256": "8027c4fdc01f9cade88e657fb29a9eb8686cfe7886e45101eb39c8078f34e081"
+    },
+    {
+      "title": "hash-table.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/data-structure/hash-table.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/data-structure/hash-table.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/data-structure/hash-table.md",
+      "sha256": "716606af7b6be45bf3c3944fe8da50dce9e8a716d5fee83e80ef352cfa5e7a35"
+    },
+    {
+      "title": "heap.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/data-structure/heap.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/data-structure/heap.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/data-structure/heap.md",
+      "sha256": "79e49412a33d097e26f1303f935b59117f1b2099b3940dc203ac89754bb511f4"
+    },
+    {
+      "title": "linear-data-structure.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/data-structure/linear-data-structure.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/data-structure/linear-data-structure.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/data-structure/linear-data-structure.md",
+      "sha256": "d29fce9c504569c5b53044a9bf25113aa149846e3561009eea9fb318d1148413"
+    },
+    {
+      "title": "lru-cache.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/data-structure/lru-cache.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/data-structure/lru-cache.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/data-structure/lru-cache.md",
+      "sha256": "889a90d4b26a58a4115472d7084df465d23a55a73dfed349914fbeeb599dfdbd"
+    },
+    {
+      "title": "red-black-tree.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/data-structure/red-black-tree.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/data-structure/red-black-tree.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/data-structure/red-black-tree.md",
+      "sha256": "2aee0b96cb23a1f87d72a83ac81d322b7b9e12075507d8d8526bc209036a02f0"
+    },
+    {
+      "title": "skip-list.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/data-structure/skip-list.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/data-structure/skip-list.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/data-structure/skip-list.md",
+      "sha256": "53e77ad5897668bf8e2f461ba1f3770c47a585126813e924bd41d01369ef3593"
+    },
+    {
+      "title": "tree.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/data-structure/tree.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/data-structure/tree.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/data-structure/tree.md",
+      "sha256": "d80dacf0d20c41f748d68a88909ac59c577c638b46542fa8e44db3a6c8d3b76b"
+    },
+    {
+      "title": "trie.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/data-structure/trie.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/data-structure/trie.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/data-structure/trie.md",
+      "sha256": "6c02db9fc81c6f82558f6d9fa005acb519d18fd49190e0a614f2b49fef1b7504"
+    },
+    {
+      "title": "union-find.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/data-structure/union-find.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/data-structure/union-find.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/data-structure/union-find.md",
+      "sha256": "014f7784a02ad854ac34c4d42113b8458013d017cfe5acc55c3044643e025b87"
+    },
+    {
+      "title": "application-layer-protocol.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/application-layer-protocol.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/application-layer-protocol.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/application-layer-protocol.md",
+      "sha256": "02d8efa56365baed0954e52e7170224937878b359f3675cc2aa6671db20615cf"
+    },
+    {
+      "title": "arp.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/arp.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/arp.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/arp.md",
+      "sha256": "b42465dc3721a4f56bbbcbc874e2d7a2c8fc73256441a016637d8c85dcf2c477"
+    },
+    {
+      "title": "can-ping-but-tcp-may-not-connect.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/can-ping-but-tcp-may-not-connect.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/can-ping-but-tcp-may-not-connect.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/can-ping-but-tcp-may-not-connect.md",
+      "sha256": "93dab7d71f96517b599713e4adb39afbf269a19c9ca99d39616631cc738d304c"
+    },
+    {
+      "title": "can-tcp-and-udp-use-the-same-port.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/can-tcp-and-udp-use-the-same-port.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/can-tcp-and-udp-use-the-same-port.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/can-tcp-and-udp-use-the-same-port.md",
+      "sha256": "d3c8414e0f49a1cdc6c1d314e35ccd5be104301039f40f172bf8f8356c788641"
+    },
+    {
+      "title": "computer-network-xiexiren-summary.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/computer-network-xiexiren-summary.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/computer-network-xiexiren-summary.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/computer-network-xiexiren-summary.md",
+      "sha256": "2216ed28effc030661b0233e2be5f89bc17eaba3cd91b92c0339beaff00dae78"
+    },
+    {
+      "title": "dns.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/dns.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/dns.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/dns.md",
+      "sha256": "e3ee2179fe5dcfc717b8c3794657660139a44d77ad6cff78742d7cceb7696689"
+    },
+    {
+      "title": "http-status-codes.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/http-status-codes.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/http-status-codes.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/http-status-codes.md",
+      "sha256": "4b62abb81a0aa3cd3d58f13d00a2802c51fb1da77ad35b875713c8f40cbea7d3"
+    },
+    {
+      "title": "http-vs-https.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/http-vs-https.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/http-vs-https.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/http-vs-https.md",
+      "sha256": "1c2c7ca9976bee3c93ee24d4411adcebcd274b0f99ee595be0f48dea22ff082d"
+    },
+    {
+      "title": "http-vs-rpc.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/http-vs-rpc.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/http-vs-rpc.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/http-vs-rpc.md",
+      "sha256": "a23b3315643cdec64d71522f242676493e8e08ca47b41ea8b7993fc5c71dd424"
+    },
+    {
+      "title": "http1.0-vs-http1.1.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/http1.0-vs-http1.1.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/http1.0-vs-http1.1.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/http1.0-vs-http1.1.md",
+      "sha256": "3482f2a319a1de3ad59e367eb5ef18b96526c44e7d462baead22a7fe2b2cf218"
+    },
+    {
+      "title": "https-rsa-vs-ecdhe.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/https-rsa-vs-ecdhe.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/https-rsa-vs-ecdhe.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/https-rsa-vs-ecdhe.md",
+      "sha256": "d3e111748f4252f224dea349313346c71ed3513cfddb31ede53ff293e0fd4a25"
+    },
+    {
+      "title": "maximum-number-of-tcp-connections-per-host.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/maximum-number-of-tcp-connections-per-host.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/maximum-number-of-tcp-connections-per-host.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/maximum-number-of-tcp-connections-per-host.md",
+      "sha256": "e4090ffa4c40a76bda17742a2736fc3c1d7a851668e2a8277de2bd5d110dc526"
+    },
+    {
+      "title": "nat.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/nat.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/nat.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/nat.md",
+      "sha256": "dd99de7f74cfb6f0814a8c16f0f05227a4618e4cf58cb7f959b32f9fe0809229"
+    },
+    {
+      "title": "network-attack-means.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/network-attack-means.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/network-attack-means.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/network-attack-means.md",
+      "sha256": "8fa75bcf73ff44c3a49e8fdfda54f3cfdf4d258ae363d0996c4f8707dfa899e4"
+    },
+    {
+      "title": "osi-and-tcp-ip-model.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/osi-and-tcp-ip-model.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/osi-and-tcp-ip-model.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/osi-and-tcp-ip-model.md",
+      "sha256": "aa0c8343f61188bf6de2093cf50cab6df91abf4bafa85beaf958c82783ccc7b0"
+    },
+    {
+      "title": "other-network-questions.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/other-network-questions.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/other-network-questions.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/other-network-questions.md",
+      "sha256": "565627b2f12d992a847c0f98b0f3aa0f54cd5b8ddac710fbab1af9dcc67c4a17"
+    },
+    {
+      "title": "other-network-questions2.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/other-network-questions2.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/other-network-questions2.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/other-network-questions2.md",
+      "sha256": "553ae29d505b59a2943025ef59605dc260149039ef0f627d7e3fd6e8f721aac7"
+    },
+    {
+      "title": "tcp-byte-stream-udp-datagram.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/tcp-byte-stream-udp-datagram.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/tcp-byte-stream-udp-datagram.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/tcp-byte-stream-udp-datagram.md",
+      "sha256": "92a859613f0df3970b53d812f9460cf728777002003b7f78231a1d29aff1d959"
+    },
+    {
+      "title": "tcp-connection-and-disconnection.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/tcp-connection-and-disconnection.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/tcp-connection-and-disconnection.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/tcp-connection-and-disconnection.md",
+      "sha256": "9ad3a5b3ac63f0f917ea2a8f20ba9b70b17fa763563e9acb8e7152d1d0b93ddf"
+    },
+    {
+      "title": "tcp-keepalive-vs-http-keepalive.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/tcp-keepalive-vs-http-keepalive.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/tcp-keepalive-vs-http-keepalive.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/tcp-keepalive-vs-http-keepalive.md",
+      "sha256": "d29e4fcdc5af1b2c7d4e14803cfdb3b7e087cb3c57e64f96f2a35a90d8c38a90"
+    },
+    {
+      "title": "tcp-reliability-guarantee.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/tcp-reliability-guarantee.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/tcp-reliability-guarantee.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/tcp-reliability-guarantee.md",
+      "sha256": "d70edd52849cbff56641b040aacef36c4a0eeb6f1b816047277a6c8c75283015"
+    },
+    {
+      "title": "tcp-time-wait.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/tcp-time-wait.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/tcp-time-wait.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/tcp-time-wait.md",
+      "sha256": "8ec82966b7faf0cc011a95c63758299a0afe7926aad11e03cf1eb72fbc023c4d"
+    },
+    {
+      "title": "the-whole-process-of-accessing-web-pages.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/network/the-whole-process-of-accessing-web-pages.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/network/the-whole-process-of-accessing-web-pages.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/network/the-whole-process-of-accessing-web-pages.md",
+      "sha256": "93f87bbeaf104302d85fdc90ce3d8d0bcf0b36378d156dcdb4e53878c5b8cc1f"
+    },
+    {
+      "title": "cpu-scheduling-and-load.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/cpu-scheduling-and-load.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/cpu-scheduling-and-load.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/cpu-scheduling-and-load.md",
+      "sha256": "67d68fa07aa7952d4c7587d8043f74947e2b8c3ad88b6ab2cb627455c772b4d5"
+    },
+    {
+      "title": "dead-lock.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/dead-lock.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/dead-lock.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/dead-lock.md",
+      "sha256": "2d9e9845c7f82eefa09230c5b907d971428b0867106eb031087987dadeb73afe"
+    },
+    {
+      "title": "file-system.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/file-system.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/file-system.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/file-system.md",
+      "sha256": "94e82f8ac7f5842e2fe0b47a01cd641a85a1da1d0368e18b2a0508b137a61004"
+    },
+    {
+      "title": "interrupt-exception-syscall.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/interrupt-exception-syscall.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/interrupt-exception-syscall.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/interrupt-exception-syscall.md",
+      "sha256": "e54894dd2cfa9853b5671f4338315c54914a7480acc9177264fb48240d7b4e7e"
+    },
+    {
+      "title": "io-multiplexing.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/io-multiplexing.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/io-multiplexing.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/io-multiplexing.md",
+      "sha256": "9146b705c0b8d9344b83c5c3023d4438ee219d97da901f27ea1a1beb67d3cce5"
+    },
+    {
+      "title": "ipc.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/ipc.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/ipc.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/ipc.md",
+      "sha256": "1a3d3241bb5ba9d6b6ede3be7b23474bb9e3875b246fb86c8e3c533ce07c6fef"
+    },
+    {
+      "title": "linux-intro.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/linux-intro.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/linux-intro.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/linux-intro.md",
+      "sha256": "a7135d197ce6b7b87f9478c135c1fd91cd59b45757cd839d47006c02e8db0fe4"
+    },
+    {
+      "title": "memory-management.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/memory-management.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/memory-management.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/memory-management.md",
+      "sha256": "3f1e54e1571513944be360a75d9f3c4956567e495c05c3accb0bb174cbb403f9"
+    },
+    {
+      "title": "operating-system-basic-questions-01.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/operating-system-basic-questions-01.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/operating-system-basic-questions-01.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/operating-system-basic-questions-01.md",
+      "sha256": "e29fcb7fde3736f0c5188fd64f4aee23c2eb0f4eaaac8c33e6476af395271162"
+    },
+    {
+      "title": "operating-system-basic-questions-02.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/operating-system-basic-questions-02.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/operating-system-basic-questions-02.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/operating-system-basic-questions-02.md",
+      "sha256": "2db3db33bfd963938a568cedad839b5382ad814a93433cdceed59efa5339be07"
+    },
+    {
+      "title": "os-lock-and-sync.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/os-lock-and-sync.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/os-lock-and-sync.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/os-lock-and-sync.md",
+      "sha256": "0ff94335c53d5f34ea3908adb22b2351f97ccb2481194c6aa5ecf4df01a6e36d"
+    },
+    {
+      "title": "process-and-thread.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/process-and-thread.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/process-and-thread.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/process-and-thread.md",
+      "sha256": "0e6d6b9a4c4c2f13643c78292fff503bcc52ae1749341b2c7d2f4e0b19954cb6"
+    },
+    {
+      "title": "shell-intro.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/shell-intro.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/shell-intro.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/shell-intro.md",
+      "sha256": "79bb33c6be1a1eafc3e5306fb1bc31cfd1d434fde11412487582719c019fd05b"
+    },
+    {
+      "title": "virtual-memory.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/virtual-memory.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/virtual-memory.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/virtual-memory.md",
+      "sha256": "24c8b507f5e46dc92996b7fd1d3b8e8b1462552f437a23ca5ad3b3d33fc925ec"
+    },
+    {
+      "title": "zero-copy.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/cs-basics/operating-system/zero-copy.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/cs-basics/operating-system/zero-copy.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/cs-basics/operating-system/zero-copy.md",
+      "sha256": "ef0c11cf5568de8ad5f8cc6b31ffdfe6d3b65c6ae1843f683fe28af79cbc2fbf"
+    },
+    {
+      "title": "character-set.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/character-set.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/character-set.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/character-set.md",
+      "sha256": "fb22485dadfacd7471d294d6915b10e6c08634fcf391b71d9bd709e044a53569"
+    },
+    {
+      "title": "elasticsearch-questions-01.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/elasticsearch/elasticsearch-questions-01.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/elasticsearch/elasticsearch-questions-01.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/elasticsearch/elasticsearch-questions-01.md",
+      "sha256": "d75b8ec591e6a73e10c8a3df3cc3be3e8943309bc5dde67e4490e4808689b5b8"
+    },
+    {
+      "title": "mongodb-questions-01.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mongodb/mongodb-questions-01.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mongodb/mongodb-questions-01.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mongodb/mongodb-questions-01.md",
+      "sha256": "7d017f0c863069a9f11c13a597a7217ae341340a6ae33861f379062d614d6d91"
+    },
+    {
+      "title": "mongodb-questions-02.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mongodb/mongodb-questions-02.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mongodb/mongodb-questions-02.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mongodb/mongodb-questions-02.md",
+      "sha256": "9c8b54be3c33b8f3360ecc6eb333ff0b27881bafeeaf74a51014781f98560b2f"
+    },
+    {
+      "title": "a-thousand-lines-of-mysql-study-notes.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/a-thousand-lines-of-mysql-study-notes.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/a-thousand-lines-of-mysql-study-notes.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/a-thousand-lines-of-mysql-study-notes.md",
+      "sha256": "e31aa086f28c9249d051d03aa482ace01e8ce921a5e62b95d2997e74c1159905"
+    },
+    {
+      "title": "how-sql-executed-in-mysql.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/how-sql-executed-in-mysql.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/how-sql-executed-in-mysql.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/how-sql-executed-in-mysql.md",
+      "sha256": "7e4a6dc1e0d76d179862d257dea5a34c49c149384c4d4068fa2d797f51af8277"
+    },
+    {
+      "title": "index-invalidation-caused-by-implicit-conversion.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/index-invalidation-caused-by-implicit-conversion.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/index-invalidation-caused-by-implicit-conversion.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/index-invalidation-caused-by-implicit-conversion.md",
+      "sha256": "175c0455fa4d0c3fc28f98d019967c5868c960bd6375e898365f77eada815d02"
+    },
+    {
+      "title": "innodb-implementation-of-mvcc.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/innodb-implementation-of-mvcc.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/innodb-implementation-of-mvcc.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/innodb-implementation-of-mvcc.md",
+      "sha256": "844082d0cd83a6a1e1d4a5a51c1348f72f660c4d8cf3b92330eb7d9ae71e3893"
+    },
+    {
+      "title": "mysql-auto-increment-primary-key-continuous.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/mysql-auto-increment-primary-key-continuous.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/mysql-auto-increment-primary-key-continuous.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/mysql-auto-increment-primary-key-continuous.md",
+      "sha256": "b6f304cb9c6b85d3ff384f23652c466cefde00d1253c35d83b63d2d494bbab2f"
+    },
+    {
+      "title": "mysql-backup-and-restore.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/mysql-backup-and-restore.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/mysql-backup-and-restore.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/mysql-backup-and-restore.md",
+      "sha256": "eec7d5661c3656b1b8946110056e6533e8f691a20a4b024519ee1ad5905c5c82"
+    },
+    {
+      "title": "mysql-high-performance-optimization-specification-recommendations.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/mysql-high-performance-optimization-specification-recommendations.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/mysql-high-performance-optimization-specification-recommendations.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/mysql-high-performance-optimization-specification-recommendations.md",
+      "sha256": "b0ae2f484b554744b6c1c46516d47f915658765d5886e1dd020a8f9f3a3ebe40"
+    },
+    {
+      "title": "mysql-index-invalidation.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/mysql-index-invalidation.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/mysql-index-invalidation.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/mysql-index-invalidation.md",
+      "sha256": "85df15f6bb2a7e8707693628945b6f0dd2f7687f2fe56b78b2b172fffd25ace9"
+    },
+    {
+      "title": "mysql-index.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/mysql-index.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/mysql-index.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/mysql-index.md",
+      "sha256": "b0abfbbc28a96b860be72e4c1f122adc95b008673d6b38ef390579cd84b099d2"
+    },
+    {
+      "title": "mysql-logs.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/mysql-logs.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/mysql-logs.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/mysql-logs.md",
+      "sha256": "b4a301783e7dc4522329d11e038d839cbe6da98b76787f48853b83e4bc7cd4d9"
+    },
+    {
+      "title": "mysql-query-cache.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/mysql-query-cache.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/mysql-query-cache.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/mysql-query-cache.md",
+      "sha256": "b5d433cbe953e240ef54bd72f7326c51b67cae104e58d1e37d55da4c5ab841df"
+    },
+    {
+      "title": "mysql-query-execution-plan.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/mysql-query-execution-plan.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/mysql-query-execution-plan.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/mysql-query-execution-plan.md",
+      "sha256": "05cec055767458adaf87547f4ad9246869688bd5bc33555be75cc95cb807ce77"
+    },
+    {
+      "title": "mysql-questions-01.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/mysql-questions-01.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/mysql-questions-01.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/mysql-questions-01.md",
+      "sha256": "b8d755548e1f90493e518e87ddb4001dd5f06df77953d4d70e529f9b77940010"
+    },
+    {
+      "title": "mysql-to-elasticsearch-sync.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/mysql-to-elasticsearch-sync.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/mysql-to-elasticsearch-sync.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/mysql-to-elasticsearch-sync.md",
+      "sha256": "e316ce4f21dcd70ce7833eb348260597367af17ba380be00de46cf2504a7b378"
+    },
+    {
+      "title": "some-thoughts-on-database-storage-time.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/some-thoughts-on-database-storage-time.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/some-thoughts-on-database-storage-time.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/some-thoughts-on-database-storage-time.md",
+      "sha256": "337f4af770797ba14dbd34db19a0372bacb775e8a8c2c23396bf585a7c561c5c"
+    },
+    {
+      "title": "transaction-isolation-level.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/mysql/transaction-isolation-level.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/mysql/transaction-isolation-level.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/mysql/transaction-isolation-level.md",
+      "sha256": "e8e86ebf417a5fc550355cf84d2d3280458f22eef618f709c14be04c8e18ff3f"
+    },
+    {
+      "title": "nosql.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/nosql.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/nosql.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/nosql.md",
+      "sha256": "caffe55efeae8e364e8394e1a21eff6702e8f1aea064427ca250ccc5254d528e"
+    },
+    {
+      "title": "3-commonly-used-cache-read-and-write-strategies.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/3-commonly-used-cache-read-and-write-strategies.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/3-commonly-used-cache-read-and-write-strategies.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/3-commonly-used-cache-read-and-write-strategies.md",
+      "sha256": "db6079f19ff7a601422add2a50705a6350e4371b19a8b070a30c9251549df822"
+    },
+    {
+      "title": "cache-basics.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/cache-basics.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/cache-basics.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/cache-basics.md",
+      "sha256": "20acbebf2d531ff5964fb4f9a2291a2cd55620b3676b695f4843d5a3be019ba1"
+    },
+    {
+      "title": "redis-common-blocking-problems-summary.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/redis-common-blocking-problems-summary.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/redis-common-blocking-problems-summary.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/redis-common-blocking-problems-summary.md",
+      "sha256": "f6722e8ce55527313bb581bab77f2e38b339efe73116d0be54a6924cba58ee2e"
+    },
+    {
+      "title": "redis-data-structures-01.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/redis-data-structures-01.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/redis-data-structures-01.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/redis-data-structures-01.md",
+      "sha256": "af425ff8c7ee0ddd12f43b801d1bb2afd130f6002f455ab7ac000e5c21de3222"
+    },
+    {
+      "title": "redis-data-structures-02.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/redis-data-structures-02.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/redis-data-structures-02.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/redis-data-structures-02.md",
+      "sha256": "2219d17c75da9542ac175aa2144f1988eafe3799a8395acc4d641213c07a732e"
+    },
+    {
+      "title": "redis-delayed-task.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/redis-delayed-task.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/redis-delayed-task.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/redis-delayed-task.md",
+      "sha256": "933db5bbefeddb499ccca15adb04c150a43757ec66e5dc6d8012927c50b900e5"
+    },
+    {
+      "title": "redis-memory-fragmentation.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/redis-memory-fragmentation.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/redis-memory-fragmentation.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/redis-memory-fragmentation.md",
+      "sha256": "1810f7fefd0eb0ec6f4af1843f0b2cbe59a891ad3ad5366a33d242eb2c73de18"
+    },
+    {
+      "title": "redis-persistence.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/redis-persistence.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/redis-persistence.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/redis-persistence.md",
+      "sha256": "d4ec7458d05dbe0d61d18b23cf42a0e7d450c08fc8f9b29cda8457936f557222"
+    },
+    {
+      "title": "redis-questions-01.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/redis-questions-01.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/redis-questions-01.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/redis-questions-01.md",
+      "sha256": "88b085fa7aaa128dca75f1c2684765de44f7f7025d23f9a30960e48b07ea3559"
+    },
+    {
+      "title": "redis-questions-02.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/redis-questions-02.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/redis-questions-02.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/redis-questions-02.md",
+      "sha256": "155ad4cabaf5fd253327e96170594112db7987f26892b28d9b2c4b82c49dbbea"
+    },
+    {
+      "title": "redis-skiplist.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/redis-skiplist.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/redis-skiplist.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/redis-skiplist.md",
+      "sha256": "e599fd1052231bcd6c8b3f22c8901e35bb78f6572adc0f79eb57864d60e9d506"
+    },
+    {
+      "title": "redis-stream-mq.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/redis/redis-stream-mq.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/redis/redis-stream-mq.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/redis/redis-stream-mq.md",
+      "sha256": "c28fe7c8033d902f037c77294b914809b64fa21fac0d758ceaa1039ecb746518"
+    },
+    {
+      "title": "sql-questions-01.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/sql/sql-questions-01.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/sql/sql-questions-01.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/sql/sql-questions-01.md",
+      "sha256": "6debca32a475f93b94b545c9889dd7b1803b8c43dfbfa74ffbe67ab546baca56"
+    },
+    {
+      "title": "sql-questions-02.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/sql/sql-questions-02.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/sql/sql-questions-02.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/sql/sql-questions-02.md",
+      "sha256": "971c8a57f7e68bb1bc1eb57dc0c51a217531b801eb28f82c5dee5b534a793498"
+    },
+    {
+      "title": "sql-questions-03.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/sql/sql-questions-03.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/sql/sql-questions-03.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/sql/sql-questions-03.md",
+      "sha256": "b342989054a4a6a4438fe85a5227709c3aa1bcd606a5f29351f8ef2f3f20e053"
+    },
+    {
+      "title": "sql-questions-04.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/sql/sql-questions-04.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/sql/sql-questions-04.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/sql/sql-questions-04.md",
+      "sha256": "797e275d93417b592af797c3fe450326385174d150039c6d6fb674915b5e1954"
+    },
+    {
+      "title": "sql-questions-05.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/sql/sql-questions-05.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/sql/sql-questions-05.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/sql/sql-questions-05.md",
+      "sha256": "e11bbe33241297c5f366a19049e21d919fc621e3cb842cbad6ee031ede62fff2"
+    },
+    {
+      "title": "sql-syntax-summary.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/database/sql/sql-syntax-summary.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/database/sql/sql-syntax-summary.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/database/sql/sql-syntax-summary.md",
+      "sha256": "2e40d124841d0dae66b5aafcdc8a245487abf0a25660489ac8ed5869bc2a5247"
+    },
+    {
+      "title": "api-gateway.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/api-gateway.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/distributed-system/api-gateway.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/distributed-system/api-gateway.md",
+      "sha256": "a996f5f0518b36f8a3eca302ff2c1be9b80aa237edee50238ee94f5ec01b0d24"
+    },
+    {
+      "title": "distributed-configuration-center.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-configuration-center.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/distributed-system/distributed-configuration-center.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/distributed-system/distributed-configuration-center.md",
+      "sha256": "45ff9e0de19909a2ccfb0cdfeec3a07d18f9188af6e4ae5e9f389c7beac2d88e"
+    },
+    {
+      "title": "distributed-id-design.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-id-design.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/distributed-system/distributed-id-design.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/distributed-system/distributed-id-design.md",
+      "sha256": "275bf7888074e14232e7fec7acd28df1d748e0baa910f72ee0e600630d982796"
+    },
+    {
+      "title": "distributed-id.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-id.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/distributed-system/distributed-id.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/distributed-system/distributed-id.md",
+      "sha256": "fe380c1279f45ba0091b52e40bd879edd091741551f7197aa03ecd96d79ec832"
+    },
+    {
+      "title": "distributed-lock-implementations.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-lock-implementations.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/distributed-system/distributed-lock-implementations.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/distributed-system/distributed-lock-implementations.md",
+      "sha256": "97c124ea629730f3e854700061256882e37c416fbf607b501ab91a20bbb244f8"
+    },
+    {
+      "title": "distributed-lock.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-lock.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/distributed-system/distributed-lock.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/distributed-system/distributed-lock.md",
+      "sha256": "22792d71f7dc65e263f2ac7e7ded7bf2f5e814fd2612e36188161f3bd60959d6"
+    },
+    {
+      "title": "zookeeper-in-action.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-process-coordination/zookeeper/zookeeper-in-action.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/distributed-system/distributed-process-coordination/zookeeper/zookeeper-in-action.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/distributed-system/distributed-process-coordination/zookeeper/zookeeper-in-action.md",
+      "sha256": "298ab334cdf2751798420c9210362cf1e0b8432174db78498a3061d01f2eeecc"
+    },
+    {
+      "title": "zookeeper-intro.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-process-coordination/zookeeper/zookeeper-intro.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/distributed-system/distributed-process-coordination/zookeeper/zookeeper-intro.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/distributed-system/distributed-process-coordination/zookeeper/zookeeper-intro.md",
+      "sha256": "4f3b61817641db712acca8b9c711b72c937746c25dc8ab9040014f6a0c6d1323"
+    },
+    {
+      "title": "zookeeper-plus.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-process-coordination/zookeeper/zookeeper-plus.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/distributed-system/distributed-process-coordination/zookeeper/zookeeper-plus.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/distributed-system/distributed-process-coordination/zookeeper/zookeeper-plus.md",
+      "sha256": "7d0a66892e74e161f17c0e04b03f003990f0f028652cad05cd34fd9dbc58fd3a"
+    },
+    {
+      "title": "distributed-system-interview-questions.md",
+      "repository": "Snailclimb/JavaGuide",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-system-interview-questions.md",
+      "domain": "java-backend-data-and-distributed-systems",
+      "source_url": "https://raw.githubusercontent.com/Snailclimb/JavaGuide/main/docs/distributed-system/distributed-system-interview-questions.md",
+      "local_path": "sources/web-search-rounds/Snailclimb__JavaGuide/docs/distributed-system/distributed-system-interview-questions.md",
+      "sha256": "0d5b756a7bb150da4a81c71e4c3a0ebeff6d0c7c245f99cb33b27ab1a9cfcd04"
+    }
+  ]
+}

@@ -1,0 +1,1010 @@
+{
+  "round": 3,
+  "limit": 100,
+  "downloaded": 100,
+  "deduplicated_by_content": 0,
+  "skipped_too_short": 23,
+  "failures": [],
+  "articles": [
+    {
+      "title": "_index.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "_index.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/_index.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/_index.md",
+      "sha256": "7a92c54bc3ee20aaf31998a5054f94550ccbdd5839eb87e7b94e109a4584661a"
+    },
+    {
+      "title": "_index.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/architecture/_index.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/architecture/_index.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/architecture/_index.md",
+      "sha256": "f639b4164538cd9304724e8d0dbdc3a0b1c82773eda0c9ea3846f569181df0fc"
+    },
+    {
+      "title": "find-common-urls.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/big-data/find-common-urls.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/big-data/find-common-urls.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/big-data/find-common-urls.md",
+      "sha256": "fafa3d393009d6d3f208bba0260067eda05630e1f24745edaf322f23484f2239"
+    },
+    {
+      "title": "cgroups.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/architecture/cgroups.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/architecture/cgroups.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/architecture/cgroups.md",
+      "sha256": "0e3cbc9342c025daf13eb5ac54d8257a033e3986898e0a911d1bea31ed91de03"
+    },
+    {
+      "title": "acl-cat.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/acl-cat.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/acl-cat.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/acl-cat.md",
+      "sha256": "260cfe018e1692eb1afef32b3a9e0d7fb1a23ada691c78e6ddc52226448cf2b9"
+    },
+    {
+      "title": "find-hotest-query-string.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/big-data/find-hotest-query-string.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/big-data/find-hotest-query-string.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/big-data/find-hotest-query-string.md",
+      "sha256": "bc3aabc2cf2335f1e434209ae81e4c2136bbb29b3b3a4d9c85f154ede296ca26"
+    },
+    {
+      "title": "cloud-controller.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/architecture/cloud-controller.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/architecture/cloud-controller.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/architecture/cloud-controller.md",
+      "sha256": "48b9f06dea371d2a07087df27f608c6b7e2ee896410f4f13b6375cb418638469"
+    },
+    {
+      "title": "find-mid-value-in-500-millions.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/big-data/find-mid-value-in-500-millions.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/big-data/find-mid-value-in-500-millions.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/big-data/find-mid-value-in-500-millions.md",
+      "sha256": "2226963a123f50e36e3a5bb8c79e547d3cea51aa3afc1eda012a64c2e5459c85"
+    },
+    {
+      "title": "download.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/download.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/download.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/download.html",
+      "sha256": "66e710262444c7280671cdc6f166b5046d6e8963fa84254a29e0929b11017322"
+    },
+    {
+      "title": "control-plane-node-communication.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/architecture/control-plane-node-communication.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/architecture/control-plane-node-communication.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/architecture/control-plane-node-communication.md",
+      "sha256": "7df596bbf9c8efb8a72a679209751b86aa2a1a42b1b388fe8b118df2c4c110d1"
+    },
+    {
+      "title": "find-no-repeat-number.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/big-data/find-no-repeat-number.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/big-data/find-no-repeat-number.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/big-data/find-no-repeat-number.md",
+      "sha256": "7e208e3e44b4bd207b8d1856d3b4bcc6c54ab52b93658bcd566bd5724e60c763"
+    },
+    {
+      "title": "examples.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples.html",
+      "sha256": "c732d6b5bf7b918587885b142a3cf93be686c857a75eefec6c598bbceadccdc7"
+    },
+    {
+      "title": "controller.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/architecture/controller.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/architecture/controller.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/architecture/controller.md",
+      "sha256": "eb5b57395e382c7fb67d81292264f6018ce45c8ad641d34543514d967ab6ceb6"
+    },
+    {
+      "title": "acl-genpass.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/acl-genpass.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/acl-genpass.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/acl-genpass.md",
+      "sha256": "c1377af86361045fa85710b66fc3b1a0085f2f3dd1909b230f62aab814601860"
+    },
+    {
+      "title": "find-rank-top-500-numbers.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/big-data/find-rank-top-500-numbers.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/big-data/find-rank-top-500-numbers.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/big-data/find-rank-top-500-numbers.md",
+      "sha256": "3edd4fb91b207eb0859f7ce47f7e6409bfb80ca9ebe7eeafbcf3b4be1e9336be"
+    },
+    {
+      "title": "prism-abap.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-abap.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-abap.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-abap.html",
+      "sha256": "61ebb46b32afdc794d7aa08eafd6103cf7c0a4cc355774d57b183e26d5dc932d"
+    },
+    {
+      "title": "garbage-collection.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/architecture/garbage-collection.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/architecture/garbage-collection.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/architecture/garbage-collection.md",
+      "sha256": "d03235ec3482ef7a5f225ca3e6214705c484978fc48da4228b7c0f6fbf69d7db"
+    },
+    {
+      "title": "acl-getuser.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/acl-getuser.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/acl-getuser.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/acl-getuser.md",
+      "sha256": "8c0d39cf7e03ecb42c4423663799f43c07d3646dfe0a8246afc3f96251aa2a41"
+    },
+    {
+      "title": "prism-actionscript.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-actionscript.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-actionscript.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-actionscript.html",
+      "sha256": "a9d41a3c98b05bb782b88276d1758a0f1b7f532c3bee7f63ecfd996ab6059dd1"
+    },
+    {
+      "title": "leases.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/architecture/leases.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/architecture/leases.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/architecture/leases.md",
+      "sha256": "e001518d9320f33888661f182650f30526c1107f9e0bb6caef19507430421a91"
+    },
+    {
+      "title": "find-top-100-words.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/big-data/find-top-100-words.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/big-data/find-top-100-words.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/big-data/find-top-100-words.md",
+      "sha256": "0f1a093087c680627e1ce853203268e0143d9aa48cf83693fad9b70b1feae2c6"
+    },
+    {
+      "title": "prism-ada.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-ada.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-ada.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-ada.html",
+      "sha256": "f8e186c50b642efaa925df61b2ed969d35ad9ca3d1d179669f0ca2934203e9fb"
+    },
+    {
+      "title": "mixed-version-proxy.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/architecture/mixed-version-proxy.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/architecture/mixed-version-proxy.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/architecture/mixed-version-proxy.md",
+      "sha256": "b2db2e0b6247b73d00bf7b62f0ce7979eb6df197b60d643f42ff59b4ab9b8f4d"
+    },
+    {
+      "title": "acl-list.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/acl-list.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/acl-list.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/acl-list.md",
+      "sha256": "647ddc8f46d94b301cce27793042ecb2634db9a39a5bc7585d137942d04ff355"
+    },
+    {
+      "title": "sort-the-query-strings-by-counts.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/big-data/sort-the-query-strings-by-counts.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/big-data/sort-the-query-strings-by-counts.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/big-data/sort-the-query-strings-by-counts.md",
+      "sha256": "ad43905aafcee0677a2c9b45cbdfef346b70bc7344df758795604909106b7419"
+    },
+    {
+      "title": "prism-apacheconf.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-apacheconf.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-apacheconf.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-apacheconf.html",
+      "sha256": "af532ea790e99234546e5ccba0d38a6301c6ee5781b6a4b72aca7355721cd0ac"
+    },
+    {
+      "title": "nodes.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/architecture/nodes.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/architecture/nodes.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/architecture/nodes.md",
+      "sha256": "2862123e308f40bb53d52f9f00f6b46369f5b661261d5965b7a9aed918f9191b"
+    },
+    {
+      "title": "acl-load.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/acl-load.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/acl-load.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/acl-load.md",
+      "sha256": "50232ef4ccf8ff503e65f455793a57ed46138d73e873909fae42bcd4dd0b9af4"
+    },
+    {
+      "title": "topk-problems-and-solutions.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/big-data/topk-problems-and-solutions.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/big-data/topk-problems-and-solutions.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/big-data/topk-problems-and-solutions.md",
+      "sha256": "3f2812b50c9e6cdf0be1c829920346f798605070690362c2c4421fa03472e7a1"
+    },
+    {
+      "title": "self-healing.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/architecture/self-healing.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/architecture/self-healing.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/architecture/self-healing.md",
+      "sha256": "642e954947b32eef1d6c0664bb28008e91464d1f6203c4ec6a85a845d5c93bbc"
+    },
+    {
+      "title": "acl-log.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/acl-log.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/acl-log.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/acl-log.md",
+      "sha256": "92347801b46cf9cfc7c786effa1ee95a155e18d80a159ca2ea98818fb595d8b0"
+    },
+    {
+      "title": "prism-applescript.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-applescript.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-applescript.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-applescript.html",
+      "sha256": "e3cf7b812fa064a57f37f10b656e8369fb515e40c22ddad62004da689fead435"
+    },
+    {
+      "title": "_index.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/_index.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/_index.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/_index.md",
+      "sha256": "78d30baa5cc98a067a33d8160f9c3107704d348f2cf664b081fc990e3d956e31"
+    },
+    {
+      "title": "distributed-lock-redis-vs-zookeeper.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-lock-redis-vs-zookeeper.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/distributed-lock-redis-vs-zookeeper.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/distributed-lock-redis-vs-zookeeper.md",
+      "sha256": "1cc67e25e28527315f571e4078bde603e22377c1f70480911d1b0d8286db67ef"
+    },
+    {
+      "title": "prism-arduino.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-arduino.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-arduino.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-arduino.html",
+      "sha256": "427cc785e27352e5a4f97fdd8578c208e24a9b4422ce22c1355629e82d7871f1"
+    },
+    {
+      "title": "addons.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/addons.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/addons.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/addons.md",
+      "sha256": "8e9cf604a6813d9e064b4cc05e2ee89947fb51bd94f7759ce1f8c79c877118be"
+    },
+    {
+      "title": "acl-setuser.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/acl-setuser.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/acl-setuser.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/acl-setuser.md",
+      "sha256": "60f08b59f858e1a4013612ac204e8d60132b379a9fcaba60ed98d7a5e0dc1024"
+    },
+    {
+      "title": "distributed-session.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-session.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/distributed-session.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/distributed-session.md",
+      "sha256": "21daf9ff2225005fd04448fd94b3a04d5a451332cd695642fab48cf4c30e6c53"
+    },
+    {
+      "title": "prism-arff.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-arff.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-arff.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-arff.html",
+      "sha256": "ec1cd57a70ac3562b3f5aaf1f75e7dca35cf8aab2085c426d7ce7fd389014ff1"
+    },
+    {
+      "title": "admission-webhooks-good-practices.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/admission-webhooks-good-practices.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/admission-webhooks-good-practices.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/admission-webhooks-good-practices.md",
+      "sha256": "50a6e0d422aeb66bba569ef8319f42183b5e85f8ecef84959da4ce44ca8175e0"
+    },
+    {
+      "title": "distributed-system-cap.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-system-cap.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/distributed-system-cap.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/distributed-system-cap.md",
+      "sha256": "18a91f1b11f9a7d5d2b55f226f549a662180a64044f7fc82d5ce95b0e58c4a34"
+    },
+    {
+      "title": "prism-asciidoc.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-asciidoc.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-asciidoc.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-asciidoc.html",
+      "sha256": "bbcdbc516445b16dfe4405f9c52f0fe4ca01eed28b69801ca6028f41df78c938"
+    },
+    {
+      "title": "distributed-system-idempotency.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-system-idempotency.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/distributed-system-idempotency.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/distributed-system-idempotency.md",
+      "sha256": "c3f852fb46a862715ba6d9f47f4725e50838fc1f3c36c09ea15fed22068fafe3"
+    },
+    {
+      "title": "compatibility-version.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/compatibility-version.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/compatibility-version.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/compatibility-version.md",
+      "sha256": "4e61695285b8bd88e4cd8077495926534ccd96c54adc4e00f17ed9510378b2a4"
+    },
+    {
+      "title": "distributed-system-interview.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-system-interview.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/distributed-system-interview.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/distributed-system-interview.md",
+      "sha256": "2032d08221c642583a0eaf2ffb31e66a3fc8f16fabc2cc6277967e3851eb7cdb"
+    },
+    {
+      "title": "prism-aspnet.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-aspnet.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-aspnet.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-aspnet.html",
+      "sha256": "53e366eb39e3a3e29b2ff5eab99173b16e9b141ff34d90d13a0f72fc6c4a5d17"
+    },
+    {
+      "title": "coordinated-leader-election.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/coordinated-leader-election.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/coordinated-leader-election.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/coordinated-leader-election.md",
+      "sha256": "14e991bbdebdd122a7c979d5ff123551d5a1a7c91b52e507175610b8971f6a26"
+    },
+    {
+      "title": "append.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/append.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/append.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/append.md",
+      "sha256": "c9805103ef9e52a1a387f989c0642f5bb8f3f38997b062b16ce7a8db7adbb9df"
+    },
+    {
+      "title": "distributed-system-request-sequence.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-system-request-sequence.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/distributed-system-request-sequence.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/distributed-system-request-sequence.md",
+      "sha256": "dc11d21292ad0a8273bbc9d055d72b2620f9eddee5fce2d2db6ef892e21b0751"
+    },
+    {
+      "title": "prism-autohotkey.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-autohotkey.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-autohotkey.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-autohotkey.html",
+      "sha256": "434685e5c1f3060ee4e4c9d7e060cbd0f62f55e6e62bdecf47653ecdf19bd1b6"
+    },
+    {
+      "title": "dra.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/dra.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/dra.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/dra.md",
+      "sha256": "62dcda2b9629afa6a1bf2e1ff6fb3808cfd1c3ed5acc97e1b9bfb2a8b231904a"
+    },
+    {
+      "title": "distributed-transaction.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/distributed-transaction.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/distributed-transaction.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/distributed-transaction.md",
+      "sha256": "253967b6171dca79211aacf0c7b55ce0c53ecbcfbf25097d5ace8e9d94dd0457"
+    },
+    {
+      "title": "prism-autoit.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-autoit.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-autoit.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-autoit.html",
+      "sha256": "b2de013b94c8e7e9a9234d4e44aacb5251e2b470d73d56af414765e8ef8a04d4"
+    },
+    {
+      "title": "flow-control.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/flow-control.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/flow-control.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/flow-control.md",
+      "sha256": "0557fa14fbc5efa522c6d1682cfb93ffef785c21bdc7d027e5cd44d184b8ec26"
+    },
+    {
+      "title": "auth.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/auth.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/auth.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/auth.md",
+      "sha256": "543ecce6d1b7f87ae859e63a54ce1c1abb77ec5e254f66cfc3f97ca32cc27495"
+    },
+    {
+      "title": "dubbo-load-balancing.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/dubbo-load-balancing.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/dubbo-load-balancing.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/dubbo-load-balancing.md",
+      "sha256": "2a64dc231401c9c711752db4ab0fa74c0cdc1d43bb0a19393855441b6b2219d6"
+    },
+    {
+      "title": "prism-bash.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-bash.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-bash.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-bash.html",
+      "sha256": "9b045671b2a17c9699bd225ce6db19a3cdf4113b0146aca4204f4fda1fadbb53"
+    },
+    {
+      "title": "kube-state-metrics.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/kube-state-metrics.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/kube-state-metrics.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/kube-state-metrics.md",
+      "sha256": "72526eecbc49462de58c8a5bb129d3243658633ec6d9fc5d8a3d5092a64c198b"
+    },
+    {
+      "title": "bgrewriteaof.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/bgrewriteaof.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/bgrewriteaof.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/bgrewriteaof.md",
+      "sha256": "b8eb9b7c0e088a1c4808e3f0fb726e59d13d6206555ffc938c426eb61af8d359"
+    },
+    {
+      "title": "dubbo-operating-principle.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/dubbo-operating-principle.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/dubbo-operating-principle.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/dubbo-operating-principle.md",
+      "sha256": "229bc2184519e367ba445166026fd1f7ac49d0d94e01e55c317d07ebb8908cc3"
+    },
+    {
+      "title": "prism-basic.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-basic.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-basic.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-basic.html",
+      "sha256": "151f2b1d8ddcf7603c1f8e5b71c0d166f3f26f7b192f2beabeac1268e539675d"
+    },
+    {
+      "title": "logging.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/logging.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/logging.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/logging.md",
+      "sha256": "d2d8b8295c1df1d0852da11e2f224a2884a1fef69ce6660d2600c1150236e29d"
+    },
+    {
+      "title": "bgsave.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/bgsave.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/bgsave.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/bgsave.md",
+      "sha256": "3670ce77345347815c97172fc3e4e250fa696367d698dbd32deca03bf9d87d8d"
+    },
+    {
+      "title": "dubbo-rpc-design.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/dubbo-rpc-design.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/dubbo-rpc-design.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/dubbo-rpc-design.md",
+      "sha256": "0df7a3889653d0f86ee7bb16d52a73d5f5214a7a80d005250267a866fccfadb3"
+    },
+    {
+      "title": "networking.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/networking.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/networking.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/networking.md",
+      "sha256": "a76046a7d46820dcad4b90dcbf39ad154d4ac8217a0baea20c8152294d84612c"
+    },
+    {
+      "title": "bitcount.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/bitcount.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/bitcount.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/bitcount.md",
+      "sha256": "ac3b6c2e3d00b932c1c98a1fed64a685c1d7cae2d53b15b640ca7a7482b207c8"
+    },
+    {
+      "title": "dubbo-serialization-protocol.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/dubbo-serialization-protocol.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/dubbo-serialization-protocol.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/dubbo-serialization-protocol.md",
+      "sha256": "637aeef556bd7bc902b1336df4c4610763623757e5cb93c43cbc1405a70494e0"
+    },
+    {
+      "title": "prism-bison.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-bison.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-bison.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-bison.html",
+      "sha256": "2c255d69f457cbd297d9b12f3510d85813e6dbd7f640d5206f0a42489ad7ba17"
+    },
+    {
+      "title": "node-autoscaling.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/node-autoscaling.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/node-autoscaling.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/node-autoscaling.md",
+      "sha256": "c1a881d5cae6c0c278bc0fa66ad6be59199d20ebd307ed09e270b3ad1d7869f2"
+    },
+    {
+      "title": "bitfield.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/bitfield.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/bitfield.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/bitfield.md",
+      "sha256": "d117e07bc4b627695e75810d60f71928ca50468ad3c124325f454ced2a46fd40"
+    },
+    {
+      "title": "dubbo-service-management.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/dubbo-service-management.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/dubbo-service-management.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/dubbo-service-management.md",
+      "sha256": "ce31b313d9e9a747cc6d49406bedca3d0f976269e1a2a5f50f838fd4ae1052bf"
+    },
+    {
+      "title": "prism-brainfuck.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-brainfuck.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-brainfuck.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-brainfuck.html",
+      "sha256": "49250961076804a96778ccf19bdcec9dc9943b178497e70f45c852ed5c0528d8"
+    },
+    {
+      "title": "node-shutdown.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/node-shutdown.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/node-shutdown.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/node-shutdown.md",
+      "sha256": "b4aec1ce95b24b1c7923a70391ddb275e2662aa1670cd2ac725cf0c0b8ba179c"
+    },
+    {
+      "title": "bitfield_ro.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/bitfield_ro.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/bitfield_ro.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/bitfield_ro.md",
+      "sha256": "c67e8198bd221994bca67945f11fc4f5aeed58e2142d2e747b564e1144ffe037"
+    },
+    {
+      "title": "dubbo-spi.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/dubbo-spi.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/dubbo-spi.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/dubbo-spi.md",
+      "sha256": "5c4a45cfd6ba52c9598cdb0a15075bf1009be1302e6c399e922a7dadff376721"
+    },
+    {
+      "title": "prism-bro.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-bro.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-bro.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-bro.html",
+      "sha256": "b8cd348ce3cd55feddff71e82de29a9290dc1ebd22144c1778bdc71e32e80dc0"
+    },
+    {
+      "title": "observability.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/observability.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/observability.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/observability.md",
+      "sha256": "c033c67650c0ede005eeb9e87b300fbbf41d38e2168f99b3678ecb6e7066fc10"
+    },
+    {
+      "title": "bitop.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/bitop.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/bitop.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/bitop.md",
+      "sha256": "1f37aa534f565960dac32c71def2950903fc2f7efb28158f841c20fe6bbcd094"
+    },
+    {
+      "title": "why-dubbo.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/why-dubbo.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/why-dubbo.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/why-dubbo.md",
+      "sha256": "504e90168bf51f4f893236fcae3d69678fcf8f703869a019f5c854a990e74d9e"
+    },
+    {
+      "title": "prism-c.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-c.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-c.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-c.html",
+      "sha256": "35054fb15542fb8c6f9070634cead5f366d12f40b2a230fb427c57f6a410f6bd"
+    },
+    {
+      "title": "proxies.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/proxies.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/proxies.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/proxies.md",
+      "sha256": "2adfe30723a1d0801945399f96b7385ab7b15966aaafed271059032f2c794067"
+    },
+    {
+      "title": "bitpos.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/bitpos.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/bitpos.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/bitpos.md",
+      "sha256": "1f3e7ec3263cf77bbb76d79dc40f8e36ebb0021cecb56e42d2f0ee865b4a1f22"
+    },
+    {
+      "title": "zookeeper-application-scenarios.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/distributed-system/zookeeper-application-scenarios.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/distributed-system/zookeeper-application-scenarios.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/distributed-system/zookeeper-application-scenarios.md",
+      "sha256": "3461ee77f65663e216fad839e32a1d96ab8a8beaf1b446e42f3c78754e336303"
+    },
+    {
+      "title": "prism-clike.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-clike.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-clike.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-clike.html",
+      "sha256": "15aef4b81ea35efcc9712fe5ce3b98bf55a5084fa48ae3603a839a586b278644"
+    },
+    {
+      "title": "swap-memory-management.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/swap-memory-management.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/swap-memory-management.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/swap-memory-management.md",
+      "sha256": "d5a5b57b33c460ab96323e9c1b6e80c00ad09b7a73010b908cf3e0a363022823"
+    },
+    {
+      "title": "blmove.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/blmove.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/blmove.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/blmove.md",
+      "sha256": "4211def70ee87d5f4a958187e6fe13e6979912e88818da784afffe750396122b"
+    },
+    {
+      "title": "prism-clojure.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-clojure.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-clojure.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-clojure.html",
+      "sha256": "f445d5fec5a07d4a47f87ff88620e3a61fbb7e57503961fe160bf8242e8732b1"
+    },
+    {
+      "title": "system-logs.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/system-logs.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/system-logs.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/system-logs.md",
+      "sha256": "8b5ce9b76f3b990b1468797352fb9367d927c648982b6653679c65eae00bce60"
+    },
+    {
+      "title": "advanced.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/extra-page/advanced.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/extra-page/advanced.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/extra-page/advanced.md",
+      "sha256": "896a5f9033f87a554a2ae6b1e58f4dbf9d49521ab19a7751e16ef83ddbca1c9a"
+    },
+    {
+      "title": "prism-coffeescript.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-coffeescript.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-coffeescript.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-coffeescript.html",
+      "sha256": "d486e67a782beed1c08d230f6707e32d84d6273d813513708b8bd98c973d4807"
+    },
+    {
+      "title": "system-metrics.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/system-metrics.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/system-metrics.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/system-metrics.md",
+      "sha256": "e472ba8a6cbf9374a4c08a8cc98d395fbede5220e574c1a741efc063255a96f4"
+    },
+    {
+      "title": "blpop.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/blpop.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/blpop.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/blpop.md",
+      "sha256": "a6b5706525d1fe36ae18207bfb00137701b9be1553c530ffab323c5fcecc3aa7"
+    },
+    {
+      "title": "offer.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/extra-page/offer.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/extra-page/offer.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/extra-page/offer.md",
+      "sha256": "dff17460fdf38a6586a4124bc0a2a3f868b3341e430134a7b1f2768bc98ae05f"
+    },
+    {
+      "title": "prism-cpp.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-cpp.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-cpp.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-cpp.html",
+      "sha256": "9d3954292a852b9d52d9b7ea3349654d42fdddb725c2003fddeb3db6e80e5565"
+    },
+    {
+      "title": "system-traces.md",
+      "repository": "kubernetes/website",
+      "branch": "main",
+      "relative_path": "content/en/docs/concepts/cluster-administration/system-traces.md",
+      "domain": "cloud-native-kubernetes-operations",
+      "source_url": "https://raw.githubusercontent.com/kubernetes/website/main/content/en/docs/concepts/cluster-administration/system-traces.md",
+      "local_path": "sources/web-search-rounds/kubernetes__website/content/en/docs/concepts/cluster-administration/system-traces.md",
+      "sha256": "1a37149352495c68876d925e4e96e3bfde2632d497194c8c0e2823eb552f1c0c"
+    },
+    {
+      "title": "brpop.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/brpop.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/brpop.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/brpop.md",
+      "sha256": "dc77572b49e97f2ec77d5d6227bc39186f92c5b4c3cd131faab34dff760d1f43"
+    },
+    {
+      "title": "rights-defending-action.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/extra-page/rights-defending-action.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/extra-page/rights-defending-action.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/extra-page/rights-defending-action.md",
+      "sha256": "1ce40baa5499918f5dac7d19a136126a8122e34c2d7a1a65c9307837299d0183"
+    },
+    {
+      "title": "brpoplpush.md",
+      "repository": "redis/redis-doc",
+      "branch": "master",
+      "relative_path": "commands/brpoplpush.md",
+      "domain": "redis-data-store-and-caching",
+      "source_url": "https://raw.githubusercontent.com/redis/redis-doc/master/commands/brpoplpush.md",
+      "local_path": "sources/web-search-rounds/redis__redis-doc/commands/brpoplpush.md",
+      "sha256": "25f35963c38faa1fe8f14617dcd7d6a3445571b1fc7573651c30c672ccd1b111"
+    },
+    {
+      "title": "subscriptions-for-doocs.md",
+      "repository": "doocs/advanced-java",
+      "branch": "main",
+      "relative_path": "docs/extra-page/subscriptions-for-doocs.md",
+      "domain": "high-concurrency-middleware-and-data",
+      "source_url": "https://raw.githubusercontent.com/doocs/advanced-java/main/docs/extra-page/subscriptions-for-doocs.md",
+      "local_path": "sources/web-search-rounds/doocs__advanced-java/docs/extra-page/subscriptions-for-doocs.md",
+      "sha256": "74381dd5b91ec296e7fbf3f5279c2c5dbad701f5b02fcf99207d4d96cde18c5c"
+    },
+    {
+      "title": "prism-csharp.html",
+      "repository": "CyC2018/CS-Notes",
+      "branch": "master",
+      "relative_path": "docs/_style/prism-master/examples/prism-csharp.html",
+      "domain": "cs-foundations-networking-databases",
+      "source_url": "https://raw.githubusercontent.com/CyC2018/CS-Notes/master/docs/_style/prism-master/examples/prism-csharp.html",
+      "local_path": "sources/web-search-rounds/CyC2018__CS-Notes/docs/_style/prism-master/examples/prism-csharp.html",
+      "sha256": "63fe9b4b8a4d5cb5684c41bbb6156c1f241d41f0bdc1daa4bd3722a5142d5080"
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "round": 11,
+  "limit": 87,
+  "downloaded": 87,
+  "skipped_duplicate_or_short": 18,
+  "articles": [
+    {
+      "title": "FEEDBACK.md",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "FEEDBACK.md",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/FEEDBACK.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/FEEDBACK.md",
+      "sha256": "ac0b96542d1f26f9a70d75e7c29fd79fa55459cd57cd9ff519cb3410d25e5239"
+    },
+    {
+      "title": "advocating.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/contributing/advocating.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/contributing/advocating.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/contributing/advocating.md",
+      "sha256": "92f6647ae1a068ab254da736fb96d9f0dff17f5548605288de5c8824d2b9a599"
+    },
+    {
+      "title": "README.md",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "README.md",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/README.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/README.md",
+      "sha256": "20d8a7eac86700c105a24c11004892747482b329b7f959ce46d26217b97fca5c"
+    },
+    {
+      "title": "building-testing.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/contributing/building-testing.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/contributing/building-testing.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/contributing/building-testing.md",
+      "sha256": "8bb56443d8a011b72893a1ef34e7ef7d95311614149348d2ce8b5f677eb8872e"
+    },
+    {
+      "title": "cilium-agent.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-agent.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-agent.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-agent.md",
+      "sha256": "70efac78988bc5f0706a5f434e69e89c2c9284e8422a0a6144b884dad49806fe"
+    },
+    {
+      "title": "SKILL.md",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": ".github/skills/code-review/SKILL.md",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/.github/skills/code-review/SKILL.md",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/.github/skills/code-review/SKILL.md",
+      "sha256": "47482dba5d26205fe927592aa8a2391dc6e5ad1ce5ec9155c79d7a684e6606d2"
+    },
+    {
+      "title": "SUMMARY.md",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "SUMMARY.md",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/SUMMARY.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/SUMMARY.md",
+      "sha256": "024048e24f69bf73362cd915ec9234bc7bf17369665d46dbc80a5ae130c96438"
+    },
+    {
+      "title": "data-collection.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/contributing/data-collection.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/contributing/data-collection.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/contributing/data-collection.md",
+      "sha256": "4470ec863a66115c3c13807df97900f24ac58bde1be41127a2bbe4c26abb8343"
+    },
+    {
+      "title": "cilium-agent_completion.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-agent_completion.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-agent_completion.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-agent_completion.md",
+      "sha256": "bb459bef900b057cc1fa1c2c3d628b460ab2b6f92c2885d3ec6f1f1322d125c3"
+    },
+    {
+      "title": "AGENTS.md",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "AGENTS.md",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/AGENTS.md",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/AGENTS.md",
+      "sha256": "094d4beb780090af425384f11e3e00f21fd085a7b7787ff959b2a57426c702c3"
+    },
+    {
+      "title": "connect_creds.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_creds.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_creds.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_creds.html",
+      "sha256": "e48fe9fba1eb5f2c72a79cf6edbf572f248740ded38708726be5a99ad89bf80b"
+    },
+    {
+      "title": "documentation.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/contributing/documentation.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/contributing/documentation.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/contributing/documentation.md",
+      "sha256": "7decd58427aff066b17eadeeaece7c4ce7816fd76d890cd5bcd3fda456da6615"
+    },
+    {
+      "title": "cilium-agent_completion_bash.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-agent_completion_bash.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-agent_completion_bash.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-agent_completion_bash.md",
+      "sha256": "3c6a157ccb5b1c1faef3b4ce9b930f44d816a04adbaed6ef7743c216d781a520"
+    },
+    {
+      "title": "connect_default.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_default.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_default.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_default.html",
+      "sha256": "8094330a6ea34238e48eb8ac350baac5cfb16b79415b9de5312d00e0343b3173"
+    },
+    {
+      "title": "maintainers-guidelines.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/contributing/maintainers-guidelines.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/contributing/maintainers-guidelines.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/contributing/maintainers-guidelines.md",
+      "sha256": "9c32d2786fd84ccacf51bbbff3bbb32f9863fa56eba5b033d0d747158300aa86"
+    },
+    {
+      "title": "cilium-agent_completion_fish.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-agent_completion_fish.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-agent_completion_fish.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-agent_completion_fish.md",
+      "sha256": "043d2149aa7dfe34f5b5afd4f263d655ff1050db892c6eb35dd3e18d356af94e"
+    },
+    {
+      "title": "LICENSE.md",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "LICENSE.md",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/LICENSE.md",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/LICENSE.md",
+      "sha256": "f54e8a1968ea9c741ff37837d6715ce3ee38f366111dc6d525af432c706ea39c"
+    },
+    {
+      "title": "connect_multiple.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_multiple.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_multiple.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_multiple.html",
+      "sha256": "763eab95961e94b076b4cdaed725e828d1ca58fdebdc197c1d5a8a02536cc086"
+    },
+    {
+      "title": "maintainers.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/contributing/maintainers.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/contributing/maintainers.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/contributing/maintainers.md",
+      "sha256": "7fc664009c7568b0cb420de0bc202918e984a37be72a4c197d9ac4ec8ad50285"
+    },
+    {
+      "title": "cilium-agent_completion_powershell.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-agent_completion_powershell.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-agent_completion_powershell.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-agent_completion_powershell.md",
+      "sha256": "4c8e2e3027b2a04155a5a6e9e74441d81fb6780b40c72910f4047fcb5cf93d77"
+    },
+    {
+      "title": "README.md",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "README.md",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/README.md",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/README.md",
+      "sha256": "7a8a9fff6602d3604e6608faa8eba4b85b379816114e3807b584cd342be48902"
+    },
+    {
+      "title": "connect_name.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_name.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_name.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_name.html",
+      "sha256": "b0144225603900abef0ba5eafb0810aa6aaa564d38874d080e1ae7d6d46bc647"
+    },
+    {
+      "title": "submitting-issues.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/contributing/submitting-issues.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/contributing/submitting-issues.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/contributing/submitting-issues.md",
+      "sha256": "1c603c58d825dbde4b9e8f01988957ba80c2fee92f4cf4dc9b23f11bf86131ab"
+    },
+    {
+      "title": "cilium-agent_completion_zsh.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-agent_completion_zsh.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-agent_completion_zsh.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-agent_completion_zsh.md",
+      "sha256": "7a6189334b19f7e849ba8117e6577d682e4895d8445ceb4f8c7a13dcd12399f1"
+    },
+    {
+      "title": "cloud-access-control.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/cloud-access-control.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/cloud-access-control.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/cloud-access-control.mdx",
+      "sha256": "5b6411b98e13f5a4bb3f91b4cfd20a560c24bfe02a7c8c8c7f03df890e9c2652"
+    },
+    {
+      "title": "connect_nkey.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_nkey.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_nkey.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_nkey.html",
+      "sha256": "c8d7f50f6ee5fe9c357e272000a3d44af3db06e76a5e54916b5ccf5d26c0eb89"
+    },
+    {
+      "title": "submitting-pull-requests.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/contributing/submitting-pull-requests.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/contributing/submitting-pull-requests.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/contributing/submitting-pull-requests.md",
+      "sha256": "004177343095e1a7a4e75c4a13d6be95c38f8564050c5ffe113a3fdca3cdec11"
+    },
+    {
+      "title": "cilium-agent_hive.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-agent_hive.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-agent_hive.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-agent_hive.md",
+      "sha256": "61f0c47badbc35364dbedbdce35000cc4423a9fa0de7e222da6e9018e435feb9"
+    },
+    {
+      "title": "cost-optimization.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/cost-optimization.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/cost-optimization.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/cost-optimization.mdx",
+      "sha256": "a3afe96bb6db05c6c2861560467c6133aac275d7d730e8cf39b211b89030cf9f"
+    },
+    {
+      "title": "connect_options.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_options.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_options.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_options.html",
+      "sha256": "860213d6ce3901786c99df8597f94755d01c88ca482fd80f4fa7a885c34f829d"
+    },
+    {
+      "title": "submitting-security-issues.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/contributing/submitting-security-issues.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/contributing/submitting-security-issues.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/contributing/submitting-security-issues.md",
+      "sha256": "8716860bb15276a21cad658e009285e96b1b558da9ee4cd8887cf28ab3d079b0"
+    },
+    {
+      "title": "cilium-agent_hive_dot-graph.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-agent_hive_dot-graph.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-agent_hive_dot-graph.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-agent_hive_dot-graph.md",
+      "sha256": "29163de2a6fe69f79a2a0cb1a8c2cd9c65c29ef04142d38dad85c8dcdb2525bf"
+    },
+    {
+      "title": "error-handling.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/error-handling.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/error-handling.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/error-handling.mdx",
+      "sha256": "cec92eb0b1c9eb0f56794fca8938ebcd482d4238acf8b87d7f45e6a7aa3c924b"
+    },
+    {
+      "title": "connect_pedantic.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_pedantic.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_pedantic.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_pedantic.html",
+      "sha256": "9059ccb7b316e5cd1224c9281cb53ae82784fcfc352287c26caea5154de3d57b"
+    },
+    {
+      "title": "thank-you.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/contributing/thank-you.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/contributing/thank-you.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/contributing/thank-you.md",
+      "sha256": "cecbf2258a9c9776ff32f9b2170fb4b7742b720a12ae3029a868a70a50bfa7ae"
+    },
+    {
+      "title": "index.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/index.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/index.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/index.mdx",
+      "sha256": "60438a906809442d91f4a4cf9d0abc5d73884b13cb3aeb079f449e36db1babcd"
+    },
+    {
+      "title": "connect_status.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_status.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_status.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_status.html",
+      "sha256": "51f6e2bca30795a345adb4523391d460f993ba93ced374b353f66221da0ccbf4"
+    },
+    {
+      "title": "features.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/deprecation/features.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/deprecation/features.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/deprecation/features.md",
+      "sha256": "0d75914aa37963e8a72a76fafcd07a582959e03d22c64af116e9abbc10545433"
+    },
+    {
+      "title": "cilium-bugtool.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-bugtool.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-bugtool.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-bugtool.md",
+      "sha256": "ffd70153a1094b35013932c21bb026123b79b0f598c1352bd0afb8f0ee0355d2"
+    },
+    {
+      "title": "knowledge-hub.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/knowledge-hub.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/knowledge-hub.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/knowledge-hub.mdx",
+      "sha256": "a9db6338e8a3b54e73feb0b48632d04b74c8b3b47a8974b4a8cf3b22104e6593"
+    },
+    {
+      "title": "connect_tls.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_tls.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_tls.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_tls.html",
+      "sha256": "521502fb5b602996eaf7cb026e9f22aa43d574078cb476019da48459c128ef8c"
+    },
+    {
+      "title": "releases.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/deprecation/releases.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/deprecation/releases.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/deprecation/releases.md",
+      "sha256": "a015349aba0dd09da0b76915e4b7a2959a9399774e3afc39821a536a24d30f6a"
+    },
+    {
+      "title": "cilium-bugtool_completion.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-bugtool_completion.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-bugtool_completion.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-bugtool_completion.md",
+      "sha256": "7686c7e6f02afa9dce97133b23c03e0d9d40a0fd3b7231005b518d1eaab618c2"
+    },
+    {
+      "title": "managing-aps-limits.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/managing-aps-limits.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/managing-aps-limits.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/managing-aps-limits.mdx",
+      "sha256": "d83395613cee0c92fd32df068465116cdeebfc1a0e267b124a8a1be2147e1017"
+    },
+    {
+      "title": "connect_tls_url.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_tls_url.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_tls_url.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_tls_url.html",
+      "sha256": "9a51c6362961ee8f0f335adea1b4e47eda7410f07465e3fb528e9173210c9a9c"
+    },
+    {
+      "title": "advanced.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/expose/docker/advanced.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/expose/docker/advanced.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/expose/docker/advanced.md",
+      "sha256": "b6bb5eca903b97f0e04d0ef8ab1cdf94b9a1f0eb003a3f33af18db487fa45e73"
+    },
+    {
+      "title": "cilium-bugtool_completion_bash.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-bugtool_completion_bash.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-bugtool_completion_bash.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-bugtool_completion_bash.md",
+      "sha256": "a360c22c10e2370878aba4b494cbf4ddd75d6c08df9d09d7dd3f07e2362596fb"
+    },
+    {
+      "title": "managing-namespace.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/managing-namespace.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/managing-namespace.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/managing-namespace.mdx",
+      "sha256": "21a289c7166571789239a09eaab918175b4c0cd57d3b49dd3cc85684bab9bcbd"
+    },
+    {
+      "title": "connect_token.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_token.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_token.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_token.html",
+      "sha256": "58114c5b1fdc83e0801cfcef172676c5e35490240556236b4761d02015cf7038"
+    },
+    {
+      "title": "basic.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/expose/docker/basic.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/expose/docker/basic.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/expose/docker/basic.md",
+      "sha256": "729db44aca4fa940f33d147cccd2ce22043c9aefa2a28b96ef437bfce45c6c57"
+    },
+    {
+      "title": "cilium-bugtool_completion_fish.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-bugtool_completion_fish.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-bugtool_completion_fish.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-bugtool_completion_fish.md",
+      "sha256": "82db6a6072f1f53167ae241200e49867640137e8b6cec194e2cafd8d27f04a3c"
+    },
+    {
+      "title": "multi-tenant-patterns.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/multi-tenant-patterns.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/multi-tenant-patterns.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/multi-tenant-patterns.mdx",
+      "sha256": "de410c77c0c825b88b1e73458abf39eb515c8cf246241e3d165e9fc5056eb90f"
+    },
+    {
+      "title": "connect_token_url.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_token_url.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_token_url.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_token_url.html",
+      "sha256": "853d008c5db5285956ea4b4d2b1f9dd0c0f884f683409e169c1841999b84147b"
+    },
+    {
+      "title": "advanced.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/expose/kubernetes/advanced.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/expose/kubernetes/advanced.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/expose/kubernetes/advanced.md",
+      "sha256": "553771e1a9c0febfe4e137079da514dc37d427604aab93dc92fbc851badfb731"
+    },
+    {
+      "title": "cilium-bugtool_completion_powershell.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-bugtool_completion_powershell.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-bugtool_completion_powershell.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-bugtool_completion_powershell.md",
+      "sha256": "f38a4d083d71722dbdc2c284ea8f39c6c84020a87a434796efa2d1378ecce32d"
+    },
+    {
+      "title": "pre-production-testing.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/pre-production-testing.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/pre-production-testing.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/pre-production-testing.mdx",
+      "sha256": "27588382ba0fb73e9ec7909f83e1071eea8678bd75796076cfdadb9074c18e05"
+    },
+    {
+      "title": "connect_url.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_url.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_url.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_url.html",
+      "sha256": "6968ae7b4e05c2652cb8f3fe2524dd634cd973c34f01a098f3ffb8f84d4a1c8a"
+    },
+    {
+      "title": "basic.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/expose/kubernetes/basic.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/expose/kubernetes/basic.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/expose/kubernetes/basic.md",
+      "sha256": "8f03da38a093e435e19cca9afab2a296086af5558fab2a0530bc0100a8105826"
+    },
+    {
+      "title": "cilium-bugtool_completion_zsh.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-bugtool_completion_zsh.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-bugtool_completion_zsh.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-bugtool_completion_zsh.md",
+      "sha256": "60b8eae9174084036aa774801a95400c0081b3732baf3c566f67e950660865a2"
+    },
+    {
+      "title": "security-controls.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/security-controls.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/security-controls.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/security-controls.mdx",
+      "sha256": "e81d386718a9da2f82c8d2eef84b92be647150bc27744043bb9d23b9731180b3"
+    },
+    {
+      "title": "connect_userpass.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_userpass.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_userpass.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_userpass.html",
+      "sha256": "48fb1ce9c95b6c9ecf0e83502036127a9bfa2b0b9e4bd962fa37f1769d5d5f62"
+    },
+    {
+      "title": "overview.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/expose/overview.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/expose/overview.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/expose/overview.md",
+      "sha256": "dfb6d9ea5fb5d3ae728db9a69fa1123ab5623f2ac1b19d0f4bf737400039f931"
+    },
+    {
+      "title": "cilium-dbg.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg.md",
+      "sha256": "0d1811d8cdbd5a372163370ad3611b584d5af0f0a0417e97203f217f10570695"
+    },
+    {
+      "title": "worker-alerting.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/worker-alerting.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/worker-alerting.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/worker-alerting.mdx",
+      "sha256": "20fc30555d687c56716a160d1e97b936b0b0f7f9dca8dbc2af2b70833eb58b90"
+    },
+    {
+      "title": "connect_userpass_url.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_userpass_url.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_userpass_url.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_userpass_url.html",
+      "sha256": "52a8733e9258a4eb345428857f0ccaf8b6c1141c4e2b370f6009017c7fdc896e"
+    },
+    {
+      "title": "advanced.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/expose/swarm/advanced.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/expose/swarm/advanced.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/expose/swarm/advanced.md",
+      "sha256": "c8ece615fcd54310a44b7c4454066e0bf7ab02944cc372b5c0d03dbb05e546e8"
+    },
+    {
+      "title": "cilium-dbg_bgp.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bgp.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bgp.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bgp.md",
+      "sha256": "f9f6e54a4ab133f3db810b266f944690ccb436a3603ecef74adbc0c08469e60f"
+    },
+    {
+      "title": "worker.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/best-practices/worker.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/best-practices/worker.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/best-practices/worker.mdx",
+      "sha256": "f464b7002bc03e0806c24440354cc6edc700b855866a6c42a403fd08243d2717"
+    },
+    {
+      "title": "connect_verbose.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connect_verbose.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connect_verbose.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connect_verbose.html",
+      "sha256": "d556a5d49dd476847498d81a0f7535f576e3b6182dfba61f4665023e0f3c6a04"
+    },
+    {
+      "title": "basic.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/expose/swarm/basic.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/expose/swarm/basic.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/expose/swarm/basic.md",
+      "sha256": "eeba616d1a0d50b1c62b0981c44a3f019764d83bf04707d5139ae685b293900b"
+    },
+    {
+      "title": "cilium-dbg_bgp_peers.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bgp_peers.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bgp_peers.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bgp_peers.md",
+      "sha256": "f578f80920b8f844d42ae07c5045462f5102da1c878cdf660848d96bc7ddeecc"
+    },
+    {
+      "title": "cli-basics.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cli/cli-basics.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cli/cli-basics.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cli/cli-basics.mdx",
+      "sha256": "f22a9c1cbe6b2e06b5acd40e92f759d821518e7307e2d8297b7edb5e1a3c57b0"
+    },
+    {
+      "title": "connection_listener.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/connection_listener.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/connection_listener.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/connection_listener.html",
+      "sha256": "1ae3fe21041523172e6fb009a3e7ee32ee488994170fbfb02d340b49cdcfea66"
+    },
+    {
+      "title": "extend-traefik.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/extend/extend-traefik.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/extend/extend-traefik.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/extend/extend-traefik.md",
+      "sha256": "520619e13a10e19e73fc9b00614bfe9efa626c5fafc3a4d759f53db0dae6163d"
+    },
+    {
+      "title": "cilium-dbg_bgp_route-policies.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bgp_route-policies.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bgp_route-policies.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bgp_route-policies.md",
+      "sha256": "4241ce85048be0d6bff716717a13e5f53bff8917a260edf08d0eb1d6b7d55457"
+    },
+    {
+      "title": "cloud.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cli/cloud.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cli/cloud.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cli/cloud.mdx",
+      "sha256": "9c16d06fff6b2ed732b1f1463d458965298fe6fc485847e96a1950cb9eae9446"
+    },
+    {
+      "title": "control_2k.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/control_2k.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/control_2k.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/control_2k.html",
+      "sha256": "87e4ebfe4669fc79c242dfe8cad5f2e0730086a82c5eedb0ba3dfc36052e73d5"
+    },
+    {
+      "title": "index.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/features/index.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/features/index.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/features/index.md",
+      "sha256": "149b93873177dd86fdb77ff28aca1910a3833bb4cad556401caa974089bb302e"
+    },
+    {
+      "title": "cilium-dbg_bgp_routes.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bgp_routes.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bgp_routes.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bgp_routes.md",
+      "sha256": "4711043ab6d751400f6bf6b0c5f4b081ad860fffdbb0ef7682189949a2023daf"
+    },
+    {
+      "title": "activity.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cli/command-reference/activity.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cli/command-reference/activity.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cli/command-reference/activity.mdx",
+      "sha256": "9e7a171a00c575b9815a9f6039bd62f788471885306141ff027bf61b89544601"
+    },
+    {
+      "title": "drain_conn.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/drain_conn.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/drain_conn.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/drain_conn.html",
+      "sha256": "2c4ae97c98543845e7f212d1578824b423c652f7aed9931a3095058c93599c74"
+    },
+    {
+      "title": "configuration-overview.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/getting-started/configuration-overview.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/getting-started/configuration-overview.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/getting-started/configuration-overview.md",
+      "sha256": "327b5d97f7eda56d2537d0c3e17d416949c18945f9959f65a5d80fb7228cc5f2"
+    },
+    {
+      "title": "cilium-dbg_bpf.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bpf.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bpf.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bpf.md",
+      "sha256": "7dac08f9d7e997fe3e71d6dd6d393534e7fbea0299a07a4a15f826e32537db32"
+    },
+    {
+      "title": "batch.mdx",
+      "repository": "temporalio/documentation",
+      "commit": "306cd47bf105ae5a13e57c1a90498aa98db530c8",
+      "relative_path": "docs/cli/command-reference/batch.mdx",
+      "domain": "durable-workflow-orchestration",
+      "source_url": "https://github.com/temporalio/documentation/blob/306cd47bf105ae5a13e57c1a90498aa98db530c8/docs/cli/command-reference/batch.mdx",
+      "local_path": "sources/web-search-rounds/temporalio__documentation/docs/cli/command-reference/batch.mdx",
+      "sha256": "dd758b92f0c138c3520ef583c33f13f6528637ce9a9030f0ce8d2c21dd9a1c02"
+    },
+    {
+      "title": "drain_sub.html",
+      "repository": "nats-io/nats.docs",
+      "commit": "98856081c8843d9fa238b3ea96e1f72d07f31113",
+      "relative_path": "_examples/drain_sub.html",
+      "domain": "nats-messaging-and-streaming",
+      "source_url": "https://github.com/nats-io/nats.docs/blob/98856081c8843d9fa238b3ea96e1f72d07f31113/_examples/drain_sub.html",
+      "local_path": "sources/web-search-rounds/nats-io__nats.docs/_examples/drain_sub.html",
+      "sha256": "07c387420a8efdeb1250cc34a29a019055828f72e4ee0abd1d606a2c754d84d8"
+    },
+    {
+      "title": "docker.md",
+      "repository": "traefik/traefik",
+      "commit": "6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22",
+      "relative_path": "docs/content/getting-started/docker.md",
+      "domain": "ingress-routing-and-edge-proxy",
+      "source_url": "https://github.com/traefik/traefik/blob/6fc09bbb36e0fec6f6a7dec2fbdb2721b0c0cb22/docs/content/getting-started/docker.md",
+      "local_path": "sources/web-search-rounds/traefik__traefik/docs/content/getting-started/docker.md",
+      "sha256": "da6626877da1e195170673375ded0a85f1ae056f672d09bf4613ff0c24fe36ec"
+    },
+    {
+      "title": "cilium-dbg_bpf_auth.md",
+      "repository": "cilium/cilium",
+      "commit": "b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132",
+      "relative_path": "Documentation/cmdref/cilium-dbg_bpf_auth.md",
+      "domain": "ebpf-networking-security-and-observability",
+      "source_url": "https://github.com/cilium/cilium/blob/b4e2a412d01a53bd04f9681c53f6b1aa3c7c8132/Documentation/cmdref/cilium-dbg_bpf_auth.md",
+      "local_path": "sources/web-search-rounds/cilium__cilium/Documentation/cmdref/cilium-dbg_bpf_auth.md",
+      "sha256": "34c5e6388475205912e8e21b151215ce0529ab10591aa50289fa370c88c71987"
+    }
+  ]
+}

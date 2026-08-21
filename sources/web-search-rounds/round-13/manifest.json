@@ -1,0 +1,1008 @@
+{
+  "round": 13,
+  "limit": 100,
+  "downloaded": 100,
+  "skipped_duplicate_or_short": 38,
+  "articles": [
+    {
+      "title": "cicd.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/automate/cicd.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/automate/cicd.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/automate/cicd.mdx",
+      "sha256": "0485fb6884ddd8e21d5cc0837a4ace6277b1e10a56443f7f48b5d03da343a209"
+    },
+    {
+      "title": "DockerBuild.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/DockerBuild.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/DockerBuild.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/DockerBuild.md",
+      "sha256": "6d62e7bee4e091b7cabc591e190af98a493abd5d109efacf0f2de7af01723f32"
+    },
+    {
+      "title": "README.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "README.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/README.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/README.md",
+      "sha256": "a1b13d0c4b21451c8781aa46218cd55541696106d6666a6f29e5aadf45c930ec"
+    },
+    {
+      "title": "ARCHITECTURE.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "ARCHITECTURE.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/ARCHITECTURE.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/ARCHITECTURE.md",
+      "sha256": "f1bca71a7ef42da899fe1d2d4bfcf9291c07cd9283cd42f58347b8834e4be50e"
+    },
+    {
+      "title": "deployments.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/automate/deployments.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/automate/deployments.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/automate/deployments.mdx",
+      "sha256": "ae0e7931bd49b50d2a23c94cf72c93a07d3d032ee895869f53abfe169a047da6"
+    },
+    {
+      "title": "admission-control.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/admission-control.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/admission-control.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/admission-control.md",
+      "sha256": "b93cd71b487578360456267973ab3cf95f8a651982560bbebdd3fc1a017352f5"
+    },
+    {
+      "title": "Vision.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/Vision.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/Vision.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/Vision.md",
+      "sha256": "eed60b864c3d6244bae3d1506eb93dd652159f307ab1cc394257b5b979013804"
+    },
+    {
+      "title": "adr-template.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr-template.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr-template.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr-template.md",
+      "sha256": "ee82c64d7338413a2c850c908e3976f33a26744257ffbf05b7542541099c6191"
+    },
+    {
+      "title": "packaging.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/automate/packaging.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/automate/packaging.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/automate/packaging.mdx",
+      "sha256": "d169753ae1191d6bb72dee98fb18d95fdb50be17a19b567bf7a408d17838d03f"
+    },
+    {
+      "title": "advanced-changefeed-configuration.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/advanced-changefeed-configuration.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/advanced-changefeed-configuration.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/advanced-changefeed-configuration.md",
+      "sha256": "d5cb8468e949d581c18de719e99360c4b69ad7c384a34245670916204183e22b"
+    },
+    {
+      "title": "VitessSlackGuidelinesv1_0.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/VitessSlackGuidelinesv1_0.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/VitessSlackGuidelinesv1_0.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/VitessSlackGuidelinesv1_0.md",
+      "sha256": "23d1d81fae10778187bd8249b645a99cc4ab7e3fd20a1cc34eb4188840d68741"
+    },
+    {
+      "title": "ADR-1.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-1.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-1.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-1.md",
+      "sha256": "120a8cb907912c9795c969d64f71e56dd092b1d631361ecc736dcc6cdd85bcd1"
+    },
+    {
+      "title": "DWEB_ADDRESSING.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "DWEB_ADDRESSING.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/DWEB_ADDRESSING.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/DWEB_ADDRESSING.md",
+      "sha256": "cd840b62391712a68d9b132bc462e23878049f97adfafca5e203dfb5a9c333cb"
+    },
+    {
+      "title": "testing.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/automate/testing.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/automate/testing.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/automate/testing.mdx",
+      "sha256": "c6dce505af0c6202e06e6c38f162d385550862810ab81bde0c4a186e6201973a"
+    },
+    {
+      "title": "advanced-client-side-transaction-retries.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/advanced-client-side-transaction-retries.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/advanced-client-side-transaction-retries.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/advanced-client-side-transaction-retries.md",
+      "sha256": "9e580973554b4a340b19b779b55291010823aa341ced017ec129806785f27fa8"
+    },
+    {
+      "title": "APIScope.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/APIScope.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/APIScope.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/APIScope.md",
+      "sha256": "9123d78a81ab1bd2b68d7bf65eabdb1587d143f59fd0b006f988c234a4b5577d"
+    },
+    {
+      "title": "ADR-10.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-10.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-10.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-10.md",
+      "sha256": "517622f044061db5df1c1c6aed1b2a5a2feded0e742294e306e0ca6594251402"
+    },
+    {
+      "title": "IMPORTERS_EXPORTERS.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "IMPORTERS_EXPORTERS.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/IMPORTERS_EXPORTERS.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/IMPORTERS_EXPORTERS.md",
+      "sha256": "c9b24d5ff82aec72eb8d4b3e00428a4ac37a6ef9021fbf7dd0f5e89f645af93e"
+    },
+    {
+      "title": "collaboration.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/collaboration.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/collaboration.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/collaboration.mdx",
+      "sha256": "23af748cc371c5a557e2841417cce95dd8907e41d2ab962c8cbed27c87427b81"
+    },
+    {
+      "title": "agent-skills.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/agent-skills.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/agent-skills.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/agent-skills.md",
+      "sha256": "0a8055117da57fab7a6f501485981064c248f66077f2d7987e8958129d4c5c1d"
+    },
+    {
+      "title": "AtomicDistributedTransaction.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/AtomicDistributedTransaction.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/AtomicDistributedTransaction.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/AtomicDistributedTransaction.md",
+      "sha256": "125129689f445b683e2e13121890a5fc47589b0c8d57dc8d7d68885d838f5789"
+    },
+    {
+      "title": "ADR-11.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-11.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-11.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-11.md",
+      "sha256": "8e45ded0d2746b3d04d9008d1dc99dce5d2ee1519d48daf379028e479e33094d"
+    },
+    {
+      "title": "communication.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/communication.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/communication.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/communication.mdx",
+      "sha256": "5dfbd1c72ce7b1a5fcdf662eae00e1a7d2784b3d5cfef90f239a2ddf2dfc0e7c"
+    },
+    {
+      "title": "ai-tools-overview.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/ai-tools-overview.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/ai-tools-overview.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/ai-tools-overview.md",
+      "sha256": "74d025532773ca3a340e1d0ba92eee6b32ff091639cad43638ad82aa2baa835a"
+    },
+    {
+      "title": "ComponentizingTabletServer.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/ComponentizingTabletServer.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/ComponentizingTabletServer.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/ComponentizingTabletServer.md",
+      "sha256": "08d7c014d3981cb03cc78b7e14fbab632f2b9dc4418964b4ae8a6ded9ea8529e"
+    },
+    {
+      "title": "ADR-12.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-12.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-12.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-12.md",
+      "sha256": "468827419aa18d49fe7fc6c5b5c625f0020b647689de38b8e09c1ec515f78517"
+    },
+    {
+      "title": "continuous-learning.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/continuous-learning.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/continuous-learning.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/continuous-learning.mdx",
+      "sha256": "cebeb746053aa6dacaa752c12b06f83d737f58084e18d4e9069c1493863ffd80"
+    },
+    {
+      "title": "alembic.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alembic.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alembic.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alembic.md",
+      "sha256": "3a6f301ee336dbd021a68db65ccd02a4c3cfe8767793bf6221747e6408eb2536"
+    },
+    {
+      "title": "EmergencyReparentShard.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/EmergencyReparentShard.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/EmergencyReparentShard.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/EmergencyReparentShard.md",
+      "sha256": "269974719a45c4fd99a6db5b62e481e0e788622a3a93326e109940e9d72608f9"
+    },
+    {
+      "title": "ADR-13.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-13.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-13.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-13.md",
+      "sha256": "9c02ea7b193575aa9bcf410df754e69db33ce4b9365f1565e8d2fcfa7beea9fe"
+    },
+    {
+      "title": "index.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/index.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/index.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/index.mdx",
+      "sha256": "e0afc0ffe5e0420ece6cd9e52d78970e68f6a42940f71bb33306dbd505930a2e"
+    },
+    {
+      "title": "alter-backup-schedule.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-backup-schedule.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-backup-schedule.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-backup-schedule.md",
+      "sha256": "b7e6cc0c12682cfede3bf8c3b6ea386ad0739b51eb37f2a8a9c8a138e9b1b2fd"
+    },
+    {
+      "title": "LifeOfAQuery.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/LifeOfAQuery.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/LifeOfAQuery.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/LifeOfAQuery.md",
+      "sha256": "9f0e02286bf18749ae28b4c3f8c3210e06c9bc74e8e5cfd50ad8ea7d97d9d315"
+    },
+    {
+      "title": "ADR-14.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-14.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-14.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-14.md",
+      "sha256": "569f81441e0bdd9f8341f0cefa7985668a0443dea551f37046234de53373e49d"
+    },
+    {
+      "title": "recognition.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/recognition.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/recognition.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/recognition.mdx",
+      "sha256": "74a40c8c4d5e979c9078a24fac1fb560e209471d4bf420723b5897b92f01ec87"
+    },
+    {
+      "title": "alter-backup.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-backup.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-backup.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-backup.md",
+      "sha256": "b20f4efb858d1193cb486a6f8562063c167be4c6ca3c7d9c84364cb7b6c65e61"
+    },
+    {
+      "title": "LongRunningJobs.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/LongRunningJobs.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/LongRunningJobs.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/LongRunningJobs.md",
+      "sha256": "34334067dd12acd7ed5c562df7efbeb1b6f2c871e78b0516b6d2b0818f846bbf"
+    },
+    {
+      "title": "ADR-15.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-15.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-15.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-15.md",
+      "sha256": "a120e43df13adb8a314f38dafcd1a042620dbee4cb92183572320be84b078a71"
+    },
+    {
+      "title": "sense-of-ownership.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/sense-of-ownership.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/sense-of-ownership.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/sense-of-ownership.mdx",
+      "sha256": "b4a74b6220e87d62cade1fb0d463c9b3991f533774a6006b88f1620e08676852"
+    },
+    {
+      "title": "alter-changefeed.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-changefeed.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-changefeed.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-changefeed.md",
+      "sha256": "23ecb44248a459bba128479480b260ee4099d981d3ed61177bfea702726e8432"
+    },
+    {
+      "title": "OnlineDDLScheduler.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/OnlineDDLScheduler.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/OnlineDDLScheduler.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/OnlineDDLScheduler.md",
+      "sha256": "d409f9a2f10ee134436a85a0fddb21bb67264ac1483edd28801098c02cfd3033"
+    },
+    {
+      "title": "ADR-17.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-17.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-17.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-17.md",
+      "sha256": "fe5f45f08c942f2b89f673d83ca774d4416834763e39b196b06fa37a58d13b40"
+    },
+    {
+      "title": "writing.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/writing.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/writing.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/create-high-performing-teams/writing.mdx",
+      "sha256": "24a4a3c8c788bba8dedf854b34de8600f41e8222daefcfe24786e104b9a2e8d4"
+    },
+    {
+      "title": "alter-database.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-database.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-database.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-database.md",
+      "sha256": "6c3c102e8c7e1a05081d6bb68db8bfd7f5291a9dc4c31f9a0877dfce2726f88e"
+    },
+    {
+      "title": "OwnedPrimaryVindexes.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/OwnedPrimaryVindexes.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/OwnedPrimaryVindexes.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/OwnedPrimaryVindexes.md",
+      "sha256": "37e52573ac303567986d7c4a86fdf7e97362c263a1d2d72380fbabb46f26a5e2"
+    },
+    {
+      "title": "ADR-18.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-18.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-18.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-18.md",
+      "sha256": "b897447492422ea0095e212c695c98f488a3af018f01ebcbc1e23f4715d52786"
+    },
+    {
+      "title": "workflows-not-technologies.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/workflows-not-technologies.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/workflows-not-technologies.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/build-culture/workflows-not-technologies.mdx",
+      "sha256": "ebdfe2abeb675a61509df879b700813ab3282c45a54a5f9a4aa43ac6e3e5c157"
+    },
+    {
+      "title": "alter-default-privileges.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-default-privileges.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-default-privileges.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-default-privileges.md",
+      "sha256": "6e726893f52779e864e344788b9ef1ef9cc38ac119ae6fc0bebb990dae4a8c80"
+    },
+    {
+      "title": "RealTimeParamsChange.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/RealTimeParamsChange.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/RealTimeParamsChange.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/RealTimeParamsChange.md",
+      "sha256": "f83bf0ccef96005db8d2695c0e68346d0853143057cf368c28347007573e9208"
+    },
+    {
+      "title": "ADR-19.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-19.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-19.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-19.md",
+      "sha256": "afa51bcd33626f8b465c476071429eb85481ae9a5629dccb22a39f537670ea48"
+    },
+    {
+      "title": "artifact-management.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/artifact-management.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/artifact-management.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/artifact-management.mdx",
+      "sha256": "f128ad76e744764f0dfc7d0e34ed1b8e4bb318075df7b2f664ac4ad89adac89e"
+    },
+    {
+      "title": "alter-external-connection.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-external-connection.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-external-connection.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-external-connection.md",
+      "sha256": "5cc46431ede8c30bb95082767de5bef62f751d05f4cde5162ccdf0ff14ad7d4c"
+    },
+    {
+      "title": "ReplicationLagBasedThrottlingOfTransactions.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/ReplicationLagBasedThrottlingOfTransactions.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/ReplicationLagBasedThrottlingOfTransactions.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/ReplicationLagBasedThrottlingOfTransactions.md",
+      "sha256": "af64b165903e60d403ee08c86d0c99858df218f9a45d1cc4be47e6c48f2b1dc1"
+    },
+    {
+      "title": "ADR-2.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-2.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-2.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-2.md",
+      "sha256": "af2f809301b8212055a75612ec2040193e898127239e66e7479d62093da79883"
+    },
+    {
+      "title": "KEYCHAIN.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "KEYCHAIN.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/KEYCHAIN.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/KEYCHAIN.md",
+      "sha256": "da5db087c8d129ad800236bbc97fc2fa7d738b6e1836484e320728cfb097d4c4"
+    },
+    {
+      "title": "cicd.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/cicd.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/cicd.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/cicd.mdx",
+      "sha256": "e4033709b4e0dae653609041ee6679ff2097002bf57899b50f18f5efab875b52"
+    },
+    {
+      "title": "alter-function.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-function.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-function.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-function.md",
+      "sha256": "42a49f6ac1b21450dcbaa679f0714e644b457c35788257500e523016969b456f"
+    },
+    {
+      "title": "RowBasedReplication.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/RowBasedReplication.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/RowBasedReplication.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/RowBasedReplication.md",
+      "sha256": "38a993a1c5e1724178d745b6d98185143f1599222ca69da77fb2beb25e0cafa8"
+    },
+    {
+      "title": "ADR-20.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-20.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-20.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-20.md",
+      "sha256": "e5fc65146f3b3991fe9fd367ea1ed1d829869f160caed6fc13d028b5adccc3c6"
+    },
+    {
+      "title": "database.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/database.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/database.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/database.mdx",
+      "sha256": "e4f07edae6af93cf1312a2a3be7fb11cbc1c684dc4769ed1485df3e8dcb1bc7e"
+    },
+    {
+      "title": "alter-index.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-index.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-index.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-index.md",
+      "sha256": "584d2af5effeeb995e849589c477b73b2967e329cf9806b89946353a07401301"
+    },
+    {
+      "title": "SafeLazyDropTables.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/SafeLazyDropTables.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/SafeLazyDropTables.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/SafeLazyDropTables.md",
+      "sha256": "abc940e5d78239ba1729622d9834bc83619041839e17876cae2df5d169bfee9f"
+    },
+    {
+      "title": "ADR-21.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-21.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-21.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-21.md",
+      "sha256": "3ba03bc55cb0cc52ac2eab3ea2eafe0cf7cc2defe25ce3c816e3ea8a4d789a5f"
+    },
+    {
+      "title": "MERKLE_DAG.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "MERKLE_DAG.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/MERKLE_DAG.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/MERKLE_DAG.md",
+      "sha256": "69acfd83f67e73d0e27c950edceb8792a06132ee17d172425af79d19dbe4792c"
+    },
+    {
+      "title": "infrastructure.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/infrastructure.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/infrastructure.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/infrastructure.mdx",
+      "sha256": "9be59948314540b2313851c334aefc6ee0b19acd8274b12c7d2de01aac3db5bc"
+    },
+    {
+      "title": "alter-job.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-job.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-job.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-job.md",
+      "sha256": "f522f8a128459489087bf7a61c5a8f0249b1fafa6aef02a118a20b2700e3d64e"
+    },
+    {
+      "title": "SeparatingVttabletMysql.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/SeparatingVttabletMysql.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/SeparatingVttabletMysql.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/SeparatingVttabletMysql.md",
+      "sha256": "8dcc1236bd0cbfb2f2720420625a65a5139e82905970d2d5bf1c06ad878a38f3"
+    },
+    {
+      "title": "ADR-22.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-22.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-22.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-22.md",
+      "sha256": "fd95146e9544f5e69c35d62ddefb9c38f9ec3c12b032b4be2a7ef81d845556d7"
+    },
+    {
+      "title": "README.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "README.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/README.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/README.md",
+      "sha256": "ef0aeb4692a0a24c758e65e2aa989333c19945938cad0367d4e6b118473b09ae"
+    },
+    {
+      "title": "monitoring.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/monitoring.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/monitoring.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/monitoring.mdx",
+      "sha256": "0d788beb0d0821fa8ec17bc354ae698fbe319ab58e364214777bd3fcbd84bc31"
+    },
+    {
+      "title": "alter-partition.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-partition.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-partition.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-partition.md",
+      "sha256": "05dc64b1fb87326d7ff5c446ae4599f2cf4deb5da0c6b490550e8bd5ef1cee51"
+    },
+    {
+      "title": "TabletManagerModel.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/TabletManagerModel.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/TabletManagerModel.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/TabletManagerModel.md",
+      "sha256": "dd493202327bbcb0c42a8f20c958f4e0769777020afbac2ffc398bd8d5f11686"
+    },
+    {
+      "title": "ADR-26.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-26.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-26.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-26.md",
+      "sha256": "8173a27e9ac8c9cf2b067d4d282ede768df1eb25b7ef0c550652065bc50b8678"
+    },
+    {
+      "title": "orchestration.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/orchestration.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/orchestration.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/orchestration.mdx",
+      "sha256": "2810f76b36da7d56133d2cfb391c818db3d46b1e9d932d622a2d34cd1bbd5d7a"
+    },
+    {
+      "title": "alter-policy.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-policy.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-policy.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-policy.md",
+      "sha256": "4527e04db06f7e33ddaedcec853b93c1039955c0989f7b14d7f80c5d3a2902f7"
+    },
+    {
+      "title": "TabletRouting.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/TabletRouting.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/TabletRouting.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/TabletRouting.md",
+      "sha256": "51908f56ee2c81cab26530bb83e9cec21ffb31f6cce5c166f08054a89bad34cd"
+    },
+    {
+      "title": "ADR-28.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-28.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-28.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-28.md",
+      "sha256": "ee28d1bbdcad16519ae4b2dabf32e27f1c3871c2a19d8d07785ee12da17b3133"
+    },
+    {
+      "title": "security.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/security.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/security.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/security.mdx",
+      "sha256": "3fc8e482e52d6eedaf15bbe988043e26a9ff1c6ea36a8ce734996a1f9721b99f"
+    },
+    {
+      "title": "alter-procedure.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-procedure.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-procedure.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-procedure.md",
+      "sha256": "b857c18d352b97a0e5af6fb891a1672c8c9f90ce18bfc71c1b5c2ff87ecbfa66"
+    },
+    {
+      "title": "TabletServerParamsAsYAML.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/TabletServerParamsAsYAML.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/TabletServerParamsAsYAML.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/TabletServerParamsAsYAML.md",
+      "sha256": "7178d22fd813e238063a9b2b85ae86e56b7c829903bbe889e6ded4141d9dd3a5"
+    },
+    {
+      "title": "ADR-3.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-3.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-3.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-3.md",
+      "sha256": "919cfa04c476c01ec1c43fc40ed76d3832730fb7348a6d6ebc170c2714cdd048"
+    },
+    {
+      "title": "SECURITY.md",
+      "repository": "ipfs/specs",
+      "commit": "ff7230ffe47f6aa765a105271f6294299e5f233f",
+      "relative_path": "SECURITY.md",
+      "domain": "decentralized-storage-and-content-routing",
+      "source_url": "https://github.com/ipfs/specs/blob/ff7230ffe47f6aa765a105271f6294299e5f233f/SECURITY.md",
+      "local_path": "sources/web-search-rounds/ipfs__specs/SECURITY.md",
+      "sha256": "6a486169b186a8b256ba78b719b96085fbcd35c7aef665a2b07b213a7bc2aa34"
+    },
+    {
+      "title": "vcs-configuration.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/vcs-configuration.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/vcs-configuration.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/as-code/vcs-configuration.mdx",
+      "sha256": "a30541fb9b9f07a19eb481b20e8e82f374d1e0380fc80ff5c94df3272172debc"
+    },
+    {
+      "title": "alter-range.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-range.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-range.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-range.md",
+      "sha256": "ad03ece503e565e9025409580ec0f23bffa843b9e3884428ec4e50373ab8e22c"
+    },
+    {
+      "title": "TopoLocks.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/TopoLocks.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/TopoLocks.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/TopoLocks.md",
+      "sha256": "19912807778f50d7d5d5f2d10a5f71e28d60d6915fe2d29a1be6e60a85efc742"
+    },
+    {
+      "title": "ADR-30.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-30.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-30.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-30.md",
+      "sha256": "6b97d2b3e9d3ee8ba901d25c644f08a27c226a061abe027090e7eaff2cfac351"
+    },
+    {
+      "title": "centralize-packages.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/centralize-packages.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/centralize-packages.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/centralize-packages.mdx",
+      "sha256": "8b92cec6ad8d512fe7b4e560608d974e5ce6dc6001d35dad322112f6b20c8a77"
+    },
+    {
+      "title": "alter-role.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-role.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-role.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-role.md",
+      "sha256": "cc4744130945ce5f783b669f3cdfca5b25c866ef041ef4b08f783043eba682fa"
+    },
+    {
+      "title": "V3HighLevelDesign.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/V3HighLevelDesign.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/V3HighLevelDesign.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/V3HighLevelDesign.md",
+      "sha256": "44f936d73e8e86010f3f766df8095e4174f0a6c3252e6581454e23d45e642a86"
+    },
+    {
+      "title": "ADR-31.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-31.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-31.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-31.md",
+      "sha256": "9100b1b1f8ba523c9e89153d95c8d994af4030e66fe73322c60c69f148149287"
+    },
+    {
+      "title": "development-environment.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/development-environment.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/development-environment.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/development-environment.mdx",
+      "sha256": "fdad879e895f56b41064c12b88567d31649b811324a54cd0dcdbc300d523d7d2"
+    },
+    {
+      "title": "alter-schema.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-schema.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-schema.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-schema.md",
+      "sha256": "4a1a969cfa548ba63a95c0c7c2fa53729cbff38ade1e82ba0ec53a7e19d0fc3a"
+    },
+    {
+      "title": "V3VindexDesign.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/V3VindexDesign.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/V3VindexDesign.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/V3VindexDesign.md",
+      "sha256": "d9f35e2a05a44f91ecc01d2f359eff593fe3c44946a5aa918a543945e707dc54"
+    },
+    {
+      "title": "ADR-32.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-32.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-32.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-32.md",
+      "sha256": "82a58d5f515f018a4d6ef3bc47dd179a3885643e663cd92a09aa8c7f77bfbcb8"
+    },
+    {
+      "title": "containers.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/immutable-infrastructure/containers.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/immutable-infrastructure/containers.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/immutable-infrastructure/containers.mdx",
+      "sha256": "830e4e74d366d303283d50fed6dd620d346d42368812ced8f06de83e1fc29b31"
+    },
+    {
+      "title": "alter-sequence.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-sequence.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-sequence.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-sequence.md",
+      "sha256": "30e2d32685b7db6911d4cec04eaaf63268ad27e99c9470f011014270fd7a4f55"
+    },
+    {
+      "title": "VTGateBuffering.md",
+      "repository": "vitessio/vitess",
+      "commit": "6db26ed69513b0eb18733a4a978f0aa1bf3ee07a",
+      "relative_path": "doc/design-docs/VTGateBuffering.md",
+      "domain": "database-sharding-and-query-routing",
+      "source_url": "https://github.com/vitessio/vitess/blob/6db26ed69513b0eb18733a4a978f0aa1bf3ee07a/doc/design-docs/VTGateBuffering.md",
+      "local_path": "sources/web-search-rounds/vitessio__vitess/doc/design-docs/VTGateBuffering.md",
+      "sha256": "445d893a2eb793205fe18516f062ca71678661a4d01c5aa915be7eca00d27544"
+    },
+    {
+      "title": "ADR-33.md",
+      "repository": "nats-io/nats-architecture-and-design",
+      "commit": "e23afc3f1b0df57a79a81105a4dccc5363b8d655",
+      "relative_path": "adr/ADR-33.md",
+      "domain": "nats-architecture-and-design-decisions",
+      "source_url": "https://github.com/nats-io/nats-architecture-and-design/blob/e23afc3f1b0df57a79a81105a4dccc5363b8d655/adr/ADR-33.md",
+      "local_path": "sources/web-search-rounds/nats-io__nats-architecture-and-design/adr/ADR-33.md",
+      "sha256": "8a6d445ab04056df45de418bac5ea50209abddc502695f41c021100de62066e3"
+    },
+    {
+      "title": "index.mdx",
+      "repository": "hashicorp/web-unified-docs",
+      "commit": "af738719fc7319f55af1794c3984ead4cd07c02c",
+      "relative_path": "content/well-architected-framework/docs/docs/define-and-automate-processes/define/immutable-infrastructure/index.mdx",
+      "domain": "cloud-well-architected-engineering",
+      "source_url": "https://github.com/hashicorp/web-unified-docs/blob/af738719fc7319f55af1794c3984ead4cd07c02c/content/well-architected-framework/docs/docs/define-and-automate-processes/define/immutable-infrastructure/index.mdx",
+      "local_path": "sources/web-search-rounds/hashicorp__web-unified-docs/content/well-architected-framework/docs/docs/define-and-automate-processes/define/immutable-infrastructure/index.mdx",
+      "sha256": "894e76c40bb13c19d8f5c004e4bd4b85e1b82155f993c79752e3b0dd53472bc1"
+    },
+    {
+      "title": "alter-table.md",
+      "repository": "cockroachdb/docs",
+      "commit": "16f3ab86187ead4e2ec27435a18848268aa4923d",
+      "relative_path": "src/current/v26.1/alter-table.md",
+      "domain": "distributed-sql-storage-and-replication",
+      "source_url": "https://github.com/cockroachdb/docs/blob/16f3ab86187ead4e2ec27435a18848268aa4923d/src/current/v26.1/alter-table.md",
+      "local_path": "sources/web-search-rounds/cockroachdb__docs/src/current/v26.1/alter-table.md",
+      "sha256": "ad1079023c2bdf3b30d9ac47bff9920969970250f8a574f41a473508ba21f0da"
+    }
+  ]
+}
